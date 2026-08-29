@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研全流程编排"
+  short_description: "路由公开研究项目并保留证据与人工门，适用于研究协作审阅"
+  default_prompt: "Use $academic-research-orchestrator to plan a traceable public research workflow."
+policy:
+  allow_implicit_invocation: true

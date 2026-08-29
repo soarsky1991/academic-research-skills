@@ -1,0 +1,140 @@
+{
+  "artifact_hashes": [
+    {
+      "path": "feature_effects.pdf",
+      "sha256": "9cc1de959cad1e913ea42938b4b9fddbfb2f6fbaa6142ae9c583fe8d4ee4cb6b"
+    },
+    {
+      "path": "feature_effects.png",
+      "sha256": "5c3e21095ee8acd7c0ebc8849d06851371f51e1d95596c42f7e2ff5adf2f5d58"
+    },
+    {
+      "path": "feature_effects.svg",
+      "sha256": "2e9a55f5d19c68cd74831d207310bf20b19a76258c0fd62a3e18d2a8043adeb1"
+    },
+    {
+      "path": "feature_effects.tiff",
+      "sha256": "4da079fb26e132f152d246b4857bfcdd884a36ae4169ca2d2c6134b50f2916d7"
+    },
+    {
+      "path": "model_error_comparison.pdf",
+      "sha256": "59425c9c70ac0c692cd12972e7a52465278a19b28cbef93eb531ec58f67f0193"
+    },
+    {
+      "path": "model_error_comparison.png",
+      "sha256": "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8"
+    },
+    {
+      "path": "model_error_comparison.svg",
+      "sha256": "37c6e60bb6c391f915caa6e0fc8b0aa54fb7b65c3526580276e782bfb8d2b205"
+    },
+    {
+      "path": "model_error_comparison.tiff",
+      "sha256": "eca015d5a2bc945f0fc42a68460c274d26a855aacf24f393827d228ba6ee2793"
+    },
+    {
+      "path": "observed_vs_predicted.pdf",
+      "sha256": "6adf317ab58672b6895bb14730a9c01e48eac96a00d4198cfc19eefcadea956c"
+    },
+    {
+      "path": "observed_vs_predicted.png",
+      "sha256": "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea"
+    },
+    {
+      "path": "observed_vs_predicted.svg",
+      "sha256": "e4752ee7a8bd30bce9a928440e7589338ca79b5bd1b2fe1744e11e9dfe0f427d"
+    },
+    {
+      "path": "observed_vs_predicted.tiff",
+      "sha256": "e0ad1f237590baeb930a66a656a92825cf67300516e4ee1c160103c8f3baa18b"
+    },
+    {
+      "path": "residual_diagnostics.pdf",
+      "sha256": "e2052dcdaf7b8a7a0a280500a26de7bb69bc568f47abd372b566dfdd373e1273"
+    },
+    {
+      "path": "residual_diagnostics.png",
+      "sha256": "404b52be4e885694c6e0567ad1230d0aea9403cab0fea8d4be7335afeb57137a"
+    },
+    {
+      "path": "residual_diagnostics.svg",
+      "sha256": "2d0008df819a3f25253d8c13ed7be4e88c446fa11b87295fc10250c219f55932"
+    },
+    {
+      "path": "residual_diagnostics.tiff",
+      "sha256": "7bc0801925d1c675a38f0689dcbeddc67a7f6322f22ce9806525ae8325f92a32"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "FQ01_lineage_hash",
+      "evidence": "data_lineage_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ02_spec_input_hash",
+      "evidence": "manifest/spec/lineage input hash; 1 claim(s), 124 records",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ03_profile_hash",
+      "evidence": "manifest/spec/profile hash plus font/palette/CVD renderer policy",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ04_manifest_artifact_coverage",
+      "evidence": "16 artifacts; 4 unit/n/uncertainty/redundancy records",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ05_svg_xml_accessibility",
+      "evidence": "XML parse plus title/desc",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ06_svg_no_external_active_content",
+      "evidence": "no script or external href",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ07_pdf_header_hash",
+      "evidence": "85.00mm, 85.00mm, 85.00mm, 85.00mm; feature_effects:missing=none words=22 min_bbox_height=8.15pt severe_overlaps=0 | model_error_comparison:missing=none words=23 min_bbox_height=8.15pt severe_overlaps=0 | observed_vs_predicted:missing=none words=35 min_bbox_height=8.15pt severe_overlaps=0 | residual_diagnostics:missing=none words=32 min_bbox_height=8.15pt severe_overlaps=0",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ08_pdf_font_embedding",
+      "evidence": "feature_effects.pdf:exit=0 fonts=1 emb_sub_uni=[('yes', 'yes', 'yes')] | model_error_comparison.pdf:exit=0 fonts=1 emb_sub_uni=[('yes', 'yes', 'yes')] | observed_vs_predicted.pdf:exit=0 fonts=1 emb_sub_uni=[('yes', 'yes', 'yes')] | residual_diagnostics.pdf:exit=0 fonts=2 emb_sub_uni=[('yes', 'yes', 'yes'), ('yes', 'yes', 'yes')]",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ09_png_dimensions",
+      "evidence": "[(2007, 1511), (2007, 1511), (2007, 1511), (2007, 1511)]; edge_ink=0.00000 grayscale_levels=256 nonwhite=0.27000 | edge_ink=0.00000 grayscale_levels=256 nonwhite=0.48921 | edge_ink=0.00000 grayscale_levels=256 nonwhite=0.06825 | edge_ink=0.00275 grayscale_levels=256 nonwhite=0.06572",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ10_tiff_dimensions_dpi",
+      "evidence": "[((2007, 1511), (600.0, 600.0)), ((2007, 1511), (600.0, 600.0)), ((2007, 1511), (600.0, 600.0)), ((2007, 1511), (600.0, 600.0))]; edge_ink=0.00000 grayscale_levels=256 nonwhite=0.27000 | edge_ink=0.00000 grayscale_levels=256 nonwhite=0.48921 | edge_ink=0.00000 grayscale_levels=256 nonwhite=0.06825 | edge_ink=0.00275 grayscale_levels=256 nonwhite=0.06572",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ11_tiff_header_hash",
+      "evidence": "4 TIFF files",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ12_png_header_hash",
+      "evidence": "4 PNG files",
+      "status": "PASS"
+    }
+  ],
+  "command": "validate_figure.py --manifest figure_manifest.json --profile publication_figure_profile.json",
+  "exit_code": 0,
+  "figure_id": "battery-batch-isolated-set",
+  "input_sha256": "96655ff4576d31838d72bebe2888832ad59117e364ee7b51fe7a89aab92fd9a5",
+  "manifest_sha256": "47adabfe10af495cf434c396377999bea37836ef95fef361ec4a4df62ca362ba",
+  "profile_sha256": "13cf9d5ec5c21a2a706e7fba6134cddffc5c0a6848f54730ce98f1989cc0d861",
+  "project_id": "ACADEMIC-SKILL-001/CASE-03-battery",
+  "schema_version": "figure_qa_receipt/v1",
+  "status": "PASS",
+  "visualization_spec_sha256": "1159b96a11a897aa3c38eed676eb9664f7143ce06b1132da7bb76f7833567e1f"
+}

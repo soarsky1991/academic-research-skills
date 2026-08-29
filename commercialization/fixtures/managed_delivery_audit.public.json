@@ -1,0 +1,31 @@
+{
+  "schema_version": "managed_delivery_audit/v1",
+  "request_id": "PUBLIC-DEMO-20260829-0001",
+  "mode": "academic",
+  "project": {
+    "project_id": "PALMER-PENGUINS-PUBLIC-DEMO",
+    "title": "Palmer Penguins public delivery audit",
+    "material_class": "public"
+  },
+  "authorization": {
+    "authorized": true,
+    "contains_company_confidential": false,
+    "contains_private_patent": false,
+    "contains_unpublished_claims": false,
+    "contains_account_data": false
+  },
+  "limits": {"source_count": 1, "figure_count": 4, "report_page_count": 1},
+  "artifact_manifest": [
+    {
+      "relative_path": "report.yanzhou.pdf",
+      "sha256": "6a8760333a2c6769119f16e44cf7daf3e882ddffeb6edb1feb17c73e0773c8af",
+      "media_type": "application/pdf"
+    }
+  ],
+  "requested_checks": ["provenance", "evidence_class", "figure_quality", "report_integrity", "privacy"],
+  "payment": {
+    "state": "NOT_STARTED",
+    "price_cny": 19.9,
+    "idempotency_key": "PUBLIC-DEMO-IDEMPOTENCY-0001"
+  }
+}

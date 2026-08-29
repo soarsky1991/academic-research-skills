@@ -1,0 +1,3 @@
+{"schema_version":"evidence_semantics_gate/v1","claim_id":"BAT_COHORT","status":"PASS","support_scope":"direct","locator_sufficient":true,"depth_sufficient":true,"checked_by":"deterministic_validator","checked_at":"2026-08-29T00:00:00+08:00","reasons":[]}
+{"schema_version":"evidence_semantics_gate/v1","claim_id":"BAT_RESULT","status":"PASS","support_scope":"direct","locator_sufficient":true,"depth_sufficient":true,"checked_by":"deterministic_validator","checked_at":"2026-08-29T00:00:00+08:00","reasons":[]}
+{"schema_version":"evidence_semantics_gate/v1","claim_id":"BAT_LIMIT","status":"PASS","support_scope":"direct","locator_sufficient":true,"depth_sufficient":true,"checked_by":"deterministic_validator","checked_at":"2026-08-29T00:00:00+08:00","reasons":[]}

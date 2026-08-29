@@ -1,0 +1,16 @@
+{
+  "schema_version": "case_receipt/v1",
+  "case_id": "CASE-02",
+  "status": "REFERENCED_CANDIDATE",
+  "case_scope": "Public CC0 data and previously rendered publication-figure candidates only.",
+  "source_example_relative_path": "../../academic-research-suite/examples/palmer-penguins",
+  "figure_qa_receipt_relative_path": "../../academic-research-suite/examples/palmer-penguins/publication_figures/figure_qa_receipt.json",
+  "referenced_artifacts": {
+    "penguins_csv_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+    "figure_manifest_sha256": "7ebac89eb8d23a588148b38aa8c268eb1d0b7b267b59e11753ed0fb85e87f891",
+    "visualization_spec_sha256": "fa39daa7eb6703faa94d8ed6b022b91befcf32d8867d25bd769e5afb67cfcb47"
+  },
+  "reuse_rule": "Reference only. Do not copy or alter the graph artifacts; verify their existing QA receipt before presentation.",
+  "origin_adapter_status": "NOT_VERIFIED_NO_RUNTIME",
+  "external_actions": {"network": false, "installation": false, "publish": false, "origin_runtime": false}
+}

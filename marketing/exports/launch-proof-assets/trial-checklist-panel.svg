@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+  .kicker { font-family: "PingFang SC"; font-size: 20px; font-weight: 700; fill: #007F78; letter-spacing: 1px; }
+  .title { font-family: "PingFang SC"; font-size: 54px; font-weight: 700; fill: #142534; }
+  .colhead { font-family: "PingFang SC"; font-size: 25px; font-weight: 700; fill: #142534; }
+  .line { font-family: "PingFang SC"; font-size: 22px; font-weight: 400; fill: #1F2D37; }
+  .muted { fill: #67727A; font-size: 19px; }
+  .footer { font-family: "PingFang SC"; font-size: 18px; font-weight: 500; fill: #FFFFFF; }
+</style>
+<rect width="1600" height="900" fill="#F3F1EA"/>
+<text x="80" y="85" class="kicker">TRIAL DELIVERY CHECKLIST</text>
+<text x="80" y="165" class="title">首发只交付可验证路径，不制造上线假象</text>
+<line x1="80" y1="205" x2="1520" y2="205" stroke="#C8C5BA"/>
+<rect x="80" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="108" y="295" class="colhead">WHAT USER GETS</text><text x="108" y="350" class="line">source packet</text><text x="108" y="399" class="line">evidence ledger</text><text x="108" y="448" class="line">literature matrix</text><text x="108" y="497" class="line">figure receipt</text><text x="108" y="546" class="line">Yanzhou DOCX / PDF</text><rect x="569" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="597" y="295" class="colhead">CURRENT CHANNEL STATE</text><text x="597" y="350" class="line">Figma · READY_FOR_HUMAN_REVIEW</text><text x="597" y="399" class="line">GitHub · staged, not published</text><text x="597" y="448" class="line">SkillHub · dry-run only</text><text x="597" y="497" class="line">RED Skill · manual upload pending</text><rect x="1059" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="1087" y="295" class="colhead">HUMAN GATES</text><text x="1087" y="350" class="line">no auto publish</text><text x="1087" y="399" class="line">no auto charge</text><text x="1087" y="448" class="line">no unpublished patent input</text><text x="1087" y="497" class="line">no credential in package</text><text x="1087" y="546" class="line">human review required</text>
+<rect x="80" y="770" width="1440" height="62" rx="5" fill="#142534"/>
+<text x="108" y="809" class="footer" fill="#FFFFFF">不存在权威公开 URL 时不显示域名｜所有外部写入绑定独立确认卡</text>
+</svg>

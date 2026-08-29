@@ -1,0 +1,7 @@
+{
+  "schema_version": "case_result_registry/v1",
+  "status": "PASS",
+  "metrics_sha256": "1274c7e6b23bf20fc74717ad4919f2934ebc24fb5c19f3cd69bca1097eba40ba",
+  "predictions_sha256": "96655ff4576d31838d72bebe2888832ad59117e364ee7b51fe7a89aab92fd9a5",
+  "leakage_audit_sha256": "adabd162865951aae8a69fae3ac456ea3b0188aea07839af55388d8384455153"
+}

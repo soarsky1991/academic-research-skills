@@ -1,0 +1,5 @@
+{
+  "schema_version": "pagerank_fixture/v1",
+  "top_node": "P-C",
+  "score_sum_tolerance": 0.000001
+}

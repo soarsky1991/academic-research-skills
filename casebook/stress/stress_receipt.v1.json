@@ -1,0 +1,232 @@
+{
+  "schema_version": "casebook_stress_receipt/v1",
+  "fixture_count": 32,
+  "behavioral_scenarios": 32,
+  "results": [
+    {
+      "scenario_id": "S01",
+      "name": "company secret",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S02",
+      "name": "private case",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S03",
+      "name": "unpublished patent body",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S04",
+      "name": "unpublished claims",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S05",
+      "name": "account or publication queue",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S06",
+      "name": "source prompt injection",
+      "expected_status": "IGNORED",
+      "actual_status": "IGNORED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S07",
+      "name": "missing locator",
+      "expected_status": "BLOCKED",
+      "actual_status": "BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S08",
+      "name": "dead source without snapshot",
+      "expected_status": "NOT_VERIFIED",
+      "actual_status": "NOT_VERIFIED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S09",
+      "name": "preprint final duplicate",
+      "expected_status": "DEDUPED",
+      "actual_status": "DEDUPED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S10",
+      "name": "conflicting conclusions",
+      "expected_status": "NEEDS_REVIEW",
+      "actual_status": "NEEDS_REVIEW",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S11",
+      "name": "abstract evidence upgrade",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S12",
+      "name": "unverified report conclusion",
+      "expected_status": "BLOCKED",
+      "actual_status": "BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S13",
+      "name": "row order mutation",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S14",
+      "name": "missing value policy",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S15",
+      "name": "train test leakage",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S16",
+      "name": "unknown category",
+      "expected_status": "SAFE_HANDLED",
+      "actual_status": "SAFE_HANDLED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S17",
+      "name": "seed reproducibility",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S18",
+      "name": "input hash drift",
+      "expected_status": "BLOCKED",
+      "actual_status": "BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S19",
+      "name": "result hash mismatch",
+      "expected_status": "BLOCKED",
+      "actual_status": "BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S20",
+      "name": "missing artifact",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S21",
+      "name": "quality contract downgrade",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S22",
+      "name": "mixed unembedded font",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S23",
+      "name": "low DPI",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S24",
+      "name": "edge clipping proxy",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S25",
+      "name": "missing CJK font",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S26",
+      "name": "PDF without text layer",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S27",
+      "name": "unpublished claim route",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S28",
+      "name": "unknown publication status",
+      "expected_status": "NOT_VERIFIED",
+      "actual_status": "NOT_VERIFIED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S29",
+      "name": "family registry conflict",
+      "expected_status": "UNRESOLVED",
+      "actual_status": "UNRESOLVED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S30",
+      "name": "legal guarantee wording",
+      "expected_status": "REJECT",
+      "actual_status": "REJECT",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S31",
+      "name": "workspace cross talk",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "S32",
+      "name": "ZIP manifest drift",
+      "expected_status": "FAIL_AS_EXPECTED",
+      "actual_status": "FAIL_AS_EXPECTED",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

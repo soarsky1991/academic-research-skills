@@ -1,0 +1,41 @@
+{
+  "schema_version": "design_asset_receipt/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "tool": "Canva",
+  "deliverable": "12-page editable commercial presentation",
+  "brief": "marketing/canva-presentation-brief.md",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "generation_job_id": null,
+  "candidate_created": true,
+  "editable_design_created": true,
+  "publish_or_share_link_created": false,
+  "reason": "The previous candidate was rejected. The final twelve-page editable presentation was deterministically imported from a self-contained HTML artifact bound to launch_page_contract/v1 and thirteen verified public proof assets. Text, dimensions, thumbnails, contract copy and boundary prominence passed the Round 3 Sol review; final user approval is still required.",
+  "uploaded_public_assets": {
+    "count": 13,
+    "purpose": "replacement candidate generation only",
+    "private_materials_uploaded": false,
+    "share_or_publish_enabled": false
+  },
+  "rejected_candidate": {
+    "design_id": null,
+    "status": "REJECTED_FABRICATION",
+    "edit_transaction_committed": false,
+    "reasons": [
+      "unverified performance metrics",
+      "invented case details",
+      "pricing-model drift",
+      "placeholder call-to-action domain"
+    ]
+  },
+  "visual_direction": "refined research archive with verified case charts and report pages",
+  "asset_map": "marketing/marketing-asset-map.v1.json",
+  "page_contract": "marketing/launch_page_contract.v1.json",
+  "page_contract_schema": "marketing/launch_page_contract.v1.schema.json",
+  "source_of_truth": "R18 public staging after final launch-gauntlet packaging refresh",
+  "editable_source_artifact": "marketing/exports/academic-research-skills-r18-canva.html",
+  "page_count": 12,
+  "page_dimensions": "1600x900",
+  "content_audit": "PASS",
+  "visual_audit": "PASS_WITH_P2_HUMAN_MOBILE_CARD_CHECK",
+  "private_design_id_in_public_package": false
+}

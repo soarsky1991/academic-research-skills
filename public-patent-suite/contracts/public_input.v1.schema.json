@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "public_input.v1",
+  "type": "object",
+  "required": ["schema_version", "mode", "prohibited_flags"],
+  "properties": {
+    "schema_version": {"const": "public_input/v1"},
+    "mode": {"enum": ["search_family", "published_claims", "prior_art", "drafting"]},
+    "prohibited_flags": {
+      "type": "object",
+      "required": ["contains_confidential", "contains_unpublished_patent_text", "contains_unpublished_claim_draft", "contains_private_case", "contains_credentials", "contains_social_account_data", "contains_publish_queue"],
+      "additionalProperties": false,
+      "properties": {
+        "contains_confidential": {"const": false},
+        "contains_unpublished_patent_text": {"const": false},
+        "contains_unpublished_claim_draft": {"const": false},
+        "contains_private_case": {"const": false},
+        "contains_credentials": {"const": false},
+        "contains_social_account_data": {"const": false},
+        "contains_publish_queue": {"const": false}
+      }
+    },
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": false
+}

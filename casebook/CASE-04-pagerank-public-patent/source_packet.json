@@ -1,0 +1,72 @@
+{
+  "schema_version": "source_packet/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_id": "public-patent-suite",
+  "mode": "patent",
+  "research_question": "How can public method and public patent records be mapped without a legal conclusion?",
+  "scope": "Public metadata, locators, and short paraphrases only. No patent full text, private material, or drafted claims.",
+  "output_types": [
+    "evidence ledger",
+    "public-record matrix",
+    "research-only visualization brief",
+    "Yanzhou Markdown/DOCX/PDF candidate report"
+  ],
+  "accessed_at": "2026-08-28",
+  "sources": [
+    {
+      "source_id": "SRC-PAGERANK",
+      "title": "The PageRank Citation Ranking: Bringing Order to the Web",
+      "authors": [
+        "Lawrence Page",
+        "Sergey Brin",
+        "Rajeev Motwani",
+        "Terry Winograd"
+      ],
+      "published_at": "1998",
+      "url": "https://infolab.stanford.edu/~backrub/google.html",
+      "identifier": "STANFORD-PAGERANK-1998",
+      "locator": "method-page",
+      "accessed_at": "2026-08-28",
+      "public_status": "public_unverified",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "metadata",
+      "contains_claims": false,
+      "verification_status": "not_verified"
+    },
+    {
+      "source_id": "SRC-US6285999B1",
+      "title": "Method for node ranking in a linked database",
+      "authors": [
+        "Lawrence Page"
+      ],
+      "published_at": "2001",
+      "url": "https://patents.google.com/patent/US6285999B1/en",
+      "identifier": "US6285999B1",
+      "locator": "Claims (29); bibliographic header",
+      "accessed_at": "2026-08-28",
+      "public_status": "public_verified",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "published_claims",
+      "contains_claims": true,
+      "verification_status": "verified"
+    },
+    {
+      "source_id": "SRC-USPTO-6285999-OFFICIAL",
+      "title": "US 6,285,999 B1 official grant document",
+      "authors": [
+        "United States Patent and Trademark Office"
+      ],
+      "published_at": "2001-09-04",
+      "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6285999",
+      "identifier": "US6285999B1",
+      "locator": "front page fields (21), (22), and (60): Related U.S. Application Data",
+      "accessed_at": "2026-08-29",
+      "public_status": "public_verified",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "published_claims",
+      "contains_claims": true,
+      "verification_status": "verified"
+    }
+  ]
+}

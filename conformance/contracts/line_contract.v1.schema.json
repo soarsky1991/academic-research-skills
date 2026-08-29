@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "line_contract/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "line_id", "product_id", "package_id"],
+  "properties": {
+    "schema_version": {"const": "line_contract/v1"},
+    "line_id": {"const": "ACADEMIC_SKILL"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "package_id": {"enum": ["academic-research-suite", "public-patent-suite"]}
+  }
+}

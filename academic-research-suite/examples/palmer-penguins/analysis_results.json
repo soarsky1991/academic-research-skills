@@ -1,0 +1,14 @@
+{
+  "analysis_id": "palmer_penguins_subset_descriptives/v1",
+  "input_sha256": "52c5feb4c37377a7eea28b71946c1d735f49634dbe5f95977ba53017aaeca4f1",
+  "input_rows": 5,
+  "included_rows": 5,
+  "missing_required_measurement_rows": 0,
+  "species": {
+    "Adelie": {
+      "count": 5,
+      "mean_bill_length_mm": 38.98,
+      "mean_body_mass_g": 3580.0
+    }
+  }
+}

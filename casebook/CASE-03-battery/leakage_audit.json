@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "unit": "cell",
+  "feature_cutoff_cycle": 100,
+  "post_cutoff_features": 0,
+  "random_cell_splits": 0,
+  "preprocessing_scope": "training folds only",
+  "oof_rows": 124,
+  "unique_cells": 124
+}

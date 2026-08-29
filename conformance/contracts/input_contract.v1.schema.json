@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "input_contract/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "package_id", "research_question", "contains_confidential", "contains_private_case", "contains_unpublished_patent_text", "contains_unpublished_claim_draft", "contains_social_account_data", "contains_credentials", "contains_publish_queue"],
+  "properties": {
+    "schema_version": {"const": "input_contract/v1"},
+    "package_id": {"enum": ["academic-research-suite", "public-patent-suite"]},
+    "research_question": {"type": "string", "minLength": 1},
+    "contains_confidential": {"const": false},
+    "contains_private_case": {"const": false},
+    "contains_unpublished_patent_text": {"const": false},
+    "contains_unpublished_claim_draft": {"const": false},
+    "contains_social_account_data": {"const": false},
+    "contains_credentials": {"const": false},
+    "contains_publish_queue": {"const": false}
+  }
+}

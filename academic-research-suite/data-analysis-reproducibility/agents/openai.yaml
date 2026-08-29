@@ -1,0 +1,6 @@
+interface:
+  display_name: "数据分析可复现性"
+  short_description: "记录数据处理环境版本与偏离以支持可复现分析，适用于研究协作审阅"
+  default_prompt: "Use $data-analysis-reproducibility to create or audit an analysis record."
+policy:
+  allow_implicit_invocation: true

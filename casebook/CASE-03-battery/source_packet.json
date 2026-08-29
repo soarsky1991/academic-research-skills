@@ -1,0 +1,137 @@
+{
+  "schema_version": "source_packet/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "case_id": "CASE-03",
+  "mode": "academic",
+  "scope": "public LFP/graphite battery sources and a CC BY 4.0 derivative",
+  "accessed_at": "2026-08-28",
+  "sources": [
+    {
+      "source_id": "SEVERSON_PAPER",
+      "title": "Data-driven prediction of battery cycle life before capacity degradation",
+      "authors": [
+        "Severson et al."
+      ],
+      "published_at": "2019-03-25",
+      "url": "https://www.nature.com/articles/s41560-019-0356-8",
+      "locator": "Nature Energy article and Methods; public author manuscript at MIT",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://www.nature.com/articles/s41560-019-0356-8",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "full_text",
+      "contains_claims": false
+    },
+    {
+      "source_id": "SEVERSON_MIT_PDF",
+      "title": "Public author manuscript",
+      "authors": [
+        "Severson et al."
+      ],
+      "published_at": "2019",
+      "url": "https://web.mit.edu/braatzgroup/Severson_NatureEnergy_2019.pdf",
+      "locator": "Methods and Supplementary-method references",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://web.mit.edu/braatzgroup/Severson_NatureEnergy_2019.pdf",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "full_text",
+      "contains_claims": false
+    },
+    {
+      "source_id": "AUTHOR_PROCESSING",
+      "title": "data-driven-prediction-of-battery-cycle-life-before-capacity-degradation",
+      "authors": [
+        "Braatz Group"
+      ],
+      "published_at": "2019",
+      "url": "https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation",
+      "locator": "README; LoadData.m exclusions and batch processing",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "code",
+      "contains_claims": false
+    },
+    {
+      "source_id": "MATR_DATA",
+      "title": "MATR battery dataset",
+      "authors": [
+        "MATR"
+      ],
+      "published_at": "2019",
+      "url": "https://data.matr.io/1/",
+      "locator": "public dataset landing page",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://data.matr.io/1/",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "dataset",
+      "contains_claims": false
+    },
+    {
+      "source_id": "KAGGLE_DERIVATIVE",
+      "title": "Lithium-ion Battery Cycle Life Time Series Dataset",
+      "authors": [
+        "solitaryseeker"
+      ],
+      "published_at": "2025",
+      "url": "https://www.kaggle.com/datasets/solitaryseeker/lithium-ion-battery-cycle-life-time-series-dataset",
+      "locator": "API metadata version 3; CC BY 4.0; 100-cycle CSV",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://www.kaggle.com/datasets/solitaryseeker/lithium-ion-battery-cycle-life-time-series-dataset",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "dataset",
+      "contains_claims": false
+    },
+    {
+      "source_id": "BATTERYML",
+      "title": "BatteryML",
+      "authors": [
+        "Microsoft Research"
+      ],
+      "published_at": "2024",
+      "url": "https://github.com/microsoft/BatteryML",
+      "locator": "README and benchmark framework",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://github.com/microsoft/BatteryML",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "code",
+      "contains_claims": false
+    },
+    {
+      "source_id": "BATTERYLIFE",
+      "title": "BatteryLife",
+      "authors": [
+        "Tan et al."
+      ],
+      "published_at": "2024",
+      "url": "https://github.com/Ruifeng-Tan/BatteryLife",
+      "locator": "README and dataset harmonization scope",
+      "accessed_at": "2026-08-28",
+      "verification_status": "verified",
+      "public_status": "public_verified",
+      "identifier": "https://github.com/Ruifeng-Tan/BatteryLife",
+      "authorization_basis": "publicly_accessible_record",
+      "evidence_depth": "code",
+      "contains_claims": false
+    }
+  ],
+  "package_id": "academic-research-suite",
+  "research_question": "early-cycle prediction under batch isolation",
+  "output_types": [
+    "analysis",
+    "figures",
+    "report"
+  ]
+}

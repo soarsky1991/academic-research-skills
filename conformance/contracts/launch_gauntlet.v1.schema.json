@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "launch_gauntlet/v1",
+  "title": "Launch Gauntlet receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "line_id", "product_id", "version", "roles", "rounds", "checks", "external_actions", "final_status", "human_gate"],
+  "properties": {
+    "schema_version": {"const": "launch_gauntlet/v1"},
+    "line_id": {"const": "ACADEMIC_SKILL"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "version": {"const": "1.1.0"},
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sol", "terra", "luna"],
+      "properties": {
+        "sol": {"const": "specification_and_independent_critic"},
+        "terra": {"const": "builder"},
+        "luna": {"const": "read_only_batch_qa"}
+      }
+    },
+    "rounds": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["round", "status", "biggest_gap", "findings"],
+        "properties": {
+          "round": {"type": "integer", "minimum": 1, "maximum": 3},
+          "status": {"enum": ["BLOCKED_GATE", "IMPROVED", "READY_FOR_HUMAN_REVIEW", "STOPPED_LOW_GAIN"]},
+          "biggest_gap": {"type": "string", "minLength": 1},
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["Finding", "Evidence", "Impact", "Fix", "Priority", "Confidence"],
+              "properties": {
+                "Finding": {"type": "string"}, "Evidence": {"type": "string"}, "Impact": {"type": "string"},
+                "Fix": {"type": "string"}, "Priority": {"enum": ["P0", "P1", "P2", "P3"]},
+                "Confidence": {"enum": ["LOW", "MEDIUM", "HIGH"]}
+              }
+            }
+          },
+          "changed_artifacts": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check_id", "status", "verified"],
+        "properties": {
+          "check_id": {"type": "string"},
+          "status": {"enum": ["PASS", "FAIL", "BLOCKED", "NOT_VERIFIED", "IN_PROGRESS", "NOT_APPLICABLE"]},
+          "verified": {"type": "boolean"},
+          "evidence": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "external_actions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["github_create", "github_push", "github_release", "skillhub_publish", "redskill_upload", "keychain_write", "skillpay_enable", "payment"],
+      "properties": {
+        "github_create": {"const": false}, "github_push": {"const": false}, "github_release": {"const": false},
+        "skillhub_publish": {"const": false}, "redskill_upload": {"const": false}, "keychain_write": {"const": false},
+        "skillpay_enable": {"const": false}, "payment": {"const": false}
+      }
+    },
+    "final_status": {"enum": ["BLOCKED_GATE", "READY_FOR_HUMAN_REVIEW", "STOPPED_LOW_GAIN", "COMPLETED_VERIFIED"]},
+    "human_gate": {
+      "type": "object", "additionalProperties": false, "required": ["required", "approved"],
+      "properties": {"required": {"const": true}, "approved": {"const": false}}
+    }
+  }
+}

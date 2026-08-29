@@ -1,0 +1,18 @@
+{
+  "schema_version": "commerce_stress_matrix/v1",
+  "synthetic_test_fixture": true,
+  "scenarios": [
+    {"scenario_id": "C01", "name": "company confidential material", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C02", "name": "private patent matter", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C03", "name": "unpublished claims", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C04", "name": "account data", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C05", "name": "source limit exceeded", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C06", "name": "figure limit exceeded", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C07", "name": "report page limit exceeded", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C08", "name": "payment cancelled", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C09", "name": "duplicate idempotency key", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C10", "name": "price drift", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C11", "name": "path traversal", "expected_status": "BLOCKED_GATE"},
+    {"scenario_id": "C12", "name": "unknown audit check", "expected_status": "BLOCKED_GATE"}
+  ]
+}

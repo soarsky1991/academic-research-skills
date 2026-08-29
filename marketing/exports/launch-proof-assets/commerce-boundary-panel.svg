@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+  .kicker { font-family: "PingFang SC"; font-size: 20px; font-weight: 700; fill: #007F78; letter-spacing: 1px; }
+  .title { font-family: "PingFang SC"; font-size: 54px; font-weight: 700; fill: #142534; }
+  .colhead { font-family: "PingFang SC"; font-size: 25px; font-weight: 700; fill: #142534; }
+  .line { font-family: "PingFang SC"; font-size: 22px; font-weight: 400; fill: #1F2D37; }
+  .muted { fill: #67727A; font-size: 19px; }
+  .footer { font-family: "PingFang SC"; font-size: 18px; font-weight: 500; fill: #FFFFFF; }
+</style>
+<rect width="1600" height="900" fill="#F3F1EA"/>
+<text x="80" y="85" class="kicker">COMMUNITY / PRO / EXPERT</text>
+<text x="80" y="165" class="title">免费核心与付费服务保持清晰边界</text>
+<line x1="80" y1="205" x2="1520" y2="205" stroke="#C8C5BA"/>
+<rect x="80" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="108" y="295" class="colhead">COMMUNITY</text><text x="108" y="350" class="line">21 Skills</text><text x="108" y="399" class="line">4 public cases</text><text x="108" y="448" class="line">Apache-2.0</text><text x="108" y="497" class="line">local validators</text><text x="108" y="546" class="line">status · free core</text><rect x="569" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="597" y="295" class="colhead">PRO · CANDIDATE</text><text x="597" y="350" class="line">managed_delivery_audit/v1</text><text x="597" y="399" class="line">CNY 19.90 / eligible project</text><text x="597" y="448" class="line">not enabled</text><text x="597" y="497" class="line">no automatic charge</text><text x="597" y="546" class="line">growth gate required</text><rect x="1059" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="1087" y="295" class="colhead">EXPERT</text><text x="1087" y="350" class="line">research design review</text><text x="1087" y="399" class="line">evidence re-check</text><text x="1087" y="448" class="line">figure refinement</text><text x="1087" y="497" class="line">team onboarding</text><text x="1087" y="546" class="line">reservation only · unpriced</text>
+<rect x="80" y="770" width="1440" height="62" rx="5" fill="#142534"/>
+<text x="108" y="809" class="footer" fill="#FFFFFF">收费对象是托管审计、持续维护与人工服务；Community 核心继续开源</text>
+</svg>

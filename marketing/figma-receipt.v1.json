@@ -1,0 +1,54 @@
+{
+  "schema_version": "design_asset_receipt/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "tool": "Figma",
+  "file_key": "wCPRxQQHqXRmPAi7UqwT8M",
+  "file_url": "https://www.figma.com/design/wCPRxQQHqXRmPAi7UqwT8M",
+  "plan": "srwd3003's team",
+  "seat_verified": "Full",
+  "pages": ["Foundations", "Components", "GitHub README", "Marketplace Cards", "Case Gallery", "Plans", "21 Skill Covers", "Evidence Showcase"],
+  "qa_nodes": ["1:42", "1:65", "1:90", "1:117", "4:2", "4:6", "4:186", "10:2", "10:3", "10:20", "10:56", "10:65", "11:2"],
+  "marketplace_cover_count": 21,
+  "marketplace_cover_manifest": "marketing/exports/skill-covers/manifest.v1.json",
+  "marketplace_cover_provenance": {
+    "item_count": 21,
+    "machine_readable_coverage_pct": 100,
+    "required_fields": ["visual_family", "case_id", "source_asset_id", "source_artifact_path", "source_artifact_sha256", "crop_locator", "verification_status"],
+    "validator": "marketing/scripts/validate_cover_provenance.py",
+    "status": "PASS"
+  },
+  "marketplace_cover_visual_system": {
+    "family_count": 4,
+    "families": {
+      "research_evidence": "01-07",
+      "methods_figures": "08-13",
+      "writing_delivery": "14-17",
+      "public_patent": "18-21"
+    },
+    "real_artifact_strip_count": 21,
+    "generic_empty_card_count": 0,
+    "status": "READY_FOR_HUMAN_REVIEW"
+  },
+  "evidence_showcase": {
+    "page_id": "10:2",
+    "frame_count": 4,
+    "real_artifact_coverage_pct": 100,
+    "asset_map": "marketing/marketing-asset-map.v1.json",
+    "exports": [
+      {"path": "marketing/exports/evidence-showcase-01.png", "sha256": "cadc5fae09df892226d550f4f42e39281b376c66d3c7a43f59cfb21d9573ef64"},
+      {"path": "marketing/exports/evidence-showcase-02.png", "sha256": "88db691e79ac4eca8728a8a13de9b2389689feb266dbd23c26faf4e32339903e"},
+      {"path": "marketing/exports/evidence-showcase-03.png", "sha256": "9605502b78c44e0ad0e24a1b1ae4c9b1a33c4bb9bdfae55b1a55f1946e031454"},
+      {"path": "marketing/exports/evidence-showcase-04.png", "sha256": "1735c36e8fc6f7022670c59c58de9d1640201314aeca86b91e4d7d2863d105b7"}
+    ]
+  },
+  "export": {
+    "path": "marketing/exports/github-social-preview-1280x640.png",
+    "width": 1280,
+    "height": 640,
+    "sha256": "2825e0570e92e9b2ae43475fdd603733289a84cf6c38bcb844a423b85838b725",
+    "figma_node_id": "11:2",
+    "real_artifact_id": "MKT-CASE02-MULTIPANEL"
+  },
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "publish_or_share_link_created": false
+}

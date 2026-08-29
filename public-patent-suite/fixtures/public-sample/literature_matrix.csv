@@ -1,0 +1,3 @@
+row_id,source_id,locator,accessed_at,verification_status,reported_item,interpretation_boundary
+MAT-001,SRC-US6285999B1,claims-claim-1,2026-08-28T09:00:00+08:00,verified_public_readback,public patent publication identifier,does not reproduce patent text
+MAT-002,SRC-PAGERANK-STANFORD,pagerank-method-overview,2026-08-28T09:00:00+08:00,public_url_recorded,public ranking-method reference,does not establish prior-art priority

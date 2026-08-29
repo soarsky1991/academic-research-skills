@@ -1,0 +1,15 @@
+{
+  "schema_version": "casebook_scorecard/v1",
+  "purpose": "candidate evidence for human review; not a release decision",
+  "required_dimensions": [
+    {"id": "SC01", "criterion": "case identity, scope, and public-source boundary are explicit"},
+    {"id": "SC02", "criterion": "every report conclusion links to evidence_ledger/v2 claim IDs"},
+    {"id": "SC03", "criterion": "source identifiers, locators, access dates, and verification status are recorded"},
+    {"id": "SC04", "criterion": "academic reports have Markdown, DOCX, and searchable PDF candidates"},
+    {"id": "SC05", "criterion": "Palmer reference binds to its existing figure QA receipt and hashes"},
+    {"id": "SC06", "criterion": "public-patent case remains NON_LEGAL_RESEARCH and WAITING_FOR_HUMAN"},
+    {"id": "SC07", "criterion": "CASE-03 records a real batch-isolated execution, leakage audit, honest negative result boundary, and reproducible artifact hashes"},
+    {"id": "SC08", "criterion": "stress fixture suite has all 32 safe synthetic cases"}
+  ],
+  "decision_rule": "All dimensions require independent review. A runner exit code is not an approval."
+}

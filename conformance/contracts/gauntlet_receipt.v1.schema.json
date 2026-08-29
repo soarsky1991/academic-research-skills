@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "gauntlet_receipt/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "line_id", "product_id", "package_id", "package_version", "run_id", "started_at", "finished_at", "roles", "input_boundary", "rounds", "checks", "coverage", "external_actions", "final_status", "limitations", "human_gate", "manifest_sha256"],
+  "properties": {
+    "schema_version": {"const": "gauntlet_receipt/v1"},
+    "line_id": {"const": "ACADEMIC_SKILL"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "package_id": {"const": "academic-research-suite+public-patent-suite"},
+    "package_version": {"type": "string", "minLength": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": "string", "format": "date-time"},
+    "roles": {"type": "object", "additionalProperties": false, "required": ["sol", "terra", "luna"], "properties": {"sol": {"type": "string"}, "terra": {"type": "string"}, "luna": {"type": "string"}}},
+    "input_boundary": {"type": "object", "required": ["private_materials_seen"], "properties": {"private_materials_seen": {"const": false}}, "additionalProperties": true},
+    "rounds": {"type": "array", "maxItems": 3, "items": {"$ref": "#/$defs/round"}},
+    "checks": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+    "coverage": {"type": "object", "required": ["provenance_pct", "prohibited_rejection_pct", "fabrication_findings", "privacy_findings", "p0", "p1"], "additionalProperties": false, "properties": {"provenance_pct": {"type": "number", "minimum": 0, "maximum": 100}, "prohibited_rejection_pct": {"type": "number", "minimum": 0, "maximum": 100}, "fabrication_findings": {"type": "integer", "minimum": 0}, "privacy_findings": {"type": "integer", "minimum": 0}, "p0": {"type": "integer", "minimum": 0}, "p1": {"type": "integer", "minimum": 0}}},
+    "external_actions": {"type": "object", "additionalProperties": false, "required": ["login", "publish", "deploy", "billing", "upload", "install", "push", "submit"], "properties": {"login": {"const": false}, "publish": {"const": false}, "deploy": {"const": false}, "billing": {"const": false}, "upload": {"const": false}, "install": {"const": false}, "push": {"const": false}, "submit": {"const": false}}},
+    "final_status": {"enum": ["READY_FOR_HUMAN_REVIEW", "STOPPED_LOW_GAIN", "BLOCKED_GATE"]},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "human_gate": {"type": "object", "required": ["required", "approved"], "properties": {"required": {"const": true}, "approved": {"const": false}}, "additionalProperties": false},
+    "manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "$defs": {
+    "finding": {"type": "object", "additionalProperties": false, "required": ["Finding", "Evidence", "Impact", "Fix", "Priority", "Confidence"], "properties": {"Finding": {"type": "string"}, "Evidence": {"type": "string"}, "Impact": {"type": "string"}, "Fix": {"type": "string"}, "Priority": {"enum": ["P0", "P1", "P2", "P3"]}, "Confidence": {"enum": ["high", "medium", "low"]}}},
+    "round": {"type": "object", "additionalProperties": false, "required": ["round", "builder", "critic", "qa", "findings", "BIGGEST_GAP", "changed_artifacts", "round_status"], "properties": {"round": {"type": "integer", "minimum": 1, "maximum": 3}, "builder": {"type": "string"}, "critic": {"type": "string"}, "qa": {"type": "string"}, "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}}, "BIGGEST_GAP": {"type": "string", "minLength": 1}, "changed_artifacts": {"type": "array", "items": {"type": "string"}}, "round_status": {"enum": ["IMPROVED", "NO_MATERIAL_GAIN", "PASS", "BLOCKED"]}}},
+    "check": {"type": "object", "additionalProperties": false, "required": ["check_id", "tier", "category", "method", "target", "status", "exit_code", "executed_at", "verified"], "properties": {"check_id": {"type": "string"}, "tier": {"enum": ["T1", "T2", "T3"]}, "category": {"type": "string"}, "method": {"type": "string"}, "target": {"type": "string"}, "status": {"enum": ["PASS", "FAIL", "BLOCKED", "NOT_VERIFIED", "NOT_APPLICABLE"]}, "exit_code": {"type": ["integer", "null"]}, "executed_at": {"type": "string", "format": "date-time"}, "environment": {"type": "object"}, "artifact_paths": {"type": "array", "items": {"type": "string"}}, "sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"}, "verified": {"type": "boolean"}, "observation": {"type": "string"}, "not_verified_reason": {"type": "string"}}}
+  }
+}

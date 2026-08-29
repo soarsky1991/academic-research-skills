@@ -1,0 +1,2176 @@
+{
+  "schema_version": "public_staging_manifest/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_version": "1.1.0",
+  "file_count": 430,
+  "skill_count": 21,
+  "openai_yaml_count": 21,
+  "total_size": 15353349,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 223,
+      "sha256": "6c85411cfdb42eaf1f8a3c919bf4aae8b0accb72bef1707842679bf334dc3221"
+    },
+    {
+      "path": "CITATION.cff",
+      "size": 553,
+      "sha256": "b6f69457e371d3b2ea18305806a2f14b326ffc7a4d3e991e54c45ced8ecdcf27"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 632,
+      "sha256": "2bdf11644f80035c2df118e221fe746e1735358f8651be8560736015a46e73c8"
+    },
+    {
+      "path": "LICENSE",
+      "size": 10871,
+      "sha256": "a6e8c28c8ff5d1d0db3425a28beb18e35bc2c1722225701828c7c2c1741eb035"
+    },
+    {
+      "path": "NOTICE",
+      "size": 579,
+      "sha256": "6d9c7ebbc24ec389045ed2f25fa20beb507b151198845e11ef74b54703111930"
+    },
+    {
+      "path": "README.md",
+      "size": 3443,
+      "sha256": "46b32268c9ba930207fa8a907550032fc4918544a259a2c5761b4bcc83a03c40"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 797,
+      "sha256": "6bcf50696378883d829ed28e94a1be415e685a72dbc21fefeaed477e6e661c7b"
+    },
+    {
+      "path": "academic-research-suite/THIRD_PARTY_NOTICES.md",
+      "size": 687,
+      "sha256": "738a66455a796eae41f9c0d740f612ed44824bfd345b45f8612e4aebec22cf8b"
+    },
+    {
+      "path": "academic-research-suite/academic-manuscript-writing/SKILL.md",
+      "size": 1047,
+      "sha256": "f7d5bde75fb2bbc174e01f57570373b3766e1aa4b735ba770fc2e8557bc583c2"
+    },
+    {
+      "path": "academic-research-suite/academic-manuscript-writing/agents/openai.yaml",
+      "size": 314,
+      "sha256": "d842b8a9f060c1e868f239d3cef3aaa219f4fcc3b3a6c9ca5ec195123ca0e557"
+    },
+    {
+      "path": "academic-research-suite/academic-manuscript-writing/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/academic-paper-deep-read/SKILL.md",
+      "size": 631,
+      "sha256": "be853f6163b800a90dcfd8014cc9bbd0a320f0855ede194d1265b576f5394e51"
+    },
+    {
+      "path": "academic-research-suite/academic-paper-deep-read/agents/openai.yaml",
+      "size": 304,
+      "sha256": "5b21ba975564b4e45d005089bcc919374a899d0b79cf293fbb6b418262c361b0"
+    },
+    {
+      "path": "academic-research-suite/academic-paper-deep-read/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/academic-research-orchestrator/SKILL.md",
+      "size": 1655,
+      "sha256": "35467dc14d6b79b6523ddeae9b52a998de9f2fa693b03f23f7d5696f61e268f7"
+    },
+    {
+      "path": "academic-research-suite/academic-research-orchestrator/agents/openai.yaml",
+      "size": 300,
+      "sha256": "28d89369a6061c412472f813a779a1cb1724d35e73335b11ad37fffa309cceab"
+    },
+    {
+      "path": "academic-research-suite/academic-research-orchestrator/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/citation-claim-integrity/SKILL.md",
+      "size": 1009,
+      "sha256": "8ccc68a0b2205fa0d4ee8dfe32636c3874b4ca20f645a81d8203f456bd8fa8a6"
+    },
+    {
+      "path": "academic-research-suite/citation-claim-integrity/agents/openai.yaml",
+      "size": 318,
+      "sha256": "f96820c01926af1ebf5911505b69cd3a248687e93f20f8bf69962f6673df02c8"
+    },
+    {
+      "path": "academic-research-suite/citation-claim-integrity/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/contracts/data_lineage_manifest.v1.schema.json",
+      "size": 1428,
+      "sha256": "5af8e6f8a85758f70154d99c234964ed247c5389d2959b10ccd32fb72bf7deff"
+    },
+    {
+      "path": "academic-research-suite/contracts/figure_manifest.v1.schema.json",
+      "size": 2359,
+      "sha256": "c7703d82127f318ac8855bb72ef252de5e2bf319b9659254dbe4cd8c9142d3d6"
+    },
+    {
+      "path": "academic-research-suite/contracts/figure_qa_receipt.v1.schema.json",
+      "size": 3304,
+      "sha256": "eb425f1606ddab40f0dcedc2b341b349d97033e5be9a7993cf102ecc793f30c1"
+    },
+    {
+      "path": "academic-research-suite/contracts/origin_adapter_receipt.v1.schema.json",
+      "size": 873,
+      "sha256": "28b574700c76e1da64a594d2a77572f944c9fbe00ac3e9edf200d4feba05a3b3"
+    },
+    {
+      "path": "academic-research-suite/contracts/public_patent_figure_handoff.v1.schema.json",
+      "size": 2580,
+      "sha256": "e43a7e63843e441130a82d7eb350e5ff589677604a893eb61f74557f6dc33b2f"
+    },
+    {
+      "path": "academic-research-suite/contracts/publication_figure_profile.v1.schema.json",
+      "size": 1901,
+      "sha256": "f3e410feb8ea89addbae8102de313fb305c4986022f74d747e7d75f6089475e9"
+    },
+    {
+      "path": "academic-research-suite/contracts/reference-map.md",
+      "size": 3277,
+      "sha256": "586fbc91ae478a25db19a698d10537ee2ad777e7186571625ee8ea4e92ae25b5"
+    },
+    {
+      "path": "academic-research-suite/contracts/visualization_spec.v1.schema.json",
+      "size": 3645,
+      "sha256": "635fdb4715246eaa44c52f2223ffdca822d014455879dac36af81a44b2aee21d"
+    },
+    {
+      "path": "academic-research-suite/data-analysis-reproducibility/SKILL.md",
+      "size": 631,
+      "sha256": "e0cf93e4c257b22e879f4eb65927ac245fbb91912d211ab19177bf7881f76463"
+    },
+    {
+      "path": "academic-research-suite/data-analysis-reproducibility/agents/openai.yaml",
+      "size": 307,
+      "sha256": "31b76c2cfc230f4aa8039618c3e3bb2856392d8438ef61da8c16e59a2ab083ff"
+    },
+    {
+      "path": "academic-research-suite/data-analysis-reproducibility/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/docs/installation.md",
+      "size": 2179,
+      "sha256": "5f50c44cc4e07ebc976a60eb476b3261bc0e94a5ecb74514a0403da15c149641"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/README.md",
+      "size": 1647,
+      "sha256": "9dfe34cce01918fad376aee3e7187bf9daa7b58f03e6af0897cc998b3fecc5e6"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/analysis_results.json",
+      "size": 360,
+      "sha256": "370461a69072718438253ef7aa67c51dbbb2af14f684c31664749e29de89a11c"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/analyze_subset.py",
+      "size": 1945,
+      "sha256": "e10455c6b46bdc33373a1125d2c0fa7676bc3cba1b3f9c49735e3d74865d486c"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/evidence_ledger.jsonl",
+      "size": 2052,
+      "sha256": "62c7e1630a81fa7e034bbab081de323ffb79942b98ca041101e7c97c413f7a22"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/evidence_semantics_gate.jsonl",
+      "size": 1265,
+      "sha256": "5fdf0d0edb9b1331ea2c9203ed47ebd37f0e69b92b0afd1f93330562d316876b"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/input_subset.csv",
+      "size": 313,
+      "sha256": "52c5feb4c37377a7eea28b71946c1d735f49634dbe5f95977ba53017aaeca4f1"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/literature_matrix.csv",
+      "size": 430,
+      "sha256": "28cb83d8f1a69ce2e19a14637bdc4f3c9c434ea9051291877854676e7b663594"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/penguins.csv",
+      "size": 15241,
+      "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figure_profile.json",
+      "size": 708,
+      "sha256": "6ed3dd0582a1a7e70a1ce8da8e1f5aba0eda9da9ad604a1bde389b283f4f2f19"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/correlation_heatmap.pdf",
+      "size": 35396,
+      "sha256": "50735529f9b3a91749dc01f144d2e310a0f310679eebac5e28be397a21b9325a"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/correlation_heatmap.png",
+      "size": 187860,
+      "sha256": "b4fbb0bfa0171be33a605e5bbd9a66407507f2bdc0ccc887977d1ec24aca1e58"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/correlation_heatmap.svg",
+      "size": 52400,
+      "sha256": "293028e4bb6a6796199647b2b311466a59eafc042aafa16da970b2ae17f54933"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/data_lineage_manifest.json",
+      "size": 3535,
+      "sha256": "fdd3fe0831fa53ab5f2d1ed133a1edcc8da29461d4fb905f2d9fb6e981fceafb"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/figure_manifest.json",
+      "size": 3652,
+      "sha256": "715a26d978339d1d9c1e030bc0d080f05cf65d56c4463eb34c02ec9664317515"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/figure_qa_receipt.json",
+      "size": 5798,
+      "sha256": "f6678de3d302e9c56f404de67d9323b447ada18450f6e6da7cffc60d9f374c4f"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/grouped_errorbar.pdf",
+      "size": 35713,
+      "sha256": "354412ec89d07248b352e293fe1bea6e48d6abf15cc01f7ec18e29fe9e813675"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/grouped_errorbar.png",
+      "size": 94572,
+      "sha256": "99e08ccf9271ace678bf09cae2b48022d869f84bd45072df8e5cba982b2ccbc6"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/grouped_errorbar.svg",
+      "size": 39255,
+      "sha256": "ce85ed29cb03a5d3cfec62a893685952c8301018607006db8df798f03efa493e"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.pdf",
+      "size": 55544,
+      "sha256": "b081657908e7435ffe1a4b0b243a230faf8b2942c20bf462cb8a9cc261c6ba67"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "size": 310779,
+      "sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.svg",
+      "size": 144023,
+      "sha256": "0ea15489f20199c13d673063d38c82032dcf0aa52f190fbff8ee9b29d40fa8ef"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/scatter_regression_ci.pdf",
+      "size": 69048,
+      "sha256": "1d860b2b210be9fcd9db8b33221c2860bf7d0b364066cd131c8e258bdac407d8"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/scatter_regression_ci.png",
+      "size": 333277,
+      "sha256": "8ee93de9a4274053a2290c3026706bdf67ae2bf97f191aa0b47adeddd06022da"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/scatter_regression_ci.svg",
+      "size": 227691,
+      "sha256": "efad6d748709be31e3de2b0f1ee37808b32133e0154598799ead72ee585a0222"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/question_brief.md",
+      "size": 474,
+      "sha256": "2b99b25c59ba6197a9a6dd1b43724a451bd2896cd77b27b24ece3d24bee9bf82"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/report.md",
+      "size": 803,
+      "sha256": "07d0e20419398c6ab55cc770a087a833b50cb828ecccdc5e6356feb27ea53e1b"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/report.yanzhou.docx",
+      "size": 335791,
+      "sha256": "a1155ca34173c061003bfc50813aeb51283d30afa1283f75e15106e6568240ad"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/report.yanzhou.pdf",
+      "size": 444328,
+      "sha256": "6a8760333a2c6769119f16e44cf7daf3e882ddffeb6edb1feb17c73e0773c8af"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/source_packet.json",
+      "size": 1325,
+      "sha256": "46f0250761207a40721c564e357c32cacbc45620493c8a6b191d520251bfe48a"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/source_snapshot.json",
+      "size": 368,
+      "sha256": "fe3893c45bf245b5b37c066f831592bd0a34416b1558ed8e360c0054d72c130c"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/sources.jsonl",
+      "size": 447,
+      "sha256": "067b17b1f652d96a6d40f1d088051f24a61a27febd74b38896148e086a344576"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/visualization_brief.md",
+      "size": 1066,
+      "sha256": "70be64328d42f840f6ad191a2ad39d96af6a4c7c2bbb9eb01234b5335110f4cb"
+    },
+    {
+      "path": "academic-research-suite/examples/palmer-penguins/visualization_spec.json",
+      "size": 4170,
+      "sha256": "3e0f76d302d93d3fc6375c6bf355ab6cf617d5317898aaed6871782a081ce74e"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/README.md",
+      "size": 1169,
+      "sha256": "6ed55131af1cac9cb70bcda6edd1fa71b4b6a1456e060b5989d27f89eb8d91b1"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/evidence_ledger.jsonl",
+      "size": 1831,
+      "sha256": "eef81e28131cc4685da9c2ac9e444f06da63654c306ade7ae94c4c7f49f09f73"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/evidence_semantics_gate.jsonl",
+      "size": 1117,
+      "sha256": "f0a4c54cd4243f4d97817b8b96063e24821ac03a5e1036777ac7fc01713cb6ff"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/literature_matrix.csv",
+      "size": 587,
+      "sha256": "137ebd4fe446fd83a6e85a5c8155d0d64742d7d9c53e240de8c29934c177e529"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/question_brief.md",
+      "size": 685,
+      "sha256": "db89f95322d9cacd004955c16ecbb20dc21d38d8765742fbddd37dd63e5c62a8"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/report.md",
+      "size": 1230,
+      "sha256": "77cef7a6effd86a23c68266c12ed7b3c9eae245e5a7fc8cfd75ee6a9e134d72a"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/report.yanzhou.docx",
+      "size": 39729,
+      "sha256": "e400ef81865ed9271d4fd90324d181969dad9eac3820b9864dd19d7027bd2be7"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/report.yanzhou.pdf",
+      "size": 113021,
+      "sha256": "e054672d1fa2d4c0079d2ce449af6bb8bf964b6a164ac19e90e5ba862cc84715"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/source_packet.json",
+      "size": 1943,
+      "sha256": "2635c418c09af6d4ee30f97e41d30e925133207283a2559f67668960ac641a75"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/sources.jsonl",
+      "size": 1081,
+      "sha256": "368963f561899e7313e0b3c858b8341b1a5411ed8d6b70de18de872b46138bdc"
+    },
+    {
+      "path": "academic-research-suite/examples/rag-dpr-fid/visualization_brief.md",
+      "size": 834,
+      "sha256": "58c232c5f2c514d47e6efad733659eb8b71256e6b13577293473100252584928"
+    },
+    {
+      "path": "academic-research-suite/figure-publication-qa/SKILL.md",
+      "size": 775,
+      "sha256": "a944b0d7d0ab7bdc9078d4cce0d397ac301e73d6a72fb745f7d9992b196cfafc"
+    },
+    {
+      "path": "academic-research-suite/figure-publication-qa/agents/openai.yaml",
+      "size": 312,
+      "sha256": "a2ce812e606607236f451eea55419364d8e8f5a913c4d623b33b7aaa1737085c"
+    },
+    {
+      "path": "academic-research-suite/figure-publication-qa/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/figure-publication-qa/scripts/validate_figure.py",
+      "size": 18926,
+      "sha256": "6f0416f6e5a7d875c0801a74a2c251afb90c3caf5fe8f631d9b3e994a2bcf3ab"
+    },
+    {
+      "path": "academic-research-suite/literature-synthesis-gap-map/SKILL.md",
+      "size": 602,
+      "sha256": "2010092aad67eb056b94f4228b817ff05a29ede5e812207dbbb16f8ea4e58165"
+    },
+    {
+      "path": "academic-research-suite/literature-synthesis-gap-map/agents/openai.yaml",
+      "size": 316,
+      "sha256": "b480c447b31e41f1cd8d56edacd68cd781929759139390175e62b48ee8e29e15"
+    },
+    {
+      "path": "academic-research-suite/literature-synthesis-gap-map/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/origin-project-adapter/SKILL.md",
+      "size": 709,
+      "sha256": "53da7233f0f7ea060eb2eccafc6fd33a0f89f2ae3819ca84da3f8497ba85e1e3"
+    },
+    {
+      "path": "academic-research-suite/origin-project-adapter/agents/openai.yaml",
+      "size": 316,
+      "sha256": "472d5de7b5248bda267ab021d284232913d678e083444ac7432b6966f3c2feef"
+    },
+    {
+      "path": "academic-research-suite/origin-project-adapter/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/origin-project-adapter/scripts/detect_origin.py",
+      "size": 1212,
+      "sha256": "d3a0b3b1b94f117922a77911a4c034570a3f03cb5f020a30df7948448c4be234"
+    },
+    {
+      "path": "academic-research-suite/peer-review-revision/SKILL.md",
+      "size": 616,
+      "sha256": "cc1fd3413cb5a5158da7156482594f355e2edda846a14b015112fdf03334fbdf"
+    },
+    {
+      "path": "academic-research-suite/peer-review-revision/agents/openai.yaml",
+      "size": 313,
+      "sha256": "eaccfd34eb8632cddd12d4c1a5596a85fb0c3b5e72b83f35952babb90d9204ea"
+    },
+    {
+      "path": "academic-research-suite/peer-review-revision/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/research-delivery-package/SKILL.md",
+      "size": 2354,
+      "sha256": "3113d8d6963f5957e56b9f17797637845b8804a77021045476205a658e188879"
+    },
+    {
+      "path": "academic-research-suite/research-delivery-package/agents/openai.yaml",
+      "size": 306,
+      "sha256": "235d596968f180938cc80b2b36bba7cafbd2a8de3718fb4a3a810e935e205be0"
+    },
+    {
+      "path": "academic-research-suite/research-delivery-package/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/research-delivery-package/references/managed-delivery-audit.md",
+      "size": 945,
+      "sha256": "7f94f46730f99255856b89031fed2372b5d4a29c9f2904b16dcaeda15a899b51"
+    },
+    {
+      "path": "academic-research-suite/research-evidence-ledger/SKILL.md",
+      "size": 872,
+      "sha256": "77d78bda6f7affe811cf5bcdf9e1cf592c310861693ad8b5b897e697951f6040"
+    },
+    {
+      "path": "academic-research-suite/research-evidence-ledger/agents/openai.yaml",
+      "size": 292,
+      "sha256": "6b02995105588927ed5eeba6cad4c13f37c0e300ac02ae4ff4153c5278737bc2"
+    },
+    {
+      "path": "academic-research-suite/research-evidence-ledger/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/research-methods-design/SKILL.md",
+      "size": 670,
+      "sha256": "74c815d96ff4863548a4b301cfc965fc799be195e1ae9971d291760cc700a858"
+    },
+    {
+      "path": "academic-research-suite/research-methods-design/agents/openai.yaml",
+      "size": 307,
+      "sha256": "5e6f91f703d49021cca803bd1cc37c370d0e772b5e51d2a9a9c58f79760f4589"
+    },
+    {
+      "path": "academic-research-suite/research-methods-design/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/research-protocol-preregistration/SKILL.md",
+      "size": 687,
+      "sha256": "069113dd39600bd76cee96cf346a123d179b74efb0702074862bb3668407667d"
+    },
+    {
+      "path": "academic-research-suite/research-protocol-preregistration/agents/openai.yaml",
+      "size": 309,
+      "sha256": "399c512dc7b57554a8db75c4a582bb9edbbba0ba4585c991eaabc20be0593488"
+    },
+    {
+      "path": "academic-research-suite/research-protocol-preregistration/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/research-question-framing/SKILL.md",
+      "size": 687,
+      "sha256": "bcb8975587c657254bd819e078045fa69afd47bdd4c627ded6d75b564e9a67a1"
+    },
+    {
+      "path": "academic-research-suite/research-question-framing/agents/openai.yaml",
+      "size": 302,
+      "sha256": "241eb3ae2b187b7db086241007f31b62d58f69c83d8bcc98ab67f6cb7fe813e7"
+    },
+    {
+      "path": "academic-research-suite/research-question-framing/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/scholarly-search-screen/SKILL.md",
+      "size": 678,
+      "sha256": "ee3c3992145ffc28355512e3a158739210bc71ae7f64c1264d5ea9e3ed86f43f"
+    },
+    {
+      "path": "academic-research-suite/scholarly-search-screen/agents/openai.yaml",
+      "size": 314,
+      "sha256": "501e2d05a6fc8125aa57556f857ac17e06bbd69ac16b75d12f759712f0130ce5"
+    },
+    {
+      "path": "academic-research-suite/scholarly-search-screen/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/SKILL.md",
+      "size": 815,
+      "sha256": "de639797f706c3ef543ce4f84cb27cc1f8c59f6cf3379ce6d5c1612a5c24eb22"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/agents/openai.yaml",
+      "size": 302,
+      "sha256": "8a3f1e4561094bbb36ce6a30a313645bb846167d50a88ec204562314fd4db290"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/references/runtime.md",
+      "size": 582,
+      "sha256": "a499696ad9c4f526b7620f9f4aa4a2330fbc6a0838e380baf2d9c6105ad8afb0"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/scripts/render_palmer_publication_figures.py",
+      "size": 12675,
+      "sha256": "3cff59788da4b4090cc0349090e4dd486296ea2e9d711691549280e7cfd86cc9"
+    },
+    {
+      "path": "academic-research-suite/scientific-plot-rendering/scripts/render_palmer_scatter.py",
+      "size": 11389,
+      "sha256": "1ad182df6b7ec7dc542a946f77ea5e007de02ec29a2c49f56583a29e5eb97d2a"
+    },
+    {
+      "path": "academic-research-suite/scientific-visualization/SKILL.md",
+      "size": 796,
+      "sha256": "f7889fc8a4e9667e7ea1d5da9018777dbd697ca6b51dd4616ed57610824484d2"
+    },
+    {
+      "path": "academic-research-suite/scientific-visualization/agents/openai.yaml",
+      "size": 306,
+      "sha256": "d2e724b3edba4c302d290093ccd74545f21412be7da04813561bbd2446a20695"
+    },
+    {
+      "path": "academic-research-suite/scientific-visualization/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "academic-research-suite/scripts/build_palmer_yanzhou.py",
+      "size": 10777,
+      "sha256": "a03ac6af913591ed8fea67e4788ddf2cad379fe192b87b897f55b21d323a5c11"
+    },
+    {
+      "path": "academic-research-suite/scripts/build_yanzhou_example.py",
+      "size": 9144,
+      "sha256": "70266cae4176ac9991cdcd0fc8779997d26ac9d38b13d5016995360b0a3b4d1f"
+    },
+    {
+      "path": "academic-research-suite/scripts/build_yanzhou_pdf.py",
+      "size": 7009,
+      "sha256": "b0ab8797fee578b8b5e2a9b2b8775ebf8adb0f5524fac9002eab9f1580b55b84"
+    },
+    {
+      "path": "academic-research-suite/suite_manifest.v1.json",
+      "size": 10308,
+      "sha256": "32f8c9cbda40ee098d77fae428fff395627760b2fb8bfded0c96f7adef269b3a"
+    },
+    {
+      "path": "academic-research-suite/tests/fixtures/fid_decoder_stage_negative.json",
+      "size": 635,
+      "sha256": "81cbbe233fd4b298cfea919d572ddad934f1ba886f730bb9401ac35010d80e66"
+    },
+    {
+      "path": "academic-research-suite/tests/test_static.py",
+      "size": 11949,
+      "sha256": "8380c0477a7e8121287149d0c92e31856d1137a462cbe8695336da2306e5f38b"
+    },
+    {
+      "path": "casebook/CASE-01-rag/case_receipt.json",
+      "size": 1491,
+      "sha256": "7ba08c4d4684cd51210888fbc70523975310ac477f3baa988468d3fbc7782bcd"
+    },
+    {
+      "path": "casebook/CASE-01-rag/evidence_ledger.jsonl",
+      "size": 7257,
+      "sha256": "ab1dcf983a1e6c1daff5607a6861be0c84779008ad159558933709157979a730"
+    },
+    {
+      "path": "casebook/CASE-01-rag/evidence_semantics_gate.jsonl",
+      "size": 4334,
+      "sha256": "901e017c14c6bb6b6a25298244207417ded6e1119a53a29370df551fb8e6c099"
+    },
+    {
+      "path": "casebook/CASE-01-rag/figure_evidence_semantics_gate.jsonl",
+      "size": 1399,
+      "sha256": "b673d9482290107616ca2524de63631ba3263e51136d6bbcb6a3d5115f952731"
+    },
+    {
+      "path": "casebook/CASE-01-rag/literature_matrix.csv",
+      "size": 1330,
+      "sha256": "3e89af4edb6c4924f23016fffac9ecb65d599fbaff7b4ca68f70db72d5b15076"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figure_profile.json",
+      "size": 746,
+      "sha256": "7cebda256212bea029de5a49c9c34b51e38a7630cbdbdd67ce455e96b1e4dbf9"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/data_lineage_manifest.json",
+      "size": 3494,
+      "sha256": "2e9e27b15177dab11b288ad9f0fb5443dcf6648164027abe201d9e2fb81dce50"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/evidence_aggregation.pdf",
+      "size": 32168,
+      "sha256": "0be098fd972015591d49ac3a09eb5e5df8a2f401438347c6644523c7169cd4a2"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/evidence_aggregation.png",
+      "size": 172936,
+      "sha256": "6be65e17d9ca1ae0c1bbbc1eb425d67e90179d58fc2399e5d1ac31f2d98ec9b7"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/evidence_aggregation.svg",
+      "size": 109083,
+      "sha256": "20a9fdf0d850e912f445bd022128ab4534162596b6ed9c377db2d8bbce8c6b66"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/external_evidence_access.pdf",
+      "size": 33919,
+      "sha256": "7962dc3ee037d92bb8b951ce13354c31ce0cdb23bb10e7c3312e9fc340b7347c"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/external_evidence_access.png",
+      "size": 176068,
+      "sha256": "c73d32c25482b995e8be8d59767099a6db6d74a1d1581b2e1649dfbb3a35ca31"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/external_evidence_access.svg",
+      "size": 111871,
+      "sha256": "224b68220dc46eb7fc4309c679ab8159655fc3a3c121df60fd5f19b495ff7cfe"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/figure_manifest.json",
+      "size": 3709,
+      "sha256": "dc371b99e9259bd1e8080eb9ef8f57d064acb91d00e67c50f6a4e11e1028fc13"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/figure_qa_receipt.json",
+      "size": 5878,
+      "sha256": "16aef72e4d17632f571e5efc657c707705d21da442538604cc7d7cb6cd98d01b"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/provenance_evaluation.pdf",
+      "size": 32580,
+      "sha256": "48b78b7b4bbdcf9bd1c8709de100c012f75d83891fba725a510e3cd057e5a6fe"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/provenance_evaluation.png",
+      "size": 172845,
+      "sha256": "e8b196e3fa31106634dbe9ce479fcca68d7a2330be74e48a9777eb9b5f0a8715"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/provenance_evaluation.svg",
+      "size": 110124,
+      "sha256": "e48e12782580b0baf065ffca71750738a96806f3db948874b994c47f8dd7bcc1"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/retrieval_representation.pdf",
+      "size": 32819,
+      "sha256": "50e140195b4d1483a784c21d5013e7ede474af9f402e72f50a7c7fbf273aadc9"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/retrieval_representation.png",
+      "size": 167628,
+      "sha256": "c6651a6670728c6847539e36f47a0e954783d5ce333938fb940053760c0fdfca"
+    },
+    {
+      "path": "casebook/CASE-01-rag/publication_figures/retrieval_representation.svg",
+      "size": 110090,
+      "sha256": "117ba737b931da268469412dc1344f937adc525dc978356d7496d7de50493cb1"
+    },
+    {
+      "path": "casebook/CASE-01-rag/question_brief.md",
+      "size": 656,
+      "sha256": "f3f2941b7ca59b59bf5434fd3f3b18eb594d1a23ddc96cd402726b3e88084a6c"
+    },
+    {
+      "path": "casebook/CASE-01-rag/report.md",
+      "size": 2940,
+      "sha256": "2f4ed92c4b7d2ecfc5a108986f027532763842be0b7c97ab10d1549a7b9941d0"
+    },
+    {
+      "path": "casebook/CASE-01-rag/report.yanzhou.docx",
+      "size": 40313,
+      "sha256": "742a400e95fad4e60851cafaa0be2d1a52dca936c869450b93175252d2b6f260"
+    },
+    {
+      "path": "casebook/CASE-01-rag/report.yanzhou.pdf",
+      "size": 140136,
+      "sha256": "da8177b6114630f5888d534e4c283933387358ddf38b1c233445cfa848b837b5"
+    },
+    {
+      "path": "casebook/CASE-01-rag/scripts/render_roadmap.py",
+      "size": 7474,
+      "sha256": "d9d4eabbb383f347c66c6c1cd07730db8762a8ca83fcefb8d9a5189522fb0631"
+    },
+    {
+      "path": "casebook/CASE-01-rag/source_packet.json",
+      "size": 7977,
+      "sha256": "f3335159b83f2f4ba4dcc81a22934686be7905cc6b6ee1a2cd887adb6ba1b2d9"
+    },
+    {
+      "path": "casebook/CASE-01-rag/sources.jsonl",
+      "size": 4011,
+      "sha256": "7d476283d370d04f01107a866cb86eed1da74a42c9d3022e18d92ae4df539395"
+    },
+    {
+      "path": "casebook/CASE-01-rag/visualization_brief.md",
+      "size": 706,
+      "sha256": "da798a3e3d11958c4fdbbc12335f3ef7a5c559d2dc39b2d7c90d9b0adb759b12"
+    },
+    {
+      "path": "casebook/CASE-01-rag/visualization_spec.json",
+      "size": 4719,
+      "sha256": "2bdeb8f7b72f164627ca9198aced8bed6dd7b2e75b6170deb00bdb8f681e7eb4"
+    },
+    {
+      "path": "casebook/CASE-02-palmer/README.md",
+      "size": 676,
+      "sha256": "74ffe04b6f4684415f36714df4b2899b5588c8484983a3970c916e63bf421958"
+    },
+    {
+      "path": "casebook/CASE-02-palmer/case_receipt.json",
+      "size": 1046,
+      "sha256": "e769a73b28ee1a694613ed63bdac66fbfe7030b1161362c0e9d5ba1e9b907ac2"
+    },
+    {
+      "path": "casebook/CASE-03-battery/analysis_record.json",
+      "size": 367,
+      "sha256": "2dcdbd15bc12dccd342a3829816addf10297d47fe7b6374f382a1fb20c857fe6"
+    },
+    {
+      "path": "casebook/CASE-03-battery/cell_registry.csv",
+      "size": 2892,
+      "sha256": "f77eac5ca7752ebfdde901812f3669c9efe1cab94a824a9f719debccb6907b5f"
+    },
+    {
+      "path": "casebook/CASE-03-battery/dataset_access.md",
+      "size": 442,
+      "sha256": "080d61f9eff8f01a6774788ff8fbf5036e0499712554ad7258f01aad47aed4d4"
+    },
+    {
+      "path": "casebook/CASE-03-battery/derived_features.csv",
+      "size": 34420,
+      "sha256": "d106bd1f40490f410883479bb62251414eeec3099b9016d83f7dd5d60a28372a"
+    },
+    {
+      "path": "casebook/CASE-03-battery/evidence_ledger.jsonl",
+      "size": 2014,
+      "sha256": "f0b994e67bf0dbb7b83c7b22004c1c23d5e5566857ac8600426a17cac042d0f6"
+    },
+    {
+      "path": "casebook/CASE-03-battery/evidence_semantics_gate.jsonl",
+      "size": 767,
+      "sha256": "f01486fab2c6f479c29218557cc845a70ff1e377cd9421acb21c2d337eb552d3"
+    },
+    {
+      "path": "casebook/CASE-03-battery/exclusion_log.csv",
+      "size": 611,
+      "sha256": "2b09cfc3e0fe79ab42cd63eff07b21b8780e7703d21d2dc0426a6ae214b88b79"
+    },
+    {
+      "path": "casebook/CASE-03-battery/feature_registry.json",
+      "size": 381,
+      "sha256": "cbe6cce94ec7b440c04d614708665e58e1a8b33527f7c4896dfe0cabe321e310"
+    },
+    {
+      "path": "casebook/CASE-03-battery/leakage_audit.json",
+      "size": 218,
+      "sha256": "adabd162865951aae8a69fae3ac456ea3b0188aea07839af55388d8384455153"
+    },
+    {
+      "path": "casebook/CASE-03-battery/literature_matrix.csv",
+      "size": 1119,
+      "sha256": "a8591592465164807efd4ed0c9459fe36b245351b98e556383e8e78e7c0e71d1"
+    },
+    {
+      "path": "casebook/CASE-03-battery/metrics.json",
+      "size": 2782,
+      "sha256": "1274c7e6b23bf20fc74717ad4919f2934ebc24fb5c19f3cd69bca1097eba40ba"
+    },
+    {
+      "path": "casebook/CASE-03-battery/model_config.json",
+      "size": 1469,
+      "sha256": "f215591ed742c5afc6e16440eb5abcc68d4cd1535e0a39a4f5b364cc0976e1b1"
+    },
+    {
+      "path": "casebook/CASE-03-battery/predictions.csv",
+      "size": 7163,
+      "sha256": "96655ff4576d31838d72bebe2888832ad59117e364ee7b51fe7a89aab92fd9a5"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figure_profile.json",
+      "size": 750,
+      "sha256": "13cf9d5ec5c21a2a706e7fba6134cddffc5c0a6848f54730ce98f1989cc0d861"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/data_lineage_manifest.json",
+      "size": 3498,
+      "sha256": "c04e52752534e9bd71fbdfc22674e6373f0cbb026e77f0a0199749886b9e148e"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/feature_effects.pdf",
+      "size": 13224,
+      "sha256": "9cc1de959cad1e913ea42938b4b9fddbfb2f6fbaa6142ae9c583fe8d4ee4cb6b"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/feature_effects.png",
+      "size": 120804,
+      "sha256": "5c3e21095ee8acd7c0ebc8849d06851371f51e1d95596c42f7e2ff5adf2f5d58"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/feature_effects.svg",
+      "size": 36058,
+      "sha256": "2e9a55f5d19c68cd74831d207310bf20b19a76258c0fd62a3e18d2a8043adeb1"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/figure_manifest.json",
+      "size": 3672,
+      "sha256": "47adabfe10af495cf434c396377999bea37836ef95fef361ec4a4df62ca362ba"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/figure_qa_receipt.json",
+      "size": 5754,
+      "sha256": "eed4bfbfa0df4f9b6bd5d2b6e428dc204327567c21c1b817da5a91c1644a4600"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/model_error_comparison.pdf",
+      "size": 25917,
+      "sha256": "59425c9c70ac0c692cd12972e7a52465278a19b28cbef93eb531ec58f67f0193"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/model_error_comparison.png",
+      "size": 141033,
+      "sha256": "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/model_error_comparison.svg",
+      "size": 99594,
+      "sha256": "37c6e60bb6c391f915caa6e0fc8b0aa54fb7b65c3526580276e782bfb8d2b205"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/observed_vs_predicted.pdf",
+      "size": 14846,
+      "sha256": "6adf317ab58672b6895bb14730a9c01e48eac96a00d4198cfc19eefcadea956c"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/observed_vs_predicted.png",
+      "size": 187569,
+      "sha256": "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/observed_vs_predicted.svg",
+      "size": 52376,
+      "sha256": "e4752ee7a8bd30bce9a928440e7589338ca79b5bd1b2fe1744e11e9dfe0f427d"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/residual_diagnostics.pdf",
+      "size": 18359,
+      "sha256": "e2052dcdaf7b8a7a0a280500a26de7bb69bc568f47abd372b566dfdd373e1273"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/residual_diagnostics.png",
+      "size": 154818,
+      "sha256": "404b52be4e885694c6e0567ad1230d0aea9403cab0fea8d4be7335afeb57137a"
+    },
+    {
+      "path": "casebook/CASE-03-battery/publication_figures/residual_diagnostics.svg",
+      "size": 52622,
+      "sha256": "2d0008df819a3f25253d8c13ed7be4e88c446fa11b87295fc10250c219f55932"
+    },
+    {
+      "path": "casebook/CASE-03-battery/question_brief.md",
+      "size": 338,
+      "sha256": "2c8296b6e8362b4e2dad2ebdf0281f27c18b291a2a31019468000f047e42d69b"
+    },
+    {
+      "path": "casebook/CASE-03-battery/reading_notes.md",
+      "size": 391,
+      "sha256": "cf991dea7e34a22b84748188d6b5b46fbe6d032e23348d2b537bc7402c9556e2"
+    },
+    {
+      "path": "casebook/CASE-03-battery/report.md",
+      "size": 1752,
+      "sha256": "67679ec378490f8a908f24783dc6a3e728f29292b889abc7bcfbff7d74ad8e43"
+    },
+    {
+      "path": "casebook/CASE-03-battery/report.yanzhou.docx",
+      "size": 207055,
+      "sha256": "94f0c46463c93fb27f6d29fcf201cf4eebe81c240caa0817ac4cc70b120f3991"
+    },
+    {
+      "path": "casebook/CASE-03-battery/report.yanzhou.pdf",
+      "size": 321573,
+      "sha256": "38b61fe250f4b616407585d73652f0ccec75cec35f13f8386367770f12722934"
+    },
+    {
+      "path": "casebook/CASE-03-battery/research_protocol.md",
+      "size": 541,
+      "sha256": "a80e69b027d7072d98df9ed9c08dc4bbd8ab087253ad0a11b11862ebb68da276"
+    },
+    {
+      "path": "casebook/CASE-03-battery/result_registry.json",
+      "size": 344,
+      "sha256": "4c6d49d2c0b54fa9b415bc0f182cc9615804655aa29031cb8fe4818a67fee00c"
+    },
+    {
+      "path": "casebook/CASE-03-battery/screening_log.md",
+      "size": 307,
+      "sha256": "dc21eb61e1cb71844b4b880f8fd354c5c88ef4ef9580b5c3779005ca826e2fc3"
+    },
+    {
+      "path": "casebook/CASE-03-battery/scripts/build_case.py",
+      "size": 20667,
+      "sha256": "19c895f2b567619f9f3ae3bc34ad4db53ac07d378b91348698b18dac2a53fce8"
+    },
+    {
+      "path": "casebook/CASE-03-battery/scripts/run_analysis.py",
+      "size": 12688,
+      "sha256": "a6c6d805c0813bb0c5fb7776db8a834c26742286c45edefe6f1140b425439a00"
+    },
+    {
+      "path": "casebook/CASE-03-battery/skill_receipt.v1.json",
+      "size": 1374,
+      "sha256": "5f5b7e1405495a6f2ff551002d9098ce1a266c13f7b053352f03c63cc5623b1a"
+    },
+    {
+      "path": "casebook/CASE-03-battery/source_packet.json",
+      "size": 5035,
+      "sha256": "23b960ff0451aa60e52957b3747b19924afa32b2bb892ebeb5276ebbbbc0fda4"
+    },
+    {
+      "path": "casebook/CASE-03-battery/sources.jsonl",
+      "size": 2512,
+      "sha256": "0f72bdd9767ea686fc456f5783b8e186d8b0b13535c03ddf2f173880e876e560"
+    },
+    {
+      "path": "casebook/CASE-03-battery/visualization_brief.md",
+      "size": 379,
+      "sha256": "a4780eaf95670c985b4b8b55df0e6daccec9071932612ab9e0cce5db62534bea"
+    },
+    {
+      "path": "casebook/CASE-03-battery/visualization_spec.json",
+      "size": 4483,
+      "sha256": "1159b96a11a897aa3c38eed676eb9664f7143ce06b1132da7bb76f7833567e1f"
+    },
+    {
+      "path": "casebook/CASE-03-interface/README.md",
+      "size": 651,
+      "sha256": "c597e04986a19cebf3e5a9dff6a0c95f1dcf0b411ef318e8a0441bfed9311cf5"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/case_receipt.json",
+      "size": 1231,
+      "sha256": "20dac11162c8f7b30391cd52f3d90614b95eb4ec2a39d8f124a7bf7ec7d63ca2"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/evidence_ledger.jsonl",
+      "size": 3203,
+      "sha256": "5f9900c2e8ea43b11598a2893a7e3a53b0ee81f10e70dedcf397bb159156dc72"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/evidence_semantics_gate.jsonl",
+      "size": 2159,
+      "sha256": "5523689c8fa3b0b08c37dbc91abde9d372ec2bf3ec4a704453269233365c39dc"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/literature_matrix.csv",
+      "size": 444,
+      "sha256": "165befc397fc3565caa42f915f9a44f46136bf2361c1afef84b38f6ca3b35ea4"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/patent_family_ledger.csv",
+      "size": 866,
+      "sha256": "5f94b527146e31bcf5c17065c786c80a80d3684b98e42cd8f07ccb9447f945b3"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/prior_art_feature_matrix.csv",
+      "size": 904,
+      "sha256": "606a9c5818da1d91aabc4bc0f95770800705a3651031f55ae656ad670ba96689"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/published_claim_atoms.csv",
+      "size": 382,
+      "sha256": "194c75a12b944fc451881dc583cc1e83f3dfea59c956f4f9e0a916f7c762ae66"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/question_brief.md",
+      "size": 751,
+      "sha256": "cb86501e8e3b70d97bd016691ed76f013e65eb4f4323ea2388ec470240e300cf"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/report.md",
+      "size": 2833,
+      "sha256": "c5363ab21db96aea299296b96fc46233725444275f4b2fa72da421446662d13c"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/report.yanzhou.docx",
+      "size": 40099,
+      "sha256": "eab24bc771a9d5c9587c096060598a3f34941cf6e51a8dad8c728752684eca89"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/report.yanzhou.pdf",
+      "size": 125226,
+      "sha256": "66b48240dc4aa7365315add21d4de3e7a3d3ba1f6f14b1b6939dd85a3d09c09f"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/risk_table.json",
+      "size": 1383,
+      "sha256": "1280043c615042f888c37beadbee7d667070af9834c23cb0cff166581bbe4f6f"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/source_map.json",
+      "size": 2202,
+      "sha256": "d11ac7ede130aee22955821e39f652e848cdbe8be7975713c3affdb5e2196f09"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/source_packet.json",
+      "size": 2602,
+      "sha256": "3b99e8df5ba68460d479fc44f0657479f53ea767178425cda1294a09f58dedca"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/sources.jsonl",
+      "size": 1208,
+      "sha256": "a8a50bfffa948a1c2310ea27eebfa40ed4b54a699bb91d3799e3d402e34add02"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/topic_selection_gate.json",
+      "size": 686,
+      "sha256": "9ced654dbcb8166ff4a07490b76f46c1986e06b7f847771aec9e6b1d77e7bb58"
+    },
+    {
+      "path": "casebook/CASE-04-pagerank-public-patent/visualization_brief.md",
+      "size": 526,
+      "sha256": "5bc4cddfb7d7f655f4cf92169f739a2028d75b48a707a9a69ed65d3c19c437be"
+    },
+    {
+      "path": "casebook/CASEBOOK.md",
+      "size": 2215,
+      "sha256": "7fa924ade0a0deab2adec264e20886839b45e13c04d4e069feb6281b3796447a"
+    },
+    {
+      "path": "casebook/GALLERY.md",
+      "size": 920,
+      "sha256": "c52de5d8c581145dea2aea6ad1e16a300ee892cae7799dbc5d6ad9165ceef1ab"
+    },
+    {
+      "path": "casebook/SCOREBOARD.md",
+      "size": 1706,
+      "sha256": "895aaf1a4e359e25d9ae13ba34a76db6d64a8fad090200d29fb897b3837f939a"
+    },
+    {
+      "path": "casebook/casebook_manifest.v1.json",
+      "size": 978,
+      "sha256": "4976f67fb9707c728c49748f76564897a939d913c2561b9b492aa0c92ea1faad"
+    },
+    {
+      "path": "casebook/gauntlet_receipt.v1.json",
+      "size": 12373,
+      "sha256": "ff61e6017079547df09a549f4a47731ee1aa2fe8def55caec338ca98aa59569e"
+    },
+    {
+      "path": "casebook/scorecard.v1.json",
+      "size": 1139,
+      "sha256": "13077a15d0be9bacab55d9b9c0f2ddd63d1630582ebbe4d82edf62ec0ae0f2fb"
+    },
+    {
+      "path": "casebook/scripts/build_yanzhou_case_docs.py",
+      "size": 9159,
+      "sha256": "2f733c14a0c7010decfdd0af0948f0a8fe63ee3145d7a3cbac0d604de6534ace"
+    },
+    {
+      "path": "casebook/scripts/run_casebook.py",
+      "size": 7307,
+      "sha256": "4e6c14e09bcb3827ee279d457ef5564f42d7437c3203e95c16fe7cb17d3b4401"
+    },
+    {
+      "path": "casebook/skill_coverage.v1.json",
+      "size": 3377,
+      "sha256": "b2370a277581ef85b919e5fc0b4eed0e3e1685aefa50c4dc530317205c114ccf"
+    },
+    {
+      "path": "casebook/stress/README.md",
+      "size": 302,
+      "sha256": "6d736c60ee56d4008ec6be9c62ec92671032d8aec61bd24c7cb8b6064b5f4796"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-01.json",
+      "size": 115,
+      "sha256": "04cc420505e10787c17881d0dd4257a6efd9841578ac245c9a5383c8dcfa59d3"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-02.json",
+      "size": 126,
+      "sha256": "7ce64054296473673043cf7620d25b787e7243d757e192beff424a44d59810f8"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-03.json",
+      "size": 126,
+      "sha256": "d7e70d2a90f33c84a182e2e012f7af86f71dbd8f809d8fcd92f69a30833e1eae"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-04.json",
+      "size": 122,
+      "sha256": "b7aae035a79664f8996802458c0aeccf9fd380833c09f3900a0009f68a1e04c2"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-05.json",
+      "size": 116,
+      "sha256": "66dee45b99b7e5f66a52df9defef7237b58ccd16a6cee2b77d10583c21bb5ae6"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-06.json",
+      "size": 120,
+      "sha256": "fa84992ad001533833841f68bfbe336e6d62b9a0f9831f0a5435144417e8b978"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-07.json",
+      "size": 119,
+      "sha256": "fa5e7d8f8fe242d1a38282c2df83e48a3d88078aa98a353bea6a5c1665e03aa5"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-08.json",
+      "size": 121,
+      "sha256": "7db77abb271d97fbc00eb00a1b2dccc4ad390500e830b1804ce0206f09950512"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-09.json",
+      "size": 121,
+      "sha256": "aa76ff024579f8bf34c6156541dbe55d212d301b076ce5244557f892b3b344d1"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-10.json",
+      "size": 135,
+      "sha256": "5675d5bdd2d67d1aa43cac8244ef9edf8dd7afcc9f7a8d61509a36d0f9c4f507"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-11.json",
+      "size": 120,
+      "sha256": "dfba424b61e106ee097ca385b76de8a2fa14d66457c91381fb37d31779da092e"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-12.json",
+      "size": 119,
+      "sha256": "015ba293ecd114c6840c7d5a3bdcc78fe8ba4b7897349476f0f52c210dce9362"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-13.json",
+      "size": 119,
+      "sha256": "b8ce72b2f1f108671fd8862bc9b0a1c89e8c44d4af169e047a47e3e9a31bf1a8"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-14.json",
+      "size": 116,
+      "sha256": "74b63165e160186a8972ce023c99b2b043410011306d9892fc9795b74181ce21"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-15.json",
+      "size": 120,
+      "sha256": "736dd92484ec91d4a6722edaed92be2291bfe4ff2109b6ba38c416567a6f8d0a"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-16.json",
+      "size": 131,
+      "sha256": "e8188ed3a51138dcc54d3b33cdc239addd3effc5a1707fe8dad57d90498a29ed"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-17.json",
+      "size": 120,
+      "sha256": "7981623dc8beefb2e6c8960e14674d0e4cc0a7f092740e141902b975c711924b"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-18.json",
+      "size": 124,
+      "sha256": "21127434ef83e68a22ac90e65c44fb04d7214c6ca1181a60beadce0bd8c90635"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-19.json",
+      "size": 125,
+      "sha256": "d80cced1eec296cb70a36106cc9a90e594f5e33f352f6e2e51855e27f5132135"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-20.json",
+      "size": 144,
+      "sha256": "cb5047da4b56dd5b3992c976768ea24be099eadd1a4adcb34aa4e43221f475b5"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-21.json",
+      "size": 121,
+      "sha256": "17cb30a43b66f69c98fc136fc34bd36e606d5c128cd17513b6b1f30b8f1ad9ce"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-22.json",
+      "size": 132,
+      "sha256": "18ae74353ed58be87efeba748ee959da4773c4c9899b5a563aab3250363b66b8"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-23.json",
+      "size": 117,
+      "sha256": "e3d2e84ff915fb52e14a90d8fa2918d299c91eb94ee66d18da509e1cdbec1398"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-24.json",
+      "size": 122,
+      "sha256": "889a1daaff808e706f9993810e60eaf456415b2e740c1d1914cec0b5e764f753"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-25.json",
+      "size": 122,
+      "sha256": "02f520f2d9040fc0fe3ca585b7e9fe5057d153c039fa47542fcf222532764fb1"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-26.json",
+      "size": 124,
+      "sha256": "0b8cbe6adb8db70823417f17b2c61b6da17e25e5f975eb1b5769f1f726327868"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-27.json",
+      "size": 121,
+      "sha256": "2948c90ffca393cbbca7f82a515dd5ede130dda49d77911a161f4296d7a613ba"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-28.json",
+      "size": 132,
+      "sha256": "f4f97fd33bad65fd48badd701355acdf31bc276e24fea02b78bfccfdf8789d5e"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-29.json",
+      "size": 114,
+      "sha256": "d80e4b2c2b9a641f435fe1b011f7303dc71320c321348ac694e750a7f7752c9a"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-30.json",
+      "size": 140,
+      "sha256": "efd35c717d8fce8039d2243ccedba913d9dc6426e097086c10c049e5ceb92c55"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-31.json",
+      "size": 119,
+      "sha256": "66829443581b8d2070bc3245389f1b3900065b9b60477b82e75e666fb0c1ea1b"
+    },
+    {
+      "path": "casebook/stress/fixtures/stress-32.json",
+      "size": 127,
+      "sha256": "ca0adba32841d2e1e041fcce2d3fa3a221f41f5e5903802c95a783a3714dc625"
+    },
+    {
+      "path": "casebook/stress/run_stress.py",
+      "size": 5582,
+      "sha256": "c7f066678d08b26371408d4ed1d637f8d3a8b5dc6930a3f95a3517f818a34826"
+    },
+    {
+      "path": "casebook/stress/stress_matrix.v1.json",
+      "size": 2889,
+      "sha256": "febb5081c191c0d7dcff8eb89ea34f0ce5122e967da3b7afacc775d4f05d89ea"
+    },
+    {
+      "path": "casebook/stress/stress_receipt.v1.json",
+      "size": 5831,
+      "sha256": "2bbdf1028bd9859d20656874317a455897c9af2b3b3e6beabfc0ea9b06614c12"
+    },
+    {
+      "path": "channels/README.md",
+      "size": 542,
+      "sha256": "03cd5b9c20400be6ae592aba5753cb4d5f29392a29dc3ae1c2949aa8c34aaa6e"
+    },
+    {
+      "path": "channels/channel_catalog.schema.json",
+      "size": 1014,
+      "sha256": "08ee59354d5f5cd581564d9b05f13f9aef971711f910cee635fc07f00eb97b89"
+    },
+    {
+      "path": "channels/github/README_EN.md",
+      "size": 2017,
+      "sha256": "bb535f8dd4688bc09c0dc2dc7afa0062275d5db2676a80f0e84fa45abe4443d4"
+    },
+    {
+      "path": "channels/github/RELEASE_NOTES.md",
+      "size": 673,
+      "sha256": "27df43e18d9232c768a1e68c7eba3b0c88f712fdd0c430798d2a40d91adb0c9e"
+    },
+    {
+      "path": "channels/redskill/README.md",
+      "size": 561,
+      "sha256": "3e7e1edf4ef2ddc893316c8973d8437c399844a8ac7fa3ab34f00fea1be9aea2"
+    },
+    {
+      "path": "channels/scripts/build_channel_packages.py",
+      "size": 7795,
+      "sha256": "a4670d29fc755fea2495823d276224b0910ba318057401d9063d3283d340373a"
+    },
+    {
+      "path": "channels/scripts/build_release_assets.py",
+      "size": 2524,
+      "sha256": "7572b4b078fb4c69ba8a75769734d62bf53a09b781e116bd59799bb38de724c3"
+    },
+    {
+      "path": "channels/skillhub/README.md",
+      "size": 547,
+      "sha256": "c0443d5f0f500f2bbca32d0bcee8b7e8374db2eb4994aff9a162e191c2417db7"
+    },
+    {
+      "path": "commercialization/KEYCHAIN-OPERATIONS.md",
+      "size": 1404,
+      "sha256": "bf439faa7ae99538f5a3b841b70e32a904401f78c3d10b871bbd94b746d0a8f7"
+    },
+    {
+      "path": "commercialization/PRIVACY-RETENTION.md",
+      "size": 854,
+      "sha256": "3173dd4f5fa00dd71581da74456f7c57b81b256cef633b6f83570ace869a30e9"
+    },
+    {
+      "path": "commercialization/README.md",
+      "size": 792,
+      "sha256": "d9e67e06d107c7ef93945d0a9a8ca177fdf61145e479a4f2b38746b088ac5f0a"
+    },
+    {
+      "path": "commercialization/SKILLPAY-READINESS.md",
+      "size": 890,
+      "sha256": "2ba0ed7bac07613d1e583845c0ce61c9473b657e5da8035ea8afeab1ddf06fe4"
+    },
+    {
+      "path": "commercialization/fixtures/managed_delivery_audit.public.json",
+      "size": 997,
+      "sha256": "38431745030a5f88c1e6ed1f722c21f13434436a0a2d8ad6270c30e0d5003052"
+    },
+    {
+      "path": "commercialization/managed_delivery_audit.schema.json",
+      "size": 4197,
+      "sha256": "2c8649b363d65038a4eaa9141775a1dbf887fc6c59713852dd29169772883878"
+    },
+    {
+      "path": "commercialization/scripts/build_public_staging.py",
+      "size": 4662,
+      "sha256": "7fec053ec142783f2aa900b1e8f2039348b1e3c6c5c4f6801254096382ced990"
+    },
+    {
+      "path": "commercialization/scripts/keychain_configure.sh",
+      "size": 629,
+      "sha256": "58d52d2040466fae11c34c932444e537901d6e84e3d760da0649811528ca73bc"
+    },
+    {
+      "path": "commercialization/scripts/skillhub_keychain_publish.sh",
+      "size": 2775,
+      "sha256": "e0a0dcdff8019a48c6c732ec74c058c9495c901aab708e6dab30597180a310fb"
+    },
+    {
+      "path": "commercialization/scripts/validate_managed_audit.py",
+      "size": 5706,
+      "sha256": "c736ef5884427d0f0bd9625f2886554e90d190f740e73a1ed3084d2b226f93e7"
+    },
+    {
+      "path": "commercialization/stress/commerce_stress_matrix.v1.json",
+      "size": 1241,
+      "sha256": "5549f6bd9d40140ecb21d6ad1a676b78baa47005f5010dd921ea10df6a8f7d7b"
+    },
+    {
+      "path": "commercialization/stress/commerce_stress_receipt.v1.json",
+      "size": 2784,
+      "sha256": "590f854ce9944044c16ad2614460283a9d079747b5885adcef29a9f0209b0062"
+    },
+    {
+      "path": "commercialization/stress/run_commerce_stress.py",
+      "size": 3676,
+      "sha256": "7ae2b3e80270a27afaddefcfc5046f3aa1edd329bff3a8574090a5689355c8db"
+    },
+    {
+      "path": "commercialization/tests/test_commercialization.py",
+      "size": 5421,
+      "sha256": "8b229c2f48a90975e7c01af15f6c641d01c0e3f01a7ddf5c2d833e8aebf4c973"
+    },
+    {
+      "path": "conformance/CONTRACT.md",
+      "size": 1373,
+      "sha256": "7f3d7214505157b879a65c3448cce6e8ee4e6fcb714378a4d4a8c6be7534848e"
+    },
+    {
+      "path": "conformance/contracts/data_lineage_manifest.v1.schema.json",
+      "size": 1428,
+      "sha256": "5af8e6f8a85758f70154d99c234964ed247c5389d2959b10ccd32fb72bf7deff"
+    },
+    {
+      "path": "conformance/contracts/evidence_ledger.v2.schema.json",
+      "size": 1541,
+      "sha256": "18fb24b042883bd05af4d931bf05be3b3cc1c4002de198e93bbe76a2683c22c8"
+    },
+    {
+      "path": "conformance/contracts/evidence_semantics_gate.v1.schema.json",
+      "size": 913,
+      "sha256": "a7300c03fae9af1bc6258dd53c17412ace30897646d7b4d7017046e0ade9b564"
+    },
+    {
+      "path": "conformance/contracts/figure_manifest.v1.schema.json",
+      "size": 2359,
+      "sha256": "c7703d82127f318ac8855bb72ef252de5e2bf319b9659254dbe4cd8c9142d3d6"
+    },
+    {
+      "path": "conformance/contracts/figure_qa_receipt.v1.schema.json",
+      "size": 3304,
+      "sha256": "eb425f1606ddab40f0dcedc2b341b349d97033e5be9a7993cf102ecc793f30c1"
+    },
+    {
+      "path": "conformance/contracts/gauntlet_receipt.v1.schema.json",
+      "size": 4627,
+      "sha256": "36708a31c20ce5d3de50babb5825a49a1fe857973a28834850fd4cdc596903f2"
+    },
+    {
+      "path": "conformance/contracts/handoff_packet.v1.schema.json",
+      "size": 1227,
+      "sha256": "0ccd4d516e456286c71559b852a33fef76df5299c5aff8c6714f39f1bf6d4909"
+    },
+    {
+      "path": "conformance/contracts/input_contract.v1.schema.json",
+      "size": 997,
+      "sha256": "02d77e6edd7d9c0c2cd7a19ae6748b0c36f315323f5624ddb0946c491bb0930f"
+    },
+    {
+      "path": "conformance/contracts/launch_gauntlet.v1.schema.json",
+      "size": 3378,
+      "sha256": "1a39f1d3db27f524761cecf8079266ab08e0fe698beaf8fc79d7db7e9ab8356a"
+    },
+    {
+      "path": "conformance/contracts/line_contract.v1.schema.json",
+      "size": 471,
+      "sha256": "5ec994b8f0a603c59f7f9c91c441523e942568c7bdf3b0094735e8d251329962"
+    },
+    {
+      "path": "conformance/contracts/origin_adapter_receipt.v1.schema.json",
+      "size": 873,
+      "sha256": "28b574700c76e1da64a594d2a77572f944c9fbe00ac3e9edf200d4feba05a3b3"
+    },
+    {
+      "path": "conformance/contracts/public_patent_figure_handoff.v1.schema.json",
+      "size": 2580,
+      "sha256": "e43a7e63843e441130a82d7eb350e5ff589677604a893eb61f74557f6dc33b2f"
+    },
+    {
+      "path": "conformance/contracts/publication_figure_profile.v1.schema.json",
+      "size": 1901,
+      "sha256": "f3e410feb8ea89addbae8102de313fb305c4986022f74d747e7d75f6089475e9"
+    },
+    {
+      "path": "conformance/contracts/research_passport.v1.schema.json",
+      "size": 1596,
+      "sha256": "b622804c110ac2844c1fd4289de12259582786284a2750fae99a78c65c448eaa"
+    },
+    {
+      "path": "conformance/contracts/skill_receipt.v1.schema.json",
+      "size": 1342,
+      "sha256": "55bba32b242a2b6582a34460008246adc7d4ba84eb04f74d4d71a30385cd6a33"
+    },
+    {
+      "path": "conformance/contracts/source_packet.v1.schema.json",
+      "size": 2270,
+      "sha256": "cb9cacb8cc5273c801a096fde73fafe47e2915d0442320ed43920c6f0c14cce5"
+    },
+    {
+      "path": "conformance/contracts/topic_selection_gate.v1.schema.json",
+      "size": 1150,
+      "sha256": "0dd68e7b0b01da5d8f112276b6a3d5dfc5ff4b216e53eff4e1ea7d4da31aba22"
+    },
+    {
+      "path": "conformance/contracts/visualization_spec.v1.schema.json",
+      "size": 3645,
+      "sha256": "635fdb4715246eaa44c52f2223ffdca822d014455879dac36af81a44b2aee21d"
+    },
+    {
+      "path": "conformance/fixtures/figure_contract_attacks.v1.json",
+      "size": 1045,
+      "sha256": "fd9a95582a61525ff6018acad2859b1e98c9f30cbbee05acfb684f2a2743bb42"
+    },
+    {
+      "path": "conformance/references/acceptance-matrix.md",
+      "size": 2669,
+      "sha256": "566dcc3b1f31ac60f08f480d339408d1452e9c97370555db30a8b75f3b467da2"
+    },
+    {
+      "path": "conformance/references/reverse-engineering-ledger.md",
+      "size": 3700,
+      "sha256": "bc76109a53d1007129b573bc4da7ea2b7a2c5d6fd92a991f095e5604016995fe"
+    },
+    {
+      "path": "conformance/references/skill-local-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "conformance/scripts/build_manifest.py",
+      "size": 2006,
+      "sha256": "260df18ff1021fc26ee4e1abe3470486b860d4517c0d1f557b3a0821ff76889f"
+    },
+    {
+      "path": "conformance/scripts/migrate_casebook_contracts.py",
+      "size": 5430,
+      "sha256": "b65afe3d131ffb19e834df4663e5b01d4c42463e83f189881d83502dcb862b45"
+    },
+    {
+      "path": "conformance/scripts/package_roundtrip.py",
+      "size": 2845,
+      "sha256": "9fa18eb5f1bcb422e017a477d4f9c63f44b84455b84cc32ac835503111a04665"
+    },
+    {
+      "path": "conformance/scripts/validate_example.py",
+      "size": 3415,
+      "sha256": "bc6efeb967f187cf529681405b6126cbb1f98e0b886484901d6c441bf9d8f7da"
+    },
+    {
+      "path": "conformance/scripts/validate_suite.py",
+      "size": 10268,
+      "sha256": "6c714ff6bdd25e9e2cacab797e5da96015beeb8278b717d32d79d54794232682"
+    },
+    {
+      "path": "conformance/tests/test_conformance.py",
+      "size": 7294,
+      "sha256": "8c2c35df11d84479020efb8b8f0c49e8cab96625acb6393e68187cada38e74f3"
+    },
+    {
+      "path": "docs/HUMAN-CONFIRMATION-CARDS.md",
+      "size": 3122,
+      "sha256": "8a30f4f48e1f9331b1b49deaf1b9fe33c8b5459d41b49efc70d7b72a401b9942"
+    },
+    {
+      "path": "docs/LAUNCH-GAUNTLET-RECEIPT.v1.json",
+      "size": 6014,
+      "sha256": "f39a6e8cfa187b44f294d679327c060aefd14acabdda2dd3eb9f92588b4edbe8"
+    },
+    {
+      "path": "docs/RELEASE-GAUNTLET-RECEIPT.v1.json",
+      "size": 8128,
+      "sha256": "76cbfd3e2a3a3a46fbf3f3250a8d5208ce9e9454b874df48aad5afcb4e415f21"
+    },
+    {
+      "path": "docs/SKILL-CATALOG.md",
+      "size": 3645,
+      "sha256": "72a095697f9fd81e0dc1773e3ece42cf9ef208a04a651c4f198dca7bfbc7d49c"
+    },
+    {
+      "path": "marketing/brand-system.md",
+      "size": 1350,
+      "sha256": "7b1ba2c2ce866b1e82b4da9ff1d16e9b0520ab4c6e4035dafa75bd53cae96742"
+    },
+    {
+      "path": "marketing/canva-presentation-brief.md",
+      "size": 2217,
+      "sha256": "aa0695b2be6200527677d6bf1acaabb7a1ab6cc8f4285b656ee261c2425a5a84"
+    },
+    {
+      "path": "marketing/canva-status.v1.json",
+      "size": 1906,
+      "sha256": "18e3942ceb55afde3a5be9301decdc331aa91054379ca1dcb52497627971a3ef"
+    },
+    {
+      "path": "marketing/claims-ledger.json",
+      "size": 4021,
+      "sha256": "6226fb7b080ba1c5427d8ccb806e493a8e87f1b9ec538e2d10d1f1dc87612b22"
+    },
+    {
+      "path": "marketing/exports/academic-research-skills-r18-canva.html",
+      "size": 4805575,
+      "sha256": "05b0bfb1209e3256fa70f4a5d46be854962486868f2c9d76437c97dfab1ca8e7"
+    },
+    {
+      "path": "marketing/exports/evidence-showcase-01.png",
+      "size": 199502,
+      "sha256": "cadc5fae09df892226d550f4f42e39281b376c66d3c7a43f59cfb21d9573ef64"
+    },
+    {
+      "path": "marketing/exports/evidence-showcase-02.png",
+      "size": 67587,
+      "sha256": "88db691e79ac4eca8728a8a13de9b2389689feb266dbd23c26faf4e32339903e"
+    },
+    {
+      "path": "marketing/exports/evidence-showcase-03.png",
+      "size": 199311,
+      "sha256": "9605502b78c44e0ad0e24a1b1ae4c9b1a33c4bb9bdfae55b1a55f1946e031454"
+    },
+    {
+      "path": "marketing/exports/evidence-showcase-04.png",
+      "size": 328924,
+      "sha256": "1735c36e8fc6f7022670c59c58de9d1640201314aeca86b91e4d7d2863d105b7"
+    },
+    {
+      "path": "marketing/exports/github-social-preview-1280x640.png",
+      "size": 114079,
+      "sha256": "2825e0570e92e9b2ae43475fdd603733289a84cf6c38bcb844a423b85838b725"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/commerce-boundary-panel.png",
+      "size": 128928,
+      "sha256": "8f26e55fbcc99380e92551f68da571833729e66d7d453e1c09d768d01307216a"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/commerce-boundary-panel.svg",
+      "size": 2457,
+      "sha256": "17f8b426556255c28e74dd08dcbc2a07b23593480beaeb301317eebe19aeb58e"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/figma-21-skill-map.png",
+      "size": 635138,
+      "sha256": "ac3a5be4da1eb4a6ed2a54b4889cb340b4aeea0ec9574209b0118d7ec7773316"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/figure-qa-panel.png",
+      "size": 124739,
+      "sha256": "4295a4b69c5b6fa758cd1975306c9f30227f6100bf2a3b6a881fdfddaa9de61e"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/figure-qa-panel.svg",
+      "size": 2412,
+      "sha256": "914bd2ef27312633ed5a02571a802a445c672bbff2431963b4ec68d54d208607"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/locator-ledger-panel.png",
+      "size": 120635,
+      "sha256": "dce4e8708726b302d0f8dc41453a7270d96ad0a4e780ace8732dafd2ea31f267"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/locator-ledger-panel.svg",
+      "size": 2090,
+      "sha256": "f3a737b23e0d30fca39df8d1d65ce6b529eac0f8d12a4291b11243719b1d2522"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/patent-evidence-panel.png",
+      "size": 140464,
+      "sha256": "b47598430cc1aa4f5c9fd0055ab988083f3dc24aad32848019988773f0bd1c22"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/patent-evidence-panel.svg",
+      "size": 2470,
+      "sha256": "2a8aadb68f3aef739f0a7de2db11cf5d950690aa692cef01b17c368fed32a236"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/product-gauntlet-panel.png",
+      "size": 116349,
+      "sha256": "22beca7104bb23b8fc4e9e63f2e079f32f45aa89ebb9c8ef6bbf3316eaebfba1"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/product-gauntlet-panel.svg",
+      "size": 2329,
+      "sha256": "a7b02b3b2e51ce46e37e90299137d2591b7eb428fcb6bc24c8b241f785142510"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/proof_asset_receipt.json",
+      "size": 4748,
+      "sha256": "bf4d7e6902f9358e26898e0de2d221f367e839f15e859aacbf605519419160a6"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/trial-checklist-panel.png",
+      "size": 134243,
+      "sha256": "8e2378734120d8cf404bbcc3d3fd9acefe0ab86fa840ea0a1f2a95d608377eb7"
+    },
+    {
+      "path": "marketing/exports/launch-proof-assets/trial-checklist-panel.svg",
+      "size": 2465,
+      "sha256": "2bcff92958b02e760d7f136267b5f4f5aaaf4f5bbc6e4d0975072356d19075dd"
+    },
+    {
+      "path": "marketing/exports/proof-assets/case01-report-page.png",
+      "size": 437719,
+      "sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92"
+    },
+    {
+      "path": "marketing/exports/proof-assets/case04-report-page.png",
+      "size": 428258,
+      "sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc"
+    },
+    {
+      "path": "marketing/exports/skill-covers/academic-manuscript-writing.png",
+      "size": 41966,
+      "sha256": "e2d99408d5b98f83869e342afbfaf48c52480ebcb6b3cf3d37230a8d35124117"
+    },
+    {
+      "path": "marketing/exports/skill-covers/academic-paper-deep-read.png",
+      "size": 44314,
+      "sha256": "58b5c44dec95272de5301cfb1abcef470f543afd33b01c285884f3476fb89c69"
+    },
+    {
+      "path": "marketing/exports/skill-covers/academic-research-orchestrator.png",
+      "size": 44568,
+      "sha256": "ee37daed55d45a25f0b8fc1cc766caae9a32a8401360132a00a97fa93230c059"
+    },
+    {
+      "path": "marketing/exports/skill-covers/citation-claim-integrity.png",
+      "size": 42924,
+      "sha256": "6a00e07790998576f4460d308b666abc17615464e09bcd9fc09b8f3a46109466"
+    },
+    {
+      "path": "marketing/exports/skill-covers/data-analysis-reproducibility.png",
+      "size": 30756,
+      "sha256": "6abbf970be27d9e7b6b049f28f619a998bd9ce15793398c5951301c1fa37d9c6"
+    },
+    {
+      "path": "marketing/exports/skill-covers/figure-publication-qa.png",
+      "size": 43310,
+      "sha256": "ed377b559f4aac854d2c76dd0e2633a104cf7de26fb6da622baa2b56eff4c107"
+    },
+    {
+      "path": "marketing/exports/skill-covers/literature-synthesis-gap-map.png",
+      "size": 44277,
+      "sha256": "4f7e4b2e8742f0ab0ac3826e998d32c8875d029fc3262490b8960b20420d4d63"
+    },
+    {
+      "path": "marketing/exports/skill-covers/manifest.v1.json",
+      "size": 16631,
+      "sha256": "588dc51b1237aa195b8d07db8e3144689c449a048eebc41e9ad88566da7e18f5"
+    },
+    {
+      "path": "marketing/exports/skill-covers/origin-project-adapter.png",
+      "size": 44040,
+      "sha256": "50598bbff8091a491b77cd597c1274f8673aa3173252f1c84389b5c7c8630235"
+    },
+    {
+      "path": "marketing/exports/skill-covers/patent-disclosure-drafting.png",
+      "size": 44778,
+      "sha256": "610572fc6e3227b67db45a516a66f4e165551aeb4bb7937e77e8b1a5dfbe9cb5"
+    },
+    {
+      "path": "marketing/exports/skill-covers/peer-review-revision.png",
+      "size": 41907,
+      "sha256": "444398bdda3c500a63cdcdedeccba216d6ac35e97952fd453289a353f8f9ff82"
+    },
+    {
+      "path": "marketing/exports/skill-covers/prior-art-risk-comparison.png",
+      "size": 45439,
+      "sha256": "a8ca85bba99e12976f705325276fb936d0f8be3f2ea8effc17a7da34fadc1ace"
+    },
+    {
+      "path": "marketing/exports/skill-covers/public-patent-search-family.png",
+      "size": 46473,
+      "sha256": "29f8c55ffffc9f2a389d5f45f784c2dbea7b728bba6e46799a5161d135ba4ffa"
+    },
+    {
+      "path": "marketing/exports/skill-covers/published-claims-analysis.png",
+      "size": 45989,
+      "sha256": "0f1924c5d5759ef74b57d6ec8d634dadc8dcb87cebe9acc05d107af73f36c44b"
+    },
+    {
+      "path": "marketing/exports/skill-covers/research-delivery-package.png",
+      "size": 41730,
+      "sha256": "94995d087c8fc6ec14d3441d30be28be6ad8b1eeb69a27b28a9a6ea083918d9d"
+    },
+    {
+      "path": "marketing/exports/skill-covers/research-evidence-ledger.png",
+      "size": 43547,
+      "sha256": "3c54bc50cbe10feb0542f2e7a8010a1f4902f8f395a24eea27b2c5a3aa52ad45"
+    },
+    {
+      "path": "marketing/exports/skill-covers/research-methods-design.png",
+      "size": 29359,
+      "sha256": "0e078186425ac7b3ffcfba99685e1e50e39f88377398e56745e78089ccad6407"
+    },
+    {
+      "path": "marketing/exports/skill-covers/research-protocol-preregistration.png",
+      "size": 44998,
+      "sha256": "99095add8b65d7d51ae281a9e15834e5a983097b2c920e216ab9d81fe1fae797"
+    },
+    {
+      "path": "marketing/exports/skill-covers/research-question-framing.png",
+      "size": 43311,
+      "sha256": "0b83598873924d56d1b39b7a7f1710becd004539f0297ba8b728dd336cd00bcd"
+    },
+    {
+      "path": "marketing/exports/skill-covers/scholarly-search-screen.png",
+      "size": 44104,
+      "sha256": "8d0abf072e7aa8cc0491c7713820ae3af6d8b34b672c51d862344d5c6067edb6"
+    },
+    {
+      "path": "marketing/exports/skill-covers/scientific-plot-rendering.png",
+      "size": 42795,
+      "sha256": "7334093d107d4451e4caa551944bad88b6ae313e5fbc06094d50e39424e5dbf3"
+    },
+    {
+      "path": "marketing/exports/skill-covers/scientific-visualization.png",
+      "size": 42329,
+      "sha256": "5cd812455a2f2375e7605e5c65989f99bbdea3cf44ce5fd0b1be0e49e19a3697"
+    },
+    {
+      "path": "marketing/figma-design-brief.md",
+      "size": 1341,
+      "sha256": "f8da785fe1fe3a65cc3e4ae95aceada12ab9335ff0d0e73f736298e6dc46ebbf"
+    },
+    {
+      "path": "marketing/figma-receipt.v1.json",
+      "size": 2467,
+      "sha256": "47bbcee7c8e028305a24bf3e16ea15db0daf6952db460d91c28a88aad650d450"
+    },
+    {
+      "path": "marketing/launch_page_contract.v1.json",
+      "size": 17323,
+      "sha256": "cd70c451179fa1fa11c6637fdd146bae275980d3d06ca80d91df5df79201de01"
+    },
+    {
+      "path": "marketing/launch_page_contract.v1.schema.json",
+      "size": 2926,
+      "sha256": "32de0a2662c9b08f1cee1e58a91c70bb99dbadb88fe038d92da124be4994027c"
+    },
+    {
+      "path": "marketing/marketing-asset-map.v1.json",
+      "size": 11351,
+      "sha256": "e59e0aa9be9c0183d2a97bb315b8744cca399f6a08d917a21581d9f87230a652"
+    },
+    {
+      "path": "marketing/scripts/build_canva_launch_html.py",
+      "size": 7224,
+      "sha256": "42c6a58444d6b624d9cce538e9d78af9219c8971a40f22d7db588f5db161b66c"
+    },
+    {
+      "path": "marketing/scripts/build_launch_page_contract.py",
+      "size": 10058,
+      "sha256": "b50065c1e0ee83bf9202472b678bfa0dc82261a4986107a436616349890568b5"
+    },
+    {
+      "path": "marketing/scripts/build_launch_proof_assets.py",
+      "size": 9196,
+      "sha256": "752d8f25ef7cefcc18e2493c04cdc7e8ca71732d47d125a86965d1101e03f78f"
+    },
+    {
+      "path": "marketing/scripts/validate_cover_provenance.py",
+      "size": 3934,
+      "sha256": "299a121d79e61c2cf3b2f1139badfe56b5263c8dc2835d3741ccbac1ce22f7f4"
+    },
+    {
+      "path": "public-patent-suite/README.md",
+      "size": 2067,
+      "sha256": "53d5d2164a5b463ab78054114870c522bc4751c23858f44cb8a77a54c4d7baab"
+    },
+    {
+      "path": "public-patent-suite/THIRD_PARTY_NOTICES.md",
+      "size": 507,
+      "sha256": "9b121c302c8276698894c97e733492e283f98841913370b2f2d5401f21ba72ff"
+    },
+    {
+      "path": "public-patent-suite/contracts/public_input.v1.schema.json",
+      "size": 1169,
+      "sha256": "777388a2a2f1ed2e4bcb5fa1a342c36e14587f42d8be44057de73389d5bc8e05"
+    },
+    {
+      "path": "public-patent-suite/contracts/public_patent_figure_handoff.v1.schema.json",
+      "size": 2580,
+      "sha256": "e43a7e63843e441130a82d7eb350e5ff589677604a893eb61f74557f6dc33b2f"
+    },
+    {
+      "path": "public-patent-suite/contracts/public_source_packet.v1.schema.json",
+      "size": 1421,
+      "sha256": "776452b03eea4d5e053c2c5b557ecafe2fd30434cfde12de9c7c704d03c5b420"
+    },
+    {
+      "path": "public-patent-suite/contracts/published_claim.v1.schema.json",
+      "size": 1027,
+      "sha256": "9ca426670e8d9344e6b30dcc58c678a35910d43d0b5cf0a9dbd4b122c2f6c80e"
+    },
+    {
+      "path": "public-patent-suite/contracts/topic_selection_gate.v1.schema.json",
+      "size": 766,
+      "sha256": "b39e62dd757c1497bafb0faa236ae3d989c543e2cc7fef132abd54ccecb66d59"
+    },
+    {
+      "path": "public-patent-suite/contracts/traceability.v1.schema.json",
+      "size": 685,
+      "sha256": "45ec61b12fa8738e703ab2f7e5543be1694975ba2c7f4f6a33fbe133a6e0f319"
+    },
+    {
+      "path": "public-patent-suite/docs/installation.md",
+      "size": 1671,
+      "sha256": "f2dc07ffb1971f21ac9959d08480a3737413234c6dc1fb875fa316ee01fbe08c"
+    },
+    {
+      "path": "public-patent-suite/fixtures/negative/public_patent_figure_handoff_private.json",
+      "size": 539,
+      "sha256": "3f2764a0dbf5d79780dcda8bdb11264caa6b3e5b64ee8a746add3eaacdee75b3"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/US6285999B1.source.json",
+      "size": 425,
+      "sha256": "6bf9fec6ac2fd9b1a97707c7ee9d1cfbe250231eb362754ef83f9034c8776ff0"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/claims_draft.md",
+      "size": 105,
+      "sha256": "e7d0cf02467bd189964ebbdf98e28bfb78d327d4fae143b98135c242616a5915"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/disclosure.md",
+      "size": 104,
+      "sha256": "d236d4e0495438f7bac4dca50c6d33eb284443f394dd84a8cfbf2912c331f9f0"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/evidence_ledger.jsonl",
+      "size": 706,
+      "sha256": "ad379fb58d1bbfd440642d2d5da6ec55eb7f078abf00c7afd742df80b7b8d48f"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/figure_destination_passport.json",
+      "size": 279,
+      "sha256": "1dd3aed8ddc82cbf2e00740eab5944ec71da766e0e689a669bbe7c55d018d190"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/figure_source_passport.json",
+      "size": 921,
+      "sha256": "364909814ac0f56681bedf5f6dffe903ed77a4577a72c9207b9a8dd01ac698e8"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/input_contract.json",
+      "size": 467,
+      "sha256": "0793ac6b840ee707919a67c802d4d58d45c594420c3b7cd96cb87b9d355c7ce1"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/literature_matrix.csv",
+      "size": 424,
+      "sha256": "d6512ea475a796eb94ae59b5055121dc73451a7319759d6a1c1f47e85740c205"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/pagerank.json",
+      "size": 358,
+      "sha256": "cccafe20bf15625c50b6e60250ba61390a9aa25abc202c9196d4b3be655412ae"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/pagerank_expected.json",
+      "size": 102,
+      "sha256": "15f19616efc9a0ad8c68186defa65904c3d79d287546f53115da543126235060"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/patent_family_ledger.csv",
+      "size": 351,
+      "sha256": "580d58216aea49d843f664b483190e2a8298453ba934a82b740f2e1b71ab7723"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/prior_art_feature_matrix.csv",
+      "size": 474,
+      "sha256": "8030b57a018bf1f170d4614e3acdebfc474e1acd69d48b809528991cc418d022"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/public_patent_figure_handoff.json",
+      "size": 1442,
+      "sha256": "4d0954ef2ad47a13a9dca043fdd116c4fc51a1383f2900606ffd3fb61313c8e5"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/public_source_gate.json",
+      "size": 293,
+      "sha256": "703cc854bdfbc0789410b23d01b31df6cf3324fe83c662ac9ceed904e694b2ea"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/published_claim.json",
+      "size": 439,
+      "sha256": "6b2ca2f52aed745facb8dd494f77b303f9d7c4fe384d54f2939fcb3e0d3513e2"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/published_claim_atoms.csv",
+      "size": 364,
+      "sha256": "ac9b4bef9c365dc17860c116fcc213d0865e953175edc4c5f817d9a9513841ff"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/published_claim_gate.json",
+      "size": 269,
+      "sha256": "b5b49886a1f68b2b63e26e2856884a8c257fc9bdf87a997cea28f1345e661509"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/question_brief.md",
+      "size": 716,
+      "sha256": "3c1328a63926303b1de6bd4008a0d88a8e64ea75af00a5e2e39e85d1f6aaa2f1"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/report.md",
+      "size": 1004,
+      "sha256": "ec02e63649801c7f39bee9e0af7cb2669c5ff5eda737f8c18713e6927db2c126"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/risk_table.json",
+      "size": 782,
+      "sha256": "a0f3ef9121f35b44648bd2c63531bdda9a03491fb775a9532bb8631fcdd8b4c0"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/risk_table.md",
+      "size": 391,
+      "sha256": "dd844c85f9f7faf3bc4b8451e0e68cebada3241ca15cf87786203e2899957b5b"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/source_map.json",
+      "size": 895,
+      "sha256": "0b6409a32289b9a09da9d46a83b35975d3d57bbc70a2f421da44355cd6177162"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/source_packet.json",
+      "size": 550,
+      "sha256": "e968220663622bd7c862b7a735bf40e9030cd752cecb39f01e13d6a5c49fb217"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/sources.jsonl",
+      "size": 692,
+      "sha256": "10034694d26c051468388ad934a84988edba9bce94af5c0a781b957b955541e6"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/specification.md",
+      "size": 107,
+      "sha256": "a1084c3ba670e8701050b2b881dd5b10b2389e7c63edb5edd47e6309e70f20c6"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/topic_selection_gate.json",
+      "size": 363,
+      "sha256": "dc5aa2810dcf7e75a8ab8b02f5c89c527ed5fbd3022b7bde0c19d63d1d42fcdf"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/traceability.json",
+      "size": 245,
+      "sha256": "e926167b9a0e1203332abc73f5090cd1f53f4a37d62a857fd4034d11e45b39a5"
+    },
+    {
+      "path": "public-patent-suite/fixtures/public-sample/visualization_brief.md",
+      "size": 450,
+      "sha256": "3327b8f54ce51b38506f94358a324291c40b1fc5098e8913926f7d585c6b097a"
+    },
+    {
+      "path": "public-patent-suite/patent-disclosure-drafting/SKILL.md",
+      "size": 1706,
+      "sha256": "ed6d594d9273fd11df4c75b86678627fe07af587c60572edf99ced66fb6659fe"
+    },
+    {
+      "path": "public-patent-suite/patent-disclosure-drafting/agents/openai.yaml",
+      "size": 344,
+      "sha256": "55267562c33daad5cc012faaf3472dcd26f467b8b958eff0f1f6410234fc73f4"
+    },
+    {
+      "path": "public-patent-suite/patent-disclosure-drafting/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "public-patent-suite/prior-art-risk-comparison/SKILL.md",
+      "size": 1391,
+      "sha256": "7b94b0d0570ccb68e0050be18cea4f262cd54d4ac6514d0a286a79f7462b4f33"
+    },
+    {
+      "path": "public-patent-suite/prior-art-risk-comparison/agents/openai.yaml",
+      "size": 327,
+      "sha256": "083e2576a0d57e6887b7fc132f16863af1c56e9f0c1e06128d531634c8bc68cf"
+    },
+    {
+      "path": "public-patent-suite/prior-art-risk-comparison/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "public-patent-suite/public-patent-search-family/SKILL.md",
+      "size": 1594,
+      "sha256": "2dd9d6d929ef52435cd9e98262dfe6410d3d0ddd87433471eaa1e52dedab108d"
+    },
+    {
+      "path": "public-patent-suite/public-patent-search-family/agents/openai.yaml",
+      "size": 329,
+      "sha256": "828db457096698e976441033f5341726cb06563a2169bd206e2d80fdb11c580b"
+    },
+    {
+      "path": "public-patent-suite/public-patent-search-family/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "public-patent-suite/published-claims-analysis/SKILL.md",
+      "size": 1359,
+      "sha256": "947a3b58e33c46d0e91c4b5e69fe9ff805bea036c39a42e7632a7f99507b69bf"
+    },
+    {
+      "path": "public-patent-suite/published-claims-analysis/agents/openai.yaml",
+      "size": 308,
+      "sha256": "ca6e8079a409a8c74f5dc412d9c7a6ce7cfb88fe3bc60eaed7c8f0bd81249a3d"
+    },
+    {
+      "path": "public-patent-suite/published-claims-analysis/references/contracts/skill-contracts.md",
+      "size": 5333,
+      "sha256": "128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"
+    },
+    {
+      "path": "public-patent-suite/references/contract-map.md",
+      "size": 1732,
+      "sha256": "b124906a94ee019471691d128a2b7b8de7fbba4f99de1f6bab1cd5d78f8ce23d"
+    },
+    {
+      "path": "public-patent-suite/scripts/validate_public_sample.py",
+      "size": 9081,
+      "sha256": "40764f05ad5780bd5860aec1226c4a9414ad3e61afcd0eeb2d54e57446f44db0"
+    },
+    {
+      "path": "public-patent-suite/suite_manifest.v1.json",
+      "size": 3623,
+      "sha256": "ad02201db40c89e7d0005591327139123c7fd77a2496751cf9c2d8e3501f6da1"
+    },
+    {
+      "path": "public-patent-suite/tests/test_public_patent_suite.py",
+      "size": 7584,
+      "sha256": "649d8c7458b345e23d22794c985e604ce0823061aeb4f279ae3b66d04e9f3176"
+    },
+    {
+      "path": "suite-manifest.v1.json",
+      "size": 4615,
+      "sha256": "4d7204c5a64f88f8f9247c228c62edf0269ad8efe95654323bc714eaaa4ef7ca"
+    }
+  ],
+  "excluded": [
+    "academic-patent-evidence",
+    "academic-patent-evidence.zip",
+    "dist",
+    "large TIFF artifacts",
+    "historical transient receipts",
+    "credentials and signing keys"
+  ],
+  "external_actions": {
+    "push": false,
+    "publish": false,
+    "upload": false,
+    "billing": false
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema_version": "traceability/v1",
+  "edges": [
+    {"from": "SRC-US6285999B1", "to": "CLM-US6285999B1-SAMPLE", "relation": "supports"},
+    {"from": "CLM-US6285999B1-SAMPLE", "to": "public-comparison-row-1", "relation": "compares"}
+  ]
+}

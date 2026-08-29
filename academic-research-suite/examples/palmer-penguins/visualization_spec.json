@@ -1,0 +1,29 @@
+{
+  "schema_version": "visualization_spec/v1",
+  "project_id": "ACADEMIC-SKILL-001/palmer-penguins",
+  "figure_id": "palmer-penguins-publication-set",
+  "input_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "profile_sha256": "6ed3dd0582a1a7e70a1ce8da8e1f5aba0eda9da9ad604a1bde389b283f4f2f19",
+  "evidence_ledger": "evidence_ledger.jsonl",
+  "evidence_ledger_sha256": "62c7e1630a81fa7e034bbab081de323ffb79942b98ca041101e7c97c413f7a22",
+  "semantic_gate": "evidence_semantics_gate.jsonl",
+  "semantic_gate_sha256": "5fdf0d0edb9b1331ea2c9203ed47ebd37f0e69b92b0afd1f93330562d316876b",
+  "question": "What bounded descriptive relationships appear across the fixed full 344-record public Palmer Penguins snapshot?",
+  "data_claim_ids": ["PENGUINS_FULL_DATASET_FIGURE"],
+  "dataset_scope": {"record_count": 344, "population": "fixed committed public Palmer Penguins snapshot", "permitted_analysis": ["descriptive plots", "descriptive aggregations"]},
+  "scope_boundary": "Only the fixed 344-record public snapshot is represented; the figures do not support population, causal, predictive, or significance conclusions.",
+  "missing_value_policy": "Pandas default NA parsing, then complete cases for the six plotted measurement/category fields; n=342.",
+  "figure_semantics": [
+    {"figure_key":"scatter_regression_ci","sample_size":342,"sample_definition":"complete cases for plotted measurements, species, and island","x_unit":"mm","y_unit":"g","uncertainty":"bootstrap_95_ci","uncertainty_definition":"Seaborn OLS display line with fixed-seed 95% bootstrap confidence interval","redundant_encoding":["color","marker","legend text"],"legend_required":true,"required_text_tokens":["n=342","Bill length (mm)","Body mass (g)","95% bootstrap CI","Adelie","Chinstrap","Gentoo"]},
+    {"figure_key":"grouped_errorbar","sample_size":342,"sample_definition":"complete cases; Adelie n=151, Chinstrap n=68, Gentoo n=123","x_unit":"category","y_unit":"g","uncertainty":"standard_error","uncertainty_definition":"species mean plus or minus one standard error","redundant_encoding":["x position","species label","error bar"],"legend_required":false,"required_text_tokens":["n=342","Mean +/- SEM","Body mass (g)","Adelie","n=151","Chinstrap","n=68","Gentoo","n=123"]},
+    {"figure_key":"multipanel_island","sample_size":342,"sample_definition":"complete cases; Biscoe n=167, Dream n=124, Torgersen n=51","x_unit":"mm","y_unit":"mm","uncertainty":"bootstrap_95_ci","uncertainty_definition":"within-panel, within-species OLS display lines with fixed-seed 95% bootstrap confidence intervals","redundant_encoding":["color","marker","legend text","panel position"],"legend_required":true,"required_text_tokens":["n=342","Bill length (mm)","Flipper length (mm)","95% bootstrap CI","Biscoe (n=167)","Dream (n=124)","Torgersen (n=51)","Adelie","Chinstrap","Gentoo"]},
+    {"figure_key":"correlation_heatmap","sample_size":342,"sample_definition":"complete cases for all four measurements","x_unit":"mixed labeled units","y_unit":"mixed labeled units","uncertainty":"not_applicable","uncertainty_definition":"No interval is shown; cells are descriptive Pearson correlations","redundant_encoding":["color","numeric annotation","axis label"],"legend_required":true,"required_text_tokens":["n=342","Pearson r","no interval","Bill length (mm)","Bill depth (mm)","Flipper length (mm)","Body mass (g)"]}
+  ],
+  "semantic_gate_status": "PASS",
+  "result_evidence_class": "measured",
+  "result_verification_status": "verified",
+  "encoding": {"mark": "point", "x": "bill_length_mm", "y": "body_mass_g"},
+  "caption": "Pooled descriptive association of bill length and body mass in the full CC0 Palmer Penguins snapshot; species markers and colours are shown, and the fitted line is not a causal or adjusted estimate.",
+  "accessibility_text": "A pooled scatter plot from the full public dataset, with species indicated by both colour and marker shape, a descriptive regression line, and a 95 percent bootstrap confidence interval.",
+  "excluded_claims": ["No population estimate", "No sex comparison", "No causal claim", "No predictive or statistical significance claim"]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "case_analysis_record/v1",
+  "status": "PASS",
+  "input_sha256": "b4844fb620a1b831f18a3b065d56a109e632c27c31fd0ebe6fa467ad5001296c",
+  "rows": 14000,
+  "eligible_cells": 124,
+  "excluded_cells": 16,
+  "environment": {
+    "python": "3.12.13",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "sklearn": "1.9.0",
+    "matplotlib": "3.11.1"
+  }
+}

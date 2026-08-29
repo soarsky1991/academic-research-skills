@@ -1,0 +1,3 @@
+feature_id,feature_label,source_id,locator,accessed_at,verification_status,feature_class,comparison_scope
+FEAT-001,linked-document scoring from linking-document scores,SRC-US6285999B1,claims-claim-1,2026-08-28T09:00:00+08:00,verified_public_readback,documented,bounded public-record comparison only
+FEAT-002,pagerank-ranking-signal,SRC-PAGERANK-STANFORD,pagerank-method-overview,2026-08-28T09:00:00+08:00,public_url_recorded,documented,ranking mechanics not legal relevance

@@ -1,0 +1,6 @@
+interface:
+  display_name: "科学可视化"
+  short_description: "设计可回链证据或分析记录并保留不确定性的图表，适用于研究协作审阅"
+  default_prompt: "Use $scientific-visualization to specify an evidence-linked scientific figure."
+policy:
+  allow_implicit_invocation: true

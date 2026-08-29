@@ -1,0 +1,2 @@
+family_row_id,publication_number,family_id,source_id,locator,accessed_at,verification_status,relationship_basis,notes
+FAM-001,US6285999B1,26673538,SRC-US6285999B1,family-id-26673538,2026-08-28T09:00:00+08:00,verified_public_readback,public-record family identifier,public family identifier read back; family membership does not imply identical claims

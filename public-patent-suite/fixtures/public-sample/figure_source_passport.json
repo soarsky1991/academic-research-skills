@@ -1,0 +1,15 @@
+{
+  "schema_version": "research_passport/v1",
+  "project_id": "ACADEMIC-SKILL-001/public-patent-pagerank",
+  "package_id": "public-patent-suite",
+  "stage": "patent_comparison",
+  "status": "PASS",
+  "artifacts": [
+    {"path":"published_claim_atoms.csv","sha256":"ac9b4bef9c365dc17860c116fcc213d0865e953175edc4c5f817d9a9513841ff","producer_skill":"published-claims-analysis"},
+    {"path":"prior_art_feature_matrix.csv","sha256":"8030b57a018bf1f170d4614e3acdebfc474e1acd69d48b809528991cc418d022","producer_skill":"prior-art-risk-comparison"},
+    {"path":"risk_table.json","sha256":"a0f3ef9121f35b44648bd2c63531bdda9a03491fb775a9532bb8631fcdd8b4c0","producer_skill":"prior-art-risk-comparison"},
+    {"path":"evidence_ledger.jsonl","sha256":"ad379fb58d1bbfd440642d2d5da6ec55eb7f078abf00c7afd742df80b7b8d48f","producer_skill":"published-claims-analysis"}
+  ],
+  "gates": [],
+  "updated_at": "2026-08-28T09:00:00+08:00"
+}

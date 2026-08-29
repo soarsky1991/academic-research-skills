@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "evidence_semantics_gate/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "claim_id", "status", "locator_sufficient", "depth_sufficient", "support_scope", "checked_by", "checked_at", "reasons"],
+  "properties": {
+    "schema_version": {"const": "evidence_semantics_gate/v1"},
+    "claim_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["PASS", "BLOCKED", "NEEDS_REVIEW", "NOT_VERIFIED"]},
+    "locator_sufficient": {"type": "boolean"},
+    "depth_sufficient": {"type": "boolean"},
+    "support_scope": {"enum": ["direct", "partial", "contextual", "unsupported"]},
+    "checked_by": {"enum": ["human", "deterministic_validator", "independent_critic"]},
+    "checked_at": {"type": "string", "format": "date-time"},
+    "reasons": {"type": "array", "items": {"type": "string"}}
+  }
+}

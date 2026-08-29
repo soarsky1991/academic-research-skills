@@ -1,0 +1,16 @@
+{
+  "schema_version": "source_packet/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_id": "academic-research-suite",
+  "mode": "academic",
+  "research_question": "How do RAG, DPR, and FiD divide retrieval and generation roles at abstract level?",
+  "scope": "Public metadata and abstracts only; no performance or reproduction claims.",
+  "output_types": ["literature matrix", "Chinese technical-report content draft"],
+  "accessed_at": "2026-08-28",
+  "sources": [
+    {"source_id":"RAG","title":"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks","authors":["Patrick Lewis et al."],"published_at":"2020","url":"https://arxiv.org/abs/2005.11401","identifier":"arXiv:2005.11401","locator":"abstract","accessed_at":"2026-08-28","public_status":"public_verified","authorization_basis":"publicly_accessible_record","evidence_depth":"abstract","contains_claims":false,"verification_status":"verified"},
+    {"source_id":"DPR","title":"Dense Passage Retrieval for Open-Domain Question Answering","authors":["Vladimir Karpukhin et al."],"published_at":"2020","url":"https://aclanthology.org/2020.emnlp-main.550/","identifier":"doi:10.18653/v1/2020.emnlp-main.550","locator":"abstract","accessed_at":"2026-08-28","public_status":"public_verified","authorization_basis":"publicly_accessible_record","evidence_depth":"abstract","contains_claims":false,"verification_status":"verified"},
+    {"source_id":"FID","title":"Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering","authors":["Gautier Izacard","Edouard Grave"],"published_at":"2021","url":"https://aclanthology.org/2021.eacl-main.74/","identifier":"doi:10.18653/v1/2021.eacl-main.74","locator":"abstract","accessed_at":"2026-08-28","public_status":"public_verified","authorization_basis":"publicly_accessible_record","evidence_depth":"abstract","contains_claims":false,"verification_status":"verified"}
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究问题界定"
+  short_description: "把研究意图变成可证伪且边界清晰的问题，适用于研究协作审阅"
+  default_prompt: "Use $research-question-framing to define an answerable research question and scope."
+policy:
+  allow_implicit_invocation: true

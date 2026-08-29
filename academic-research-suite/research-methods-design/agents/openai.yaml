@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究方法设计"
+  short_description: "将研究问题转化为可审阅的设计测量与效度方案，适用于研究协作审阅"
+  default_prompt: "Use $research-methods-design to draft a bounded research methods specification."
+policy:
+  allow_implicit_invocation: true

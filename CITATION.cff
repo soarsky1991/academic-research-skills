@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this Skill suite, cite this repository and the public sources used by your project."
+title: "Academic Research Skills: evidence-first academic and public-patent workflows"
+type: software
+version: 1.1.0
+date-released: 2026-08-29
+license: Apache-2.0
+repository-code: "https://github.com/soarsky1991/academic-research-skills"
+authors:
+  - family-names: "Ma"
+    given-names: "Zhichen"
+keywords:
+  - agent-skills
+  - academic-research
+  - evidence-traceability
+  - scientific-visualization
+  - public-patent-research

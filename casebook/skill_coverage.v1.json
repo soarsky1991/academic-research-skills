@@ -1,0 +1,30 @@
+{
+  "schema_version": "casebook_skill_coverage/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "declared_skill_count": 21,
+  "exercised_skill_count": 21,
+  "coverage_percent": 100.0,
+  "records": [
+    {"skill_id":"academic-research-orchestrator","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"research-question-framing","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"research-protocol-preregistration","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"scholarly-search-screen","cases":["CASE-01","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"academic-paper-deep-read","cases":["CASE-01","CASE-03","CASE-04"],"status":"PASS_BOUNDED_TO_RECORDED_DEPTH","receipt":"round3_run_receipt.json"},
+    {"skill_id":"research-evidence-ledger","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"literature-synthesis-gap-map","cases":["CASE-01","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"research-methods-design","cases":["CASE-02","CASE-03"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"data-analysis-reproducibility","cases":["CASE-02","CASE-03"],"status":"PASS","receipt":"CASE-03-battery/skill_receipt.v1.json"},
+    {"skill_id":"scientific-visualization","cases":["CASE-01","CASE-02","CASE-03"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"scientific-plot-rendering","cases":["CASE-01","CASE-02","CASE-03"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"figure-publication-qa","cases":["CASE-01","CASE-02","CASE-03"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"origin-project-adapter","cases":["CASE-02"],"status":"NOT_VERIFIED_OPTIONAL_NO_LICENSED_RUNTIME","receipt":"CASE-02-palmer/case_receipt.json"},
+    {"skill_id":"academic-manuscript-writing","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"citation-claim-integrity","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS","receipt":"round3_run_receipt.json"},
+    {"skill_id":"peer-review-revision","cases":[],"status":"NOT_APPLICABLE_NO_REAL_REVIEWER_INPUT_GATE_TESTED","receipt":"stress/stress_receipt.v1.json"},
+    {"skill_id":"research-delivery-package","cases":["CASE-01","CASE-02","CASE-03","CASE-04"],"status":"PASS_CANDIDATE_ONLY","receipt":"round3_run_receipt.json"},
+    {"skill_id":"public-patent-search-family","cases":["CASE-04"],"status":"PASS_WITH_SECOND_REGISTRY_REVIEW_OPEN","receipt":"CASE-04-pagerank-public-patent/source_map.json"},
+    {"skill_id":"published-claims-analysis","cases":["CASE-04"],"status":"PASS_NON_LEGAL_SHORT_PARAPHRASE","receipt":"CASE-04-pagerank-public-patent/source_map.json"},
+    {"skill_id":"prior-art-risk-comparison","cases":["CASE-04"],"status":"PASS_NON_LEGAL_RESEARCH","receipt":"CASE-04-pagerank-public-patent/source_map.json"},
+    {"skill_id":"patent-disclosure-drafting","cases":["CASE-04"],"status":"BLOCKED_GATE_AS_EXPECTED","receipt":"CASE-04-pagerank-public-patent/topic_selection_gate.json"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "case_receipt/v1",
+  "case_id": "CASE-04",
+  "status": "WAITING_FOR_HUMAN",
+  "research_boundary": "NON_LEGAL_RESEARCH",
+  "prohibited_outputs": ["FTO opinion", "infringement conclusion", "validity conclusion", "patentability conclusion", "specification", "disclosure", "claims draft"],
+  "public_source_count": 3,
+  "report_artifacts": {
+    "markdown": "report.md",
+    "docx": {"path": "report.yanzhou.docx", "sha256": "eab24bc771a9d5c9587c096060598a3f34941cf6e51a8dad8c728752684eca89"},
+    "pdf": {"path": "report.yanzhou.pdf", "sha256": "66b48240dc4aa7365315add21d4de3e7a3d3ba1f6f14b1b6939dd85a3d09c09f"}
+  },
+  "public_evidence_artifacts": ["patent_family_ledger.csv", "published_claim_atoms.csv", "prior_art_feature_matrix.csv", "risk_table.json", "source_map.json"],
+  "runtime": {
+    "builder": "casebook/scripts/build_yanzhou_case_docs.py",
+    "python": "bundled workspace Python",
+    "builder_exit_code": 0,
+    "docx_render_exit_code": 0,
+    "pdf_render_exit_code": 0,
+    "visual_review": "one rendered A4 page inspected with the local-font fontconfig scope"
+  },
+  "external_actions": {"install": false, "publish": false, "push": false, "deploy": false, "payment": false, "login": false}
+}

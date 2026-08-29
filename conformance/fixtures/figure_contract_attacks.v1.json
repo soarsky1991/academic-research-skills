@@ -1,0 +1,10 @@
+[
+  {"case_id":"wrong_input_sha","target":"visualization_spec/v1","input_sha256":"not-a-sha","expected":"REJECT"},
+  {"case_id":"missing_claim_scope_binding","target":"visualization_spec/v1","data_claim_ids":["FIVE_ROW_ONLY"],"evidence_ledger_sha256":"mismatched","expected":"REJECT"},
+  {"case_id":"single_color_channel_only","target":"visualization_spec/v1","redundant_encoding":["color"],"expected":"REJECT"},
+  {"case_id":"font_below_frozen_minimum","target":"publication_figure_profile/v1","minimum_font_pt":7.5,"expected":"REJECT"},
+  {"case_id":"producer_self_pass","target":"figure_manifest/v1","status":"PASS","expected":"REJECT"},
+  {"case_id":"fake_format_dpi","target":"figure_qa_receipt/v1","check_id":"producer_self_pass","status":"PASS","expected":"REJECT"},
+  {"case_id":"origin_fake_runtime","target":"origin_adapter_receipt/v1","status":"PASS","origin_detected":true,"expected":"REJECT"},
+  {"case_id":"patent_private_boundary","target":"public_patent_figure_handoff/v1","contains_private_material":true,"expected":"REJECT"}
+]

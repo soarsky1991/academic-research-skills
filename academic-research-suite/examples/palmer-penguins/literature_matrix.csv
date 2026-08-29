@@ -1,0 +1,2 @@
+source_id,year,focus,locator,evidence_depth,claim_ids,scope_limit
+PALMER_PENGUINS,2020,public CC0 dataset with fixed full snapshot and five-row reproducibility subset,penguins.csv + source_snapshot.json + input_subset.csv + analysis_results.json,dataset,PENGUINS_LICENSE;PENGUINS_SUBSET_RESULT;PENGUINS_FULL_DATASET_FIGURE,Full snapshot supports descriptive plots and aggregations only; five-row result remains separately bounded

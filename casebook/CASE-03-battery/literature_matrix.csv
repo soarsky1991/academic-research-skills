@@ -1,0 +1,8 @@
+source_id,role,directly_supports,does_not_support,locator,accessed_at,verification_status
+SEVERSON_PAPER,primary,method/data provenance,this case's executed performance,Nature Energy article and Methods; public author manuscript at MIT,2026-08-28,verified
+SEVERSON_MIT_PDF,primary,method/data provenance,this case's executed performance,Methods and Supplementary-method references,2026-08-28,verified
+AUTHOR_PROCESSING,primary,method/data provenance,this case's executed performance,README; LoadData.m exclusions and batch processing,2026-08-28,verified
+MATR_DATA,primary,method/data provenance,this case's executed performance,public dataset landing page,2026-08-28,verified
+KAGGLE_DERIVATIVE,data_or_context,method/data provenance,this case's executed performance,API metadata version 3; CC BY 4.0; 100-cycle CSV,2026-08-28,verified
+BATTERYML,data_or_context,method/data provenance,this case's executed performance,README and benchmark framework,2026-08-28,verified
+BATTERYLIFE,data_or_context,method/data provenance,this case's executed performance,README and dataset harmonization scope,2026-08-28,verified

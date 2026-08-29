@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "public_patent_figure_handoff.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "from_package_id", "to_package_id", "route_purpose", "source_passport_sha256", "destination_passport_sha256", "source_packet_sha256", "input_sha256", "artifact_allowlist", "allowed_claim_ids", "public_source_gate_sha256", "published_claim_gate_sha256", "target_skill", "target_profile_id", "legal_scope", "public_sources_confirmed", "published_claims_only", "contains_private_material", "contains_unpublished_draft", "contains_patent_body", "contains_drafting_artifact", "legal_conclusion_prohibited", "status"],
+  "properties": {
+    "schema_version": {"const": "public_patent_figure_handoff/v1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "from_package_id": {"const": "public-patent-suite"},
+    "to_package_id": {"const": "academic-research-suite"},
+    "route_purpose": {"const": "PUBLIC_PATENT_FIGURE"},
+    "source_passport_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "destination_passport_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "source_packet_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "artifact_allowlist": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["patent_family_ledger/v1", "published_claim_atoms/v2", "claim_traceability/v2", "bounded_risk_table/v1", "evidence_ledger/v2", "evidence_semantics_gate/v1"]}},
+    "allowed_claim_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "public_source_gate_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "published_claim_gate_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "target_skill": {"enum": ["scientific-visualization", "scientific-plot-rendering", "figure-publication-qa"]},
+    "target_profile_id": {"const": "public-patent-evidence-figure/v1"},
+    "legal_scope": {"const": "NON_LEGAL_RESEARCH"},
+    "public_sources_confirmed": {"const": true},
+    "published_claims_only": {"const": true},
+    "contains_private_material": {"const": false},
+    "contains_unpublished_draft": {"const": false},
+    "contains_patent_body": {"const": false},
+    "contains_drafting_artifact": {"const": false},
+    "legal_conclusion_prohibited": {"const": true},
+    "status": {"enum": ["NEEDS_SPECIFICATION", "RENDERED_CANDIDATE", "BLOCKED", "NOT_VERIFIED"]}
+  }
+}

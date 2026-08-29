@@ -1,0 +1,53 @@
+{
+  "schema_version": "suite_manifest/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "product_version": "1.1.0",
+  "packages": [
+    {"package_id": "academic-research-suite", "path": "academic-research-suite", "skill_count": 17},
+    {"package_id": "public-patent-suite", "path": "public-patent-suite", "skill_count": 4}
+  ],
+  "skills": [
+    {"skill_id": "academic-research-orchestrator", "package_id": "academic-research-suite", "stage": "orchestration", "path": "academic-research-suite/academic-research-orchestrator"},
+    {"skill_id": "research-question-framing", "package_id": "academic-research-suite", "stage": "question", "path": "academic-research-suite/research-question-framing"},
+    {"skill_id": "research-protocol-preregistration", "package_id": "academic-research-suite", "stage": "protocol", "path": "academic-research-suite/research-protocol-preregistration"},
+    {"skill_id": "scholarly-search-screen", "package_id": "academic-research-suite", "stage": "discovery", "path": "academic-research-suite/scholarly-search-screen"},
+    {"skill_id": "academic-paper-deep-read", "package_id": "academic-research-suite", "stage": "reading", "path": "academic-research-suite/academic-paper-deep-read"},
+    {"skill_id": "research-evidence-ledger", "package_id": "academic-research-suite", "stage": "evidence", "path": "academic-research-suite/research-evidence-ledger"},
+    {"skill_id": "literature-synthesis-gap-map", "package_id": "academic-research-suite", "stage": "synthesis", "path": "academic-research-suite/literature-synthesis-gap-map"},
+    {"skill_id": "research-methods-design", "package_id": "academic-research-suite", "stage": "methods", "path": "academic-research-suite/research-methods-design"},
+    {"skill_id": "data-analysis-reproducibility", "package_id": "academic-research-suite", "stage": "analysis", "path": "academic-research-suite/data-analysis-reproducibility"},
+    {"skill_id": "scientific-visualization", "package_id": "academic-research-suite", "stage": "visualization", "path": "academic-research-suite/scientific-visualization"},
+    {"skill_id": "scientific-plot-rendering", "package_id": "academic-research-suite", "stage": "visualization", "path": "academic-research-suite/scientific-plot-rendering"},
+    {"skill_id": "figure-publication-qa", "package_id": "academic-research-suite", "stage": "visualization", "path": "academic-research-suite/figure-publication-qa"},
+    {"skill_id": "origin-project-adapter", "package_id": "academic-research-suite", "stage": "visualization", "path": "academic-research-suite/origin-project-adapter"},
+    {"skill_id": "academic-manuscript-writing", "package_id": "academic-research-suite", "stage": "writing", "path": "academic-research-suite/academic-manuscript-writing"},
+    {"skill_id": "citation-claim-integrity", "package_id": "academic-research-suite", "stage": "integrity", "path": "academic-research-suite/citation-claim-integrity"},
+    {"skill_id": "peer-review-revision", "package_id": "academic-research-suite", "stage": "review", "path": "academic-research-suite/peer-review-revision"},
+    {"skill_id": "research-delivery-package", "package_id": "academic-research-suite", "stage": "delivery", "path": "academic-research-suite/research-delivery-package"},
+    {"skill_id": "public-patent-search-family", "package_id": "public-patent-suite", "stage": "patent_discovery", "path": "public-patent-suite/public-patent-search-family"},
+    {"skill_id": "published-claims-analysis", "package_id": "public-patent-suite", "stage": "claim_analysis", "path": "public-patent-suite/published-claims-analysis"},
+    {"skill_id": "prior-art-risk-comparison", "package_id": "public-patent-suite", "stage": "patent_comparison", "path": "public-patent-suite/prior-art-risk-comparison"},
+    {"skill_id": "patent-disclosure-drafting", "package_id": "public-patent-suite", "stage": "patent_drafting", "path": "public-patent-suite/patent-disclosure-drafting"}
+  ],
+  "contracts": [
+    "line_contract/v1",
+    "input_contract/v1",
+    "research_passport/v1",
+    "handoff_packet/v1",
+    "source_packet/v1",
+    "evidence_ledger/v2",
+    "evidence_semantics_gate/v1",
+    "skill_receipt/v1",
+    "topic_selection_gate/v1",
+    "gauntlet_receipt/v1",
+    "visualization_spec/v1",
+    "data_lineage_manifest/v1",
+    "figure_manifest/v1",
+    "publication_figure_profile/v1",
+    "figure_qa_receipt/v1",
+    "origin_adapter_receipt/v1",
+    "public_patent_figure_handoff/v1"
+  ],
+  "external_actions": {"install": false, "publish": false, "push": false, "deploy": false, "billing": false, "submit": false}
+}

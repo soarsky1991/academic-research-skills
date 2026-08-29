@@ -1,0 +1,9 @@
+{
+  "schema_version": "public_source_gate/v1",
+  "status": "PASS",
+  "source_ids": ["SRC-US6285999B1", "SRC-PAGERANK-STANFORD"],
+  "public_status": "public_verified",
+  "contains_private_material": false,
+  "contains_unpublished_material": false,
+  "checked_at": "2026-08-28T09:00:00+08:00"
+}

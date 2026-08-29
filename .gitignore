@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+*.opj
+*.opju
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.*
+channel-packages/
+release-assets/
+casebook/**/publication_figures/*.tiff
+casebook/**/publication_figures/*.tif

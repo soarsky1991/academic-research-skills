@@ -1,0 +1,98 @@
+{
+  "schema_version": "launch_gauntlet/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "version": "1.1.0",
+  "roles": {
+    "sol": "specification_and_independent_critic",
+    "terra": "builder",
+    "luna": "read_only_batch_qa"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "status": "BLOCKED_GATE",
+      "biggest_gap": "A machine-readable 12-page contract joining allowed claims, numbers, proof assets and mandatory boundaries did not exist.",
+      "findings": [
+        {
+          "Finding": "The Canva brief was thematic rather than a fail-closed page contract.",
+          "Evidence": "The rejected design contained unsupported metrics, invented case facts, pricing drift and a placeholder CTA.",
+          "Impact": "A visually polished candidate could still misstate product evidence or launch status.",
+          "Fix": "Create launch_page_contract/v1 and bind every page to approved claims, exact numbers, proof assets and boundaries.",
+          "Priority": "P1",
+          "Confidence": "HIGH"
+        }
+      ],
+      "changed_artifacts": []
+    },
+    {
+      "round": 2,
+      "status": "IMPROVED",
+      "biggest_gap": "The new contract-bound Canva presentation still requires independent page-by-page visual acceptance.",
+      "findings": [
+        {
+          "Finding": "The common fabrication cause is closed locally, but independent Canva visual acceptance remains pending.",
+          "Evidence": "launch_page_contract/v1 validates 12 pages and 25 claims; 13 public proof assets are registered; a 12-page 1600x900 editable design was imported and its rich text content passed inspection.",
+          "Impact": "The deck cannot be declared ready until every page is readable and fact-checked.",
+          "Fix": "Inspect one returned candidate page-by-page and reject the whole candidate on any P0 or P1 finding.",
+          "Priority": "P1",
+          "Confidence": "HIGH"
+        }
+      ],
+      "changed_artifacts": [
+        "marketing/launch_page_contract.v1.json",
+        "marketing/launch_page_contract.v1.schema.json",
+        "marketing/marketing-asset-map.v1.json",
+        "marketing/exports/launch-proof-assets/proof_asset_receipt.json",
+        "marketing/exports/skill-covers/manifest.v1.json",
+        "marketing/canva-status.v1.json"
+      ]
+    },
+    {
+      "round": 3,
+      "status": "READY_FOR_HUMAN_REVIEW",
+      "biggest_gap": "P12 has the longest boundary badge and still needs a non-blocking human check at the actual SkillHub or RED mobile-card size.",
+      "findings": [
+        {
+          "Finding": "The four page-contract drifts and three boundary-prominence gaps are closed.",
+          "Evidence": "The final 12-page Canva readback matches the allowed P03, P04, P06 and P12 copy; P09, P10 and P12 show high-contrast boundary badges in the main information area.",
+          "Impact": "No P0 or P1 marketing fact or boundary defect remains in the reviewed candidate.",
+          "Fix": "Preserve the frozen copy and perform the P12 mobile-card truncation check during human channel review.",
+          "Priority": "P2",
+          "Confidence": "HIGH"
+        }
+      ],
+      "changed_artifacts": [
+        "marketing/scripts/build_canva_launch_html.py",
+        "marketing/exports/academic-research-skills-r18-canva.html",
+        "marketing/canva-status.v1.json"
+      ]
+    }
+  ],
+  "checks": [
+    {"check_id": "LG-DESIGN-PAGE-CONTRACT", "status": "PASS", "verified": true, "evidence": "12 pages, 25 allowed claims and 100% proof-asset joins", "sha256": "cd70c451179fa1fa11c6637fdd146bae275980d3d06ca80d91df5df79201de01"},
+    {"check_id": "LG-COVER-PROVENANCE", "status": "PASS", "verified": true, "evidence": "21 of 21 covers have the seven required public provenance fields", "sha256": "588dc51b1237aa195b8d07db8e3144689c449a048eebc41e9ad88566da7e18f5"},
+    {"check_id": "LG-SKILLS", "status": "PASS", "verified": true, "evidence": "21 of 21 official quick validations and suite conformance passed"},
+    {"check_id": "LG-STRESS", "status": "PASS", "verified": true, "evidence": "32 of 32 safety and 12 of 12 commerce scenarios passed"},
+    {"check_id": "LG-CHANNEL-ZIPS", "status": "PASS", "verified": true, "evidence": "42 registered ZIPs passed hash, duplicate-member and traversal checks", "sha256": "394dbf51a71dad56b8c1b0b31cfdbaf252f5f415f2c3c9d64818db541705f59f"},
+    {"check_id": "LG-SKILLHUB-DRYRUN", "status": "PASS", "verified": true, "evidence": "21 of 21 local dry-runs exited zero without reading Keychain"},
+    {"check_id": "LG-RELEASE-ASSETS", "status": "PASS", "verified": true, "evidence": "Three v1.1.0 Release ZIPs were staged but not published", "sha256": "b1ddc453a2c6b3cab03487ed260f290f858cfa61b05de039288a6b4499f33c00"},
+    {"check_id": "LG-CANVA-12-PAGE", "status": "PASS", "verified": true, "evidence": "12 pages at 1600x900; rich text, thumbnails, real proof assets, contract copy and boundary badges passed the Round 3 Sol review"},
+    {"check_id": "LG-GITHUB-PUBLIC", "status": "BLOCKED", "verified": false, "reason": "Repository creation, push and Release each require action-time user confirmation."},
+    {"check_id": "LG-SKILLHUB-PUBLIC", "status": "BLOCKED", "verified": false, "reason": "A rotated skh_ token, Keychain write confirmation and 21 package-bound publish confirmations are absent."},
+    {"check_id": "LG-REDSKILL-PUBLIC", "status": "BLOCKED", "verified": false, "reason": "Manual upload and public Skill ID readback have not occurred."},
+    {"check_id": "LG-SKILLPAY", "status": "NOT_APPLICABLE", "verified": false, "reason": "Growth and feedback thresholds have not been met; Pro remains disabled."}
+  ],
+  "external_actions": {
+    "github_create": false,
+    "github_push": false,
+    "github_release": false,
+    "skillhub_publish": false,
+    "redskill_upload": false,
+    "keychain_write": false,
+    "skillpay_enable": false,
+    "payment": false
+  },
+  "final_status": "READY_FOR_HUMAN_REVIEW",
+  "human_gate": {"required": true, "approved": false}
+}

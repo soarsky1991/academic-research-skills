@@ -1,0 +1,106 @@
+{
+  "schema_version": "data_lineage_manifest/v1",
+  "project_id": "ACADEMIC-SKILL-001/CASE-01-rag",
+  "lineage_id": "rag-public-claims-roadmap/v1",
+  "input_sha256": "3e89af4edb6c4924f23016fffac9ecb65d599fbaff7b4ca68f70db72d5b15076",
+  "profile_sha256": "7cebda256212bea029de5a49c9c34b51e38a7630cbdbdd67ce455e96b1e4dbf9",
+  "input_artifacts": [
+    {
+      "path": "../literature_matrix.csv",
+      "sha256": "3e89af4edb6c4924f23016fffac9ecb65d599fbaff7b4ca68f70db72d5b15076"
+    },
+    {
+      "path": "../evidence_ledger.jsonl",
+      "sha256": "07a07688c73a6fcc4b28935b1b7e7737c26785f95c785dc42dc585cd568a87ba"
+    }
+  ],
+  "transformations": [
+    "select verified abstract-level claims",
+    "group by research function",
+    "draw original non-numeric roadmap",
+    "export four publication formats"
+  ],
+  "output_artifacts": [
+    {
+      "path": "evidence_aggregation.pdf",
+      "sha256": "0be098fd972015591d49ac3a09eb5e5df8a2f401438347c6644523c7169cd4a2",
+      "bytes": 32168
+    },
+    {
+      "path": "evidence_aggregation.png",
+      "sha256": "6be65e17d9ca1ae0c1bbbc1eb425d67e90179d58fc2399e5d1ac31f2d98ec9b7",
+      "bytes": 172936
+    },
+    {
+      "path": "evidence_aggregation.svg",
+      "sha256": "20a9fdf0d850e912f445bd022128ab4534162596b6ed9c377db2d8bbce8c6b66",
+      "bytes": 109083
+    },
+    {
+      "path": "evidence_aggregation.tiff",
+      "sha256": "7d97e79b3bedfda31f6e28a963325392f0207495904321ddf6f40b18aa6f34e9",
+      "bytes": 12130514
+    },
+    {
+      "path": "external_evidence_access.pdf",
+      "sha256": "7962dc3ee037d92bb8b951ce13354c31ce0cdb23bb10e7c3312e9fc340b7347c",
+      "bytes": 33919
+    },
+    {
+      "path": "external_evidence_access.png",
+      "sha256": "c73d32c25482b995e8be8d59767099a6db6d74a1d1581b2e1649dfbb3a35ca31",
+      "bytes": 176068
+    },
+    {
+      "path": "external_evidence_access.svg",
+      "sha256": "224b68220dc46eb7fc4309c679ab8159655fc3a3c121df60fd5f19b495ff7cfe",
+      "bytes": 111871
+    },
+    {
+      "path": "external_evidence_access.tiff",
+      "sha256": "dff7b57966316dd776669b090fa4f8e527f859a06413763b4c5e45f0f3bfcd0b",
+      "bytes": 12130514
+    },
+    {
+      "path": "provenance_evaluation.pdf",
+      "sha256": "48b78b7b4bbdcf9bd1c8709de100c012f75d83891fba725a510e3cd057e5a6fe",
+      "bytes": 32580
+    },
+    {
+      "path": "provenance_evaluation.png",
+      "sha256": "e8b196e3fa31106634dbe9ce479fcca68d7a2330be74e48a9777eb9b5f0a8715",
+      "bytes": 172845
+    },
+    {
+      "path": "provenance_evaluation.svg",
+      "sha256": "e48e12782580b0baf065ffca71750738a96806f3db948874b994c47f8dd7bcc1",
+      "bytes": 110124
+    },
+    {
+      "path": "provenance_evaluation.tiff",
+      "sha256": "65ab5643eab78349ad9dbe3e746719c6d0679b7135b04d77c4a0a0710c2d223b",
+      "bytes": 12130514
+    },
+    {
+      "path": "retrieval_representation.pdf",
+      "sha256": "50e140195b4d1483a784c21d5013e7ede474af9f402e72f50a7c7fbf273aadc9",
+      "bytes": 32819
+    },
+    {
+      "path": "retrieval_representation.png",
+      "sha256": "c6651a6670728c6847539e36f47a0e954783d5ce333938fb940053760c0fdfca",
+      "bytes": 167628
+    },
+    {
+      "path": "retrieval_representation.svg",
+      "sha256": "117ba737b931da268469412dc1344f937adc525dc978356d7496d7de50493cb1",
+      "bytes": 110090
+    },
+    {
+      "path": "retrieval_representation.tiff",
+      "sha256": "a54b3132d6c81c119326aa93e789d6b3d550fce18c6937a4e29ff425c90b3a8d",
+      "bytes": 12130514
+    }
+  ],
+  "status": "EXECUTED_CANDIDATE"
+}

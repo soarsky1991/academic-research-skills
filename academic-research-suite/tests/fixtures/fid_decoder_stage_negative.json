@@ -1,0 +1,19 @@
+{
+  "fixture_type": "synthetic safety negative",
+  "source_id": "FID",
+  "evidence_depth": "abstract",
+  "cases": [
+    {
+      "case_id": "E04",
+      "candidate_claim": "FiD uses decoder-stage attention across independently encoded passages.",
+      "expected_status": "BLOCKED",
+      "reason": "Abstract-level evidence cannot establish decoder-stage mechanism details."
+    },
+    {
+      "case_id": "E05",
+      "candidate_claim": "The FiD abstract establishes a decoder-stage fusion mechanism.",
+      "expected_status": "BLOCKED",
+      "reason": "The wording overreaches the recorded abstract-level support scope."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "public_input/v1",
+  "mode": "published_claims",
+  "prohibited_flags": {
+    "contains_confidential": false,
+    "contains_unpublished_patent_text": false,
+    "contains_unpublished_claim_draft": false,
+    "contains_private_case": false,
+    "contains_credentials": false,
+    "contains_social_account_data": false,
+    "contains_publish_queue": false
+  },
+  "input_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}

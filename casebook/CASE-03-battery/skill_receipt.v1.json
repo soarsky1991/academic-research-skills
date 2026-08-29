@@ -1,0 +1,48 @@
+{
+  "schema_version": "skill_receipt/v1",
+  "case_id": "CASE-03",
+  "status": "PASS",
+  "skills": [
+    "research-question-framing",
+    "research-protocol-preregistration",
+    "scholarly-search-screen",
+    "academic-paper-deep-read",
+    "research-evidence-ledger",
+    "literature-synthesis-gap-map",
+    "research-methods-design",
+    "data-analysis-reproducibility",
+    "scientific-visualization",
+    "scientific-plot-rendering",
+    "figure-publication-qa",
+    "academic-manuscript-writing",
+    "citation-claim-integrity",
+    "research-delivery-package"
+  ],
+  "commands": [
+    "scripts/run_analysis.py --input <isolated-public-cache> --output .",
+    "scripts/build_case.py"
+  ],
+  "environment": {
+    "python": "3.12.13"
+  },
+  "external_actions": {
+    "login": false,
+    "install": false,
+    "publish": false,
+    "push": false,
+    "deploy": false,
+    "billing": false
+  },
+  "skill_id": "casebook-orchestrator",
+  "run_id": "CASE-03-contract-migration",
+  "input_sha256": "23b960ff0451aa60e52957b3747b19924afa32b2bb892ebeb5276ebbbbc0fda4",
+  "artifacts": [
+    {
+      "path": "report.md",
+      "sha256": "67679ec378490f8a908f24783dc6a3e728f29292b889abc7bcfbff7d74ad8e43"
+    }
+  ],
+  "method": "deterministic casebook pipeline with isolated public inputs",
+  "started_at": "2026-08-29T00:00:00+08:00",
+  "finished_at": "2026-08-29T00:00:00+08:00"
+}

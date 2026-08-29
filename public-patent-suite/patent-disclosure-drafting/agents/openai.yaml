@@ -1,0 +1,6 @@
+interface:
+  display_name: "Human-Gated Patent Disclosure"
+  short_description: "Prepare a public-source drafting handoff behind a human gate"
+  default_prompt: "Use $patent-disclosure-drafting only with public evidence; stop before any drafting body until an exact human-bound topic gate is present."
+policy:
+  allow_implicit_invocation: true

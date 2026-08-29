@@ -1,0 +1,286 @@
+{
+  "schema_version": "marketing_asset_map/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "policy": {
+    "real_artifact_required": true,
+    "fabricated_charts_allowed": false,
+    "customer_testimonials_allowed": false,
+    "credential_content_allowed": false
+  },
+  "assets": [
+    {
+      "asset_id": "MKT-CASE02-MULTIPANEL",
+      "case_id": "CASE-02",
+      "path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685",
+      "supports": "Reproducible OLS and 95% bootstrap confidence-interval figure by island using the public Palmer Penguins case.",
+      "verification_status": "VERIFIED_PUBLIC_EXAMPLE",
+      "approved_use": [
+        "figma_evidence_showcase",
+        "canva_candidate",
+        "marketplace_cover"
+      ]
+    },
+    {
+      "asset_id": "MKT-CASE03-MODEL-ERROR",
+      "case_id": "CASE-03",
+      "path": "casebook/CASE-03-battery/publication_figures/model_error_comparison.png",
+      "sha256": "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8",
+      "supports": "Out-of-batch model error comparison for 124 public-example cells; no accuracy guarantee.",
+      "verification_status": "VERIFIED_COMMITTED_ARTIFACT",
+      "approved_use": [
+        "figma_evidence_showcase",
+        "canva_candidate",
+        "marketplace_cover"
+      ]
+    },
+    {
+      "asset_id": "MKT-CASE03-OBSERVED-PREDICTED",
+      "case_id": "CASE-03",
+      "path": "casebook/CASE-03-battery/publication_figures/observed_vs_predicted.png",
+      "sha256": "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea",
+      "supports": "Batch-isolated observed-versus-predicted diagnostic with honest error visibility.",
+      "verification_status": "VERIFIED_COMMITTED_ARTIFACT",
+      "approved_use": [
+        "figma_evidence_showcase",
+        "canva_candidate",
+        "marketplace_cover"
+      ]
+    },
+    {
+      "asset_id": "MKT-CASE01-REPORT-PAGE",
+      "case_id": "CASE-01",
+      "path": "marketing/exports/proof-assets/case01-report-page.png",
+      "sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "source_artifact": "casebook/CASE-01-rag/report.yanzhou.pdf",
+      "supports": "Verified Chinese RAG technical-report delivery and evidence-boundary presentation.",
+      "verification_status": "VERIFIED_RENDER_FROM_PUBLIC_CASE",
+      "approved_use": [
+        "figma_evidence_showcase",
+        "canva_candidate",
+        "marketplace_cover"
+      ]
+    },
+    {
+      "asset_id": "MKT-CASE04-REPORT-PAGE",
+      "case_id": "CASE-04",
+      "path": "marketing/exports/proof-assets/case04-report-page.png",
+      "sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+      "source_artifact": "casebook/CASE-04-pagerank-public-patent/report.yanzhou.pdf",
+      "supports": "Public PageRank patent research delivery with NON_LEGAL_RESEARCH and human-gate boundaries.",
+      "verification_status": "VERIFIED_RENDER_FROM_PUBLIC_CASE",
+      "approved_use": [
+        "figma_evidence_showcase",
+        "canva_candidate",
+        "marketplace_cover"
+      ]
+    },
+    {
+      "asset_id": "MKT-LOCATOR-LEDGER-PANEL",
+      "path": "marketing/exports/launch-proof-assets/locator-ledger-panel.png",
+      "sha256": "dce4e8708726b302d0f8dc41453a7270d96ad0a4e780ace8732dafd2ea31f267",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "casebook/CASE-01-rag/sources.jsonl",
+          "sha256": "7d476283d370d04f01107a866cb86eed1da74a42c9d3022e18d92ae4df539395"
+        },
+        {
+          "path": "casebook/CASE-01-rag/evidence_ledger.jsonl",
+          "sha256": "ab1dcf983a1e6c1daff5607a6861be0c84779008ad159558933709157979a730"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P02"
+      ]
+    },
+    {
+      "asset_id": "MKT-PATENT-EVIDENCE-PANEL",
+      "path": "marketing/exports/launch-proof-assets/patent-evidence-panel.png",
+      "sha256": "b47598430cc1aa4f5c9fd0055ab988083f3dc24aad32848019988773f0bd1c22",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/patent_family_ledger.csv",
+          "sha256": "5f94b527146e31bcf5c17065c786c80a80d3684b98e42cd8f07ccb9447f945b3"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/published_claim_atoms.csv",
+          "sha256": "194c75a12b944fc451881dc583cc1e83f3dfea59c956f4f9e0a916f7c762ae66"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/prior_art_feature_matrix.csv",
+          "sha256": "606a9c5818da1d91aabc4bc0f95770800705a3651031f55ae656ad670ba96689"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/risk_table.json",
+          "sha256": "1280043c615042f888c37beadbee7d667070af9834c23cb0cff166581bbe4f6f"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P08"
+      ]
+    },
+    {
+      "asset_id": "MKT-FIGURE-QA-PANEL",
+      "path": "marketing/exports/launch-proof-assets/figure-qa-panel.png",
+      "sha256": "4295a4b69c5b6fa758cd1975306c9f30227f6100bf2a3b6a881fdfddaa9de61e",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "academic-research-suite/examples/palmer-penguins/publication_figures/figure_qa_receipt.json",
+          "sha256": "f6678de3d302e9c56f404de67d9323b447ada18450f6e6da7cffc60d9f374c4f"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P09"
+      ]
+    },
+    {
+      "asset_id": "MKT-PRODUCT-GAUNTLET-PANEL",
+      "path": "marketing/exports/launch-proof-assets/product-gauntlet-panel.png",
+      "sha256": "22beca7104bb23b8fc4e9e63f2e079f32f45aa89ebb9c8ef6bbf3316eaebfba1",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "receipts/gauntlet_receipt.v1.json",
+          "sha256": "22431245d80fd24abb5bf53e2e7eee648c8dfa57bcfb52f039e644bbc5ad8bd6"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P10"
+      ]
+    },
+    {
+      "asset_id": "MKT-COMMERCE-BOUNDARY-PANEL",
+      "path": "marketing/exports/launch-proof-assets/commerce-boundary-panel.png",
+      "sha256": "8f26e55fbcc99380e92551f68da571833729e66d7d453e1c09d768d01307216a",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "commercialization/managed_delivery_audit.schema.json",
+          "sha256": "2c8649b363d65038a4eaa9141775a1dbf887fc6c59713852dd29169772883878"
+        },
+        {
+          "path": "commercialization/SKILLPAY-READINESS.md",
+          "sha256": "2ba0ed7bac07613d1e583845c0ce61c9473b657e5da8035ea8afeab1ddf06fe4"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P11"
+      ]
+    },
+    {
+      "asset_id": "MKT-TRIAL-CHECKLIST-PANEL",
+      "path": "marketing/exports/launch-proof-assets/trial-checklist-panel.png",
+      "sha256": "8e2378734120d8cf404bbcc3d3fd9acefe0ab86fa840ea0a1f2a95d608377eb7",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "docs/HUMAN-CONFIRMATION-CARDS.md",
+          "sha256": "23f1149546bad090216894ea94aa07a7dc50301a5ff6eade8a3958f60bff7e6e"
+        },
+        {
+          "path": "marketing/figma-receipt.v1.json",
+          "sha256": "47bbcee7c8e028305a24bf3e16ea15db0daf6952db460d91c28a88aad650d450"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS",
+      "case_id": null,
+      "supports": "Deterministic launch proof panel bound to committed public or product-governance artifacts.",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P12"
+      ]
+    },
+    {
+      "asset_id": "MKT-FIGMA-21-SKILL-MAP",
+      "case_id": null,
+      "path": "marketing/exports/launch-proof-assets/figma-21-skill-map.png",
+      "sha256": "ac3a5be4da1eb4a6ed2a54b4889cb340b4aeea0ec9574209b0118d7ec7773316",
+      "source_records": [
+        {
+          "figma_file_key": "wCPRxQQHqXRmPAi7UqwT8M",
+          "node_id": "4:2"
+        }
+      ],
+      "render_method": "Figma MCP screenshot at maxDimension 2400",
+      "supports": "The current 21-Skill marketplace cover board and four visual families.",
+      "verification_status": "VERIFIED_FIGMA_READBACK",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P04"
+      ]
+    },
+    {
+      "asset_id": "MKT-CAPABILITY-CHAIN",
+      "case_id": null,
+      "path": "marketing/exports/evidence-showcase-02.png",
+      "sha256": "88db691e79ac4eca8728a8a13de9b2389689feb266dbd23c26faf4e32339903e",
+      "source_records": [
+        {
+          "figma_file_key": "wCPRxQQHqXRmPAi7UqwT8M",
+          "node_id": "10:20"
+        }
+      ],
+      "render_method": "Figma frame export",
+      "supports": "The fixed six-stage chain and artifact types; it is a contract diagram, not a performance result.",
+      "verification_status": "VERIFIED_FIGMA_READBACK",
+      "approved_use": [
+        "canva_launch_candidate"
+      ],
+      "approved_pages": [
+        "P03"
+      ]
+    }
+  ],
+  "coverage": {
+    "case_count": 4,
+    "cases_with_real_artifact": 4,
+    "case_coverage_pct": 100,
+    "figma_showcase_frames": 4,
+    "figma_case_specific_frames": 3,
+    "figma_case_specific_frames_with_real_artifact": 3,
+    "figma_applicable_coverage_pct": 100,
+    "note": "The capability-chain frame is a contract diagram; every case-specific frame uses registered real artifacts.",
+    "marketplace_cover_count": 21,
+    "marketplace_cover_provenance_pct": 100,
+    "canva_launch_required_asset_count": 13,
+    "canva_launch_registered_asset_count": 13,
+    "canva_launch_asset_coverage_pct": 100
+  }
+}

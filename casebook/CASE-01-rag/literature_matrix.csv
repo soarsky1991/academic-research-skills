@@ -1,0 +1,13 @@
+source_id,year,role,locator,evidence_depth,verification_status,claim_ids
+SRC-BERT,2019,parametric-model context,abstract,abstract,verified_public_readback,C01-BERT-CONTEXT
+SRC-DPR,2020,dense retriever,abstract,abstract,verified_public_readback,C01-DPR-RETRIEVER
+SRC-REALM,2020,retrieval-augmented pre-training,abstract,abstract,verified_public_readback,C01-REALM-RETRIEVAL
+SRC-RAG,2020,retrieved and parametric memory,abstract,abstract,verified_public_readback,C01-RAG-MEMORY
+SRC-COLBERT,2020,late-interaction retrieval,abstract,abstract,verified_public_readback,C01-COLBERT-LATE
+SRC-ANCE,2020,dense retrieval record,title,metadata,public_identifier_recorded,C01-ANCE-RECORD
+SRC-FID,2021,multi-passage evidence aggregation,abstract,abstract,verified_public_readback,C01-FID-AGGREGATION
+SRC-KILT,2021,provenance-aware evaluation,abstract,abstract,verified_public_readback,C01-KILT-PROVENANCE
+SRC-CONTRIEVER,2021,unsupervised dense retrieval,abstract,abstract,verified_public_readback,C01-CONTRIEVER-CONTRASTIVE
+SRC-RETRO,2021,retrieved document-chunk conditioning,abstract,abstract,verified_public_readback,C01-RETRO-EXTERNAL
+SRC-ATLAS,2022,few-shot retrieval-augmented model,abstract,abstract,verified_public_readback,C01-ATLAS-FEWSHOT
+SRC-T5,2020,parametric-model context,title,metadata,public_identifier_recorded,C01-T5-CONTEXT

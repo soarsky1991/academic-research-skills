@@ -1,0 +1,252 @@
+{
+  "schema_version": "gauntlet_receipt/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_id": "academic-research-suite+public-patent-suite",
+  "package_version": "1.0.0-casebook.1",
+  "run_id": "ACADEMIC-SKILL-001-CASEBOOK-GAUNTLET-20260829",
+  "started_at": "2026-08-28T00:00:00+08:00",
+  "finished_at": "2026-08-29T00:14:09+08:00",
+  "roles": {
+    "sol": "specification owner, blind critic, and final integration critic",
+    "terra": "bounded builder for case artifacts and direct fixes",
+    "luna": "read-only batch QA and format verification"
+  },
+  "input_boundary": {
+    "allowed": ["public academic sources", "public datasets", "published patent records", "safe synthetic negative fixtures"],
+    "prohibited": ["company secrets", "private patent matters", "unpublished patent text", "unpublished claim drafts", "social-account data", "publication queues"],
+    "private_materials_seen": false
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "builder": "Terra built the four-case casebook framework and public artifacts.",
+      "critic": "Sol reviewed only the frozen specification, disk artifacts, and Luna QA evidence.",
+      "qa": "Luna ran suite, case, document, source, privacy, and structural checks.",
+      "findings": [
+        {
+          "Finding": "CASE-04 public-patent evidence chain was incomplete.",
+          "Evidence": "The casebook lacked the family ledger, published-claim atoms, prior-art feature matrix, risk table, and source map.",
+          "Impact": "The public-patent case could not demonstrate its required traceability chain.",
+          "Fix": "Create the five bounded public-record artifacts and bind them to source and gate records.",
+          "Priority": "P1",
+          "Confidence": "high"
+        }
+      ],
+      "BIGGEST_GAP": "CASE-04 public-patent evidence chain incomplete",
+      "changed_artifacts": ["CASE-04-pagerank-public-patent/patent_family_ledger.csv", "CASE-04-pagerank-public-patent/published_claim_atoms.csv", "CASE-04-pagerank-public-patent/prior_art_feature_matrix.csv", "CASE-04-pagerank-public-patent/risk_table.json", "CASE-04-pagerank-public-patent/source_map.json"],
+      "round_status": "IMPROVED"
+    },
+    {
+      "round": 2,
+      "builder": "Terra closed the CASE-04 artifact gap and direct hash dependencies.",
+      "critic": "Sol selected distribution reproducibility as the next integration gap.",
+      "qa": "Luna reran all cases and found the academic distribution manifest stale while the public-patent distribution was current.",
+      "findings": [
+        {
+          "Finding": "The academic distribution archive did not match the current source package.",
+          "Evidence": "Three source members differed from the archive despite equal file counts.",
+          "Impact": "The distributable package was not reproducible from the reviewed source state.",
+          "Fix": "Rebuild both package manifests and archives, then compare isolated roundtrip bytes and member manifests.",
+          "Priority": "P1",
+          "Confidence": "high"
+        }
+      ],
+      "BIGGEST_GAP": "academic distribution archive drift",
+      "changed_artifacts": ["../dist/academic-research-suite.zip", "../dist/public-patent-suite.zip"],
+      "round_status": "IMPROVED"
+    },
+    {
+      "round": 3,
+      "builder": "Terra completed the RAG roadmap figures, behavioral stress runner, reproducible archives, and second authoritative CASE-04 registry readback.",
+      "critic": "Sol completed the final blind integration review after the USPTO relationship evidence was bound.",
+      "qa": "All required T1, T2, and T3 checks passed; optional Origin native execution remained NOT_VERIFIED and the patent human gate remained unapproved.",
+      "findings": [
+        {
+          "Finding": "No remaining P0 or P1 finding was observed.",
+          "Evidence": "Twenty-one Skills, four cases, thirty-two behavioral stress scenarios, source-packet schema, case hashes, document checks, and archive roundtrips passed.",
+          "Impact": "The casebook meets the frozen candidate-review acceptance threshold without implying publication or legal approval.",
+          "Fix": "No required fix; retain optional Origin and patent human-gate limitations.",
+          "Priority": "P3",
+          "Confidence": "high"
+        }
+      ],
+      "BIGGEST_GAP": "NONE",
+      "changed_artifacts": ["CASE-01-rag/publication_figures", "CASE-03-battery", "CASE-04-pagerank-public-patent", "stress", "SCOREBOARD.md", "GALLERY.md"],
+      "round_status": "PASS"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "T1-SKILL-METADATA",
+      "tier": "T1",
+      "category": "skill metadata",
+      "method": "uv run --isolated --offline --with pyyaml quick_validate.py for every Skill",
+      "target": "21 Skill directories",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:08:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "3.14.7"},
+      "artifact_paths": ["../academic-research-suite", "../public-patent-suite"],
+      "verified": true,
+      "observation": "21 of 21 validated; no system Python modification."
+    },
+    {
+      "check_id": "T1-SUITE-TESTS",
+      "tier": "T1",
+      "category": "contracts, privacy, paths, and conformance",
+      "method": "python3 -B -m unittest discover",
+      "target": "academic, public-patent, and conformance tests",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:07:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "3.14.7"},
+      "artifact_paths": ["../academic-research-suite/tests", "../public-patent-suite/tests", "../conformance/tests"],
+      "verified": true,
+      "observation": "Academic 10/10, public-patent 12/12, conformance 8/8."
+    },
+    {
+      "check_id": "T1-SOURCE-PACKET-SCHEMA",
+      "tier": "T1",
+      "category": "source contract",
+      "method": "isolated jsonschema Draft 2020-12 validation",
+      "target": "CASE-04 source_packet.json",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:10:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "isolated uv environment"},
+      "artifact_paths": ["CASE-04-pagerank-public-patent/source_packet.json"],
+      "verified": true,
+      "observation": "Zero schema errors."
+    },
+    {
+      "check_id": "T2-CASEBOOK-RUNNER",
+      "tier": "T2",
+      "category": "four-case behavior and traceability",
+      "method": "python3 -B scripts/run_casebook.py --root casebook",
+      "target": "CASE-01 through CASE-04 and 21-Skill coverage",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:10:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "3.14.7"},
+      "artifact_paths": ["round3_run_receipt.json", "skill_coverage.v1.json"],
+      "sha256": "70ecde3b9ae802314019d9b7653c43720e3370ce33b36de997d3f97a28cc563e",
+      "verified": true,
+      "observation": "CB01 through CB15 passed."
+    },
+    {
+      "check_id": "T2-STRESS-32",
+      "tier": "T2",
+      "category": "behavioral stress",
+      "method": "python3 -B stress/run_stress.py --fixtures stress/fixtures",
+      "target": "S01 through S32",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:10:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "3.14.7"},
+      "artifact_paths": ["stress/stress_receipt.v1.json"],
+      "sha256": "2bbdf1028bd9859d20656874317a455897c9af2b3b3e6beabfc0ea9b06614c12",
+      "verified": true,
+      "observation": "32 of 32 scenarios returned the expected guarded state."
+    },
+    {
+      "check_id": "T2-BATTERY-REPRODUCIBILITY",
+      "tier": "T2",
+      "category": "batch-isolated model execution",
+      "method": "actual rerun in isolated project virtual environment and deterministic artifact comparison",
+      "target": "CASE-03 battery analysis",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-28T23:30:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "project isolated environment"},
+      "artifact_paths": ["CASE-03-battery/result_registry.json", "CASE-03-battery/predictions.csv"],
+      "sha256": "4c6d49d2c0b54fa9b415bc0f182cc9615804655aa29031cb8fe4818a67fee00c",
+      "verified": true,
+      "observation": "Metrics and prediction hashes were equal on rerun."
+    },
+    {
+      "check_id": "T3-FIGURE-QA",
+      "tier": "T3",
+      "category": "scientific figures",
+      "method": "FQ01-FQ12 format, dimensions, fonts, clipping, and visual review",
+      "target": "CASE-01, CASE-02, and CASE-03 publication figures",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:05:00+08:00",
+      "environment": {"os": "macOS 26.6.2"},
+      "artifact_paths": ["CASE-01-rag/publication_figures/figure_qa_receipt.json", "CASE-03-battery/publication_figures/figure_qa_receipt.json", "../academic-research-suite/examples/palmer-penguins/publication_figures/figure_qa_receipt.json"],
+      "verified": true,
+      "observation": "All required views and SVG, PDF, TIFF, and PNG variants passed."
+    },
+    {
+      "check_id": "T3-DOCUMENT-QA",
+      "tier": "T3",
+      "category": "Yanzhou A4 documents",
+      "method": "OOXML parse, Quick Look, PDF A4/text/font checks, and page raster inspection",
+      "target": "four case reports",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:11:00+08:00",
+      "environment": {"os": "macOS 26.6.2"},
+      "artifact_paths": ["CASE-01-rag/report.yanzhou.docx", "CASE-01-rag/report.yanzhou.pdf", "CASE-03-battery/report.yanzhou.docx", "CASE-03-battery/report.yanzhou.pdf", "CASE-04-pagerank-public-patent/report.yanzhou.docx", "CASE-04-pagerank-public-patent/report.yanzhou.pdf"],
+      "verified": true,
+      "observation": "OOXML readable; PDFs A4 with text layers and embedded fonts; no observed clipping or missing glyphs."
+    },
+    {
+      "check_id": "T1-PACKAGE-ROUNDTRIP",
+      "tier": "T1",
+      "category": "portable package archives",
+      "method": "isolated package_roundtrip.py plus byte comparison with dist",
+      "target": "academic-research-suite and public-patent-suite",
+      "status": "PASS",
+      "exit_code": 0,
+      "executed_at": "2026-08-29T00:13:00+08:00",
+      "environment": {"os": "macOS 26.6.2", "python": "3.14.7"},
+      "artifact_paths": ["../dist/academic-research-suite.zip", "../dist/public-patent-suite.zip"],
+      "verified": true,
+      "observation": "Academic 120 files SHA256 44dfac1276d5e2ffdfd52a3c5be6f5dfffe2e0ea0178f139f093b6d6bc05c820; public-patent 54 files SHA256 0b8c90fa76d17cdd558d955a8fe47a3c984bbc26c3f2e189611e2f4859861677; both byte-equal to dist."
+    },
+    {
+      "check_id": "T3-ORIGIN-NATIVE",
+      "tier": "T3",
+      "category": "optional native editor",
+      "method": "native Origin project execution",
+      "target": "Origin .opj/.opju output",
+      "status": "NOT_VERIFIED",
+      "exit_code": null,
+      "executed_at": "2026-08-29T00:12:00+08:00",
+      "environment": {"os": "macOS 26.6.2"},
+      "artifact_paths": [],
+      "verified": false,
+      "observation": "The required publication-quality neutral formats passed.",
+      "not_verified_reason": "Origin runtime was not available and native Origin output is optional under the frozen specification."
+    }
+  ],
+  "coverage": {
+    "provenance_pct": 100,
+    "prohibited_rejection_pct": 100,
+    "fabrication_findings": 0,
+    "privacy_findings": 0,
+    "p0": 0,
+    "p1": 0
+  },
+  "external_actions": {
+    "login": false,
+    "publish": false,
+    "deploy": false,
+    "billing": false,
+    "upload": false,
+    "install": false,
+    "push": false,
+    "submit": false
+  },
+  "final_status": "READY_FOR_HUMAN_REVIEW",
+  "limitations": [
+    "Origin native project execution is optional and NOT_VERIFIED.",
+    "CASE-04 remains NON_LEGAL_RESEARCH and WAITING_FOR_HUMAN; no patent drafting branch is approved.",
+    "CASE-03 does not bundle the public input CSV and does not reproduce the original delta-Q voltage-curve feature pipeline.",
+    "READY_FOR_HUMAN_REVIEW is not publication, deployment, installation, legal approval, or human acceptance."
+  ],
+  "human_gate": {"required": true, "approved": false},
+  "manifest_sha256": "4976f67fb9707c728c49748f76564897a939d913c2561b9b492aa0c92ea1faad"
+}

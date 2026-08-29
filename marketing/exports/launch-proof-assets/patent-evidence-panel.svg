@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+  .kicker { font-family: "PingFang SC"; font-size: 20px; font-weight: 700; fill: #007F78; letter-spacing: 1px; }
+  .title { font-family: "PingFang SC"; font-size: 54px; font-weight: 700; fill: #142534; }
+  .colhead { font-family: "PingFang SC"; font-size: 25px; font-weight: 700; fill: #142534; }
+  .line { font-family: "PingFang SC"; font-size: 22px; font-weight: 400; fill: #1F2D37; }
+  .muted { fill: #67727A; font-size: 19px; }
+  .footer { font-family: "PingFang SC"; font-size: 18px; font-weight: 500; fill: #FFFFFF; }
+</style>
+<rect width="1600" height="900" fill="#F3F1EA"/>
+<text x="80" y="85" class="kicker">CASE 04 · PUBLIC PATENT</text>
+<text x="80" y="165" class="title">公开专利研究拆成四张相互约束的表</text>
+<line x1="80" y1="205" x2="1520" y2="205" stroke="#C8C5BA"/>
+<rect x="80" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="108" y="295" class="colhead">FAMILY</text><text x="108" y="350" class="line">US6285999B1</text><text x="108" y="399" class="line">US09/004827 → US60/035205</text><text x="108" y="448" class="line">USPTO front-page readback</text><text x="108" y="497" class="line muted">— 不推断完整全球家族</text><rect x="569" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="597" y="295" class="colhead">CLAIM + FEATURE</text><text x="597" y="350" class="line">published Claim 1 · short paraphrase</text><text x="597" y="399" class="line">linked-document graph</text><text x="597" y="448" class="line">score propagation</text><text x="597" y="497" class="line">processing by score</text><text x="597" y="546" class="line muted">— 只做研究性特征比较</text><rect x="1059" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="1087" y="295" class="colhead">RISK</text><text x="1087" y="350" class="line">claim_scope_uncertainty</text><text x="1087" y="399" class="line">method_patent_mapping_uncertainty</text><text x="1087" y="448" class="line">database_specific_family_id</text><text x="1087" y="497" class="line">NON_LEGAL_RESEARCH</text><text x="1087" y="546" class="line">WAITING_FOR_HUMAN</text>
+<rect x="80" y="770" width="1440" height="62" rx="5" fill="#142534"/>
+<text x="108" y="809" class="footer" fill="#FFFFFF">禁止输出 FTO、侵权、有效性、可授权性或法律保证</text>
+</svg>

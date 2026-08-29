@@ -1,0 +1,108 @@
+{
+  "schema_version": "launch_proof_asset_receipt/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "assets": [
+    {
+      "asset_id": "MKT-LOCATOR-LEDGER-PANEL",
+      "path": "marketing/exports/launch-proof-assets/locator-ledger-panel.png",
+      "sha256": "dce4e8708726b302d0f8dc41453a7270d96ad0a4e780ace8732dafd2ea31f267",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "casebook/CASE-01-rag/sources.jsonl",
+          "sha256": "7d476283d370d04f01107a866cb86eed1da74a42c9d3022e18d92ae4df539395"
+        },
+        {
+          "path": "casebook/CASE-01-rag/evidence_ledger.jsonl",
+          "sha256": "ab1dcf983a1e6c1daff5607a6861be0c84779008ad159558933709157979a730"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    },
+    {
+      "asset_id": "MKT-PATENT-EVIDENCE-PANEL",
+      "path": "marketing/exports/launch-proof-assets/patent-evidence-panel.png",
+      "sha256": "b47598430cc1aa4f5c9fd0055ab988083f3dc24aad32848019988773f0bd1c22",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/patent_family_ledger.csv",
+          "sha256": "5f94b527146e31bcf5c17065c786c80a80d3684b98e42cd8f07ccb9447f945b3"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/published_claim_atoms.csv",
+          "sha256": "194c75a12b944fc451881dc583cc1e83f3dfea59c956f4f9e0a916f7c762ae66"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/prior_art_feature_matrix.csv",
+          "sha256": "606a9c5818da1d91aabc4bc0f95770800705a3651031f55ae656ad670ba96689"
+        },
+        {
+          "path": "casebook/CASE-04-pagerank-public-patent/risk_table.json",
+          "sha256": "1280043c615042f888c37beadbee7d667070af9834c23cb0cff166581bbe4f6f"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    },
+    {
+      "asset_id": "MKT-FIGURE-QA-PANEL",
+      "path": "marketing/exports/launch-proof-assets/figure-qa-panel.png",
+      "sha256": "4295a4b69c5b6fa758cd1975306c9f30227f6100bf2a3b6a881fdfddaa9de61e",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "academic-research-suite/examples/palmer-penguins/publication_figures/figure_qa_receipt.json",
+          "sha256": "f6678de3d302e9c56f404de67d9323b447ada18450f6e6da7cffc60d9f374c4f"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    },
+    {
+      "asset_id": "MKT-PRODUCT-GAUNTLET-PANEL",
+      "path": "marketing/exports/launch-proof-assets/product-gauntlet-panel.png",
+      "sha256": "22beca7104bb23b8fc4e9e63f2e079f32f45aa89ebb9c8ef6bbf3316eaebfba1",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "receipts/gauntlet_receipt.v1.json",
+          "sha256": "22431245d80fd24abb5bf53e2e7eee648c8dfa57bcfb52f039e644bbc5ad8bd6"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    },
+    {
+      "asset_id": "MKT-COMMERCE-BOUNDARY-PANEL",
+      "path": "marketing/exports/launch-proof-assets/commerce-boundary-panel.png",
+      "sha256": "8f26e55fbcc99380e92551f68da571833729e66d7d453e1c09d768d01307216a",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "commercialization/managed_delivery_audit.schema.json",
+          "sha256": "2c8649b363d65038a4eaa9141775a1dbf887fc6c59713852dd29169772883878"
+        },
+        {
+          "path": "commercialization/SKILLPAY-READINESS.md",
+          "sha256": "2ba0ed7bac07613d1e583845c0ce61c9473b657e5da8035ea8afeab1ddf06fe4"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    },
+    {
+      "asset_id": "MKT-TRIAL-CHECKLIST-PANEL",
+      "path": "marketing/exports/launch-proof-assets/trial-checklist-panel.png",
+      "sha256": "8e2378734120d8cf404bbcc3d3fd9acefe0ab86fa840ea0a1f2a95d608377eb7",
+      "render_method": "deterministic SVG panel rendered with macOS sips",
+      "source_records": [
+        {
+          "path": "docs/HUMAN-CONFIRMATION-CARDS.md",
+          "sha256": "23f1149546bad090216894ea94aa07a7dc50301a5ff6eade8a3958f60bff7e6e"
+        },
+        {
+          "path": "marketing/figma-receipt.v1.json",
+          "sha256": "47bbcee7c8e028305a24bf3e16ea15db0daf6952db460d91c28a88aad650d450"
+        }
+      ],
+      "verification_status": "VERIFIED_RENDER_FROM_COMMITTED_PUBLIC_ARTIFACTS"
+    }
+  ]
+}

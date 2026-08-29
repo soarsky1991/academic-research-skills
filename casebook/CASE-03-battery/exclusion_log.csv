@@ -1,0 +1,17 @@
+battery_id,batch,reason
+b1c10,b1,author_processing_exclusion
+b1c12,b1,author_processing_exclusion
+b1c13,b1,author_processing_exclusion
+b1c22,b1,author_processing_exclusion
+b1c8,b1,author_processing_exclusion
+b2c15,b2,author_processing_exclusion
+b2c16,b2,author_processing_exclusion
+b2c7,b2,author_processing_exclusion
+b2c8,b2,author_processing_exclusion
+b2c9,b2,author_processing_exclusion
+b3c2,b3,author_processing_exclusion
+b3c23,b3,author_processing_exclusion
+b3c32,b3,author_processing_exclusion
+b3c37,b3,author_processing_exclusion
+b3c42,b3,author_processing_exclusion
+b3c43,b3,author_processing_exclusion

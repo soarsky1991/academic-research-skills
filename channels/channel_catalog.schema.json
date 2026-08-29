@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "product_id", "version", "skill_count", "entries", "external_actions"],
+  "properties": {
+    "schema_version": {"const": "channel_catalog/v1"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "version": {"const": "1.1.0"},
+    "skill_count": {"const": 21},
+    "entries": {
+      "type": "array",
+      "minItems": 21,
+      "maxItems": 21,
+      "items": {
+        "type": "object",
+        "required": ["skill_id", "package_id", "stage", "version", "license", "source_path", "source_sha256", "title_zh", "title_en", "description_zh", "description_en", "input_boundary", "github", "skillhub", "redskill"]
+      }
+    },
+    "external_actions": {
+      "type": "object",
+      "properties": {
+        "login": {"const": false},
+        "publish": {"const": false},
+        "upload": {"const": false},
+        "billing": {"const": false}
+      }
+    }
+  }
+}

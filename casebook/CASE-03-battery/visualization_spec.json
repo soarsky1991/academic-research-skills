@@ -1,0 +1,118 @@
+{
+  "schema_version": "visualization_spec/v1",
+  "project_id": "ACADEMIC-SKILL-001/CASE-03-battery",
+  "figure_id": "battery-batch-isolated-set",
+  "input_sha256": "96655ff4576d31838d72bebe2888832ad59117e364ee7b51fe7a89aab92fd9a5",
+  "profile_sha256": "13cf9d5ec5c21a2a706e7fba6134cddffc5c0a6848f54730ce98f1989cc0d861",
+  "evidence_ledger": "evidence_ledger.jsonl",
+  "evidence_ledger_sha256": "f0b994e67bf0dbb7b83c7b22004c1c23d5e5566857ac8600426a17cac042d0f6",
+  "semantic_gate": "evidence_semantics_gate.jsonl",
+  "semantic_gate_sha256": "f01486fab2c6f479c29218557cc845a70ff1e377cd9421acb21c2d337eb552d3",
+  "question": "How do lightweight early-cycle baselines behave under strict batch isolation?",
+  "data_claim_ids": [
+    "BAT_RESULT"
+  ],
+  "dataset_scope": {
+    "record_count": 124,
+    "population": "eligible public derivative cells",
+    "permitted_analysis": [
+      "batch-isolated prediction",
+      "descriptive diagnostics"
+    ]
+  },
+  "scope_boundary": "No claim of exact paper reproduction, causal effect, deployable accuracy, or cross-chemistry generalization.",
+  "missing_value_policy": "Training-only median imputation; no eligible cell silently dropped.",
+  "figure_semantics": [
+    {
+      "figure_key": "observed_vs_predicted",
+      "sample_size": 124,
+      "sample_definition": "124 eligible cells with one leave-one-batch-out prediction each",
+      "x_unit": "Observed cycle life (cycles)",
+      "y_unit": "Elastic Net OOF prediction (cycles)",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No interval is drawn; uncertainty is registered numerically using stratified paired bootstrap.",
+      "redundant_encoding": [
+        "color",
+        "marker or hatch",
+        "text label"
+      ],
+      "legend_required": true,
+      "required_text_tokens": [
+        "Batch-isolated predictions",
+        "identity"
+      ]
+    },
+    {
+      "figure_key": "model_error_comparison",
+      "sample_size": 124,
+      "sample_definition": "124 eligible cells with one leave-one-batch-out prediction each",
+      "x_unit": "model",
+      "y_unit": "cycles",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No interval is drawn; uncertainty is registered numerically using stratified paired bootstrap.",
+      "redundant_encoding": [
+        "color",
+        "marker or hatch",
+        "text label"
+      ],
+      "legend_required": true,
+      "required_text_tokens": [
+        "Out-of-batch error",
+        "Pooled MAE"
+      ]
+    },
+    {
+      "figure_key": "feature_effects",
+      "sample_size": 124,
+      "sample_definition": "124 eligible cells with one leave-one-batch-out prediction each",
+      "x_unit": "feature",
+      "y_unit": "absolute correlation",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No interval is drawn; uncertainty is registered numerically using stratified paired bootstrap.",
+      "redundant_encoding": [
+        "color",
+        "marker or hatch",
+        "text label"
+      ],
+      "legend_required": true,
+      "required_text_tokens": [
+        "Early-cycle feature screen",
+        "|r|"
+      ]
+    },
+    {
+      "figure_key": "residual_diagnostics",
+      "sample_size": 124,
+      "sample_definition": "124 eligible cells with one leave-one-batch-out prediction each",
+      "x_unit": "Elastic Net OOF prediction (cycles)",
+      "y_unit": "Residual: observed minus predicted (cycles)",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No interval is drawn; uncertainty is registered numerically using stratified paired bootstrap.",
+      "redundant_encoding": [
+        "color",
+        "marker or hatch",
+        "text label"
+      ],
+      "legend_required": true,
+      "required_text_tokens": [
+        "Residual diagnostic",
+        "b1"
+      ]
+    }
+  ],
+  "semantic_gate_status": "PASS",
+  "result_evidence_class": "measured",
+  "result_verification_status": "verified",
+  "encoding": {
+    "mark": "point",
+    "x": "observed_cycle_life",
+    "y": "out_of_fold_prediction"
+  },
+  "caption": "Batch-isolated early-cycle baseline diagnostics on the registered public derivative.",
+  "accessibility_text": "Four compact scientific figures compare observations, errors, descriptive feature relations, and residuals with batch encoded by colour and shape.",
+  "excluded_claims": [
+    "No exact reproduction of Severson Delta Q(V)",
+    "No deployment claim",
+    "No cross-chemistry generalization"
+  ]
+}

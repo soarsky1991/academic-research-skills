@@ -1,0 +1,6 @@
+interface:
+  display_name: "Origin 项目适配检测"
+  short_description: "仅检测可选 Origin 适配能力；不创建或伪造 Origin 项目文件"
+  default_prompt: "Use $origin-project-adapter to report whether a safe local Origin adapter is verifiably available."
+policy:
+  allow_implicit_invocation: true

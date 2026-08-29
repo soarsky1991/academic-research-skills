@@ -1,0 +1,25 @@
+{
+  "schema_version": "case_receipt/v1",
+  "case_id": "CASE-01",
+  "status": "BUILT_CANDIDATE",
+  "source_count": 12,
+  "source_scope": "Public first-party paper landing pages and abstract-level records only.",
+  "artifacts": [
+    {"path": "report.md", "format": "markdown"},
+    {"path": "report.yanzhou.docx", "format": "docx", "sha256": "742a400e95fad4e60851cafaa0be2d1a52dca936c869450b93175252d2b6f260"},
+    {"path": "report.yanzhou.pdf", "format": "pdf", "sha256": "da8177b6114630f5888d534e4c283933387358ddf38b1c233445cfa848b837b5"},
+    {"path": "publication_figures/figure_manifest.json", "format": "figure_manifest/v1", "sha256": "d92fd84015bcb86b5498e4c50caed9ecbf49b32ecf6498731e9999e82ac78433"},
+    {"path": "publication_figures/figure_qa_receipt.json", "format": "figure_qa_receipt/v1", "sha256": "f2b79700075cbd7ba6cb78279adafc24351f7920b01e4c2a5c74e53e002339e2"}
+  ],
+  "runtime": {
+    "builder": "casebook/scripts/build_yanzhou_case_docs.py",
+    "python": "bundled workspace Python",
+    "builder_exit_code": 0,
+    "docx_render_exit_code": 0,
+    "pdf_render_exit_code": 0,
+    "figure_qa_exit_code": 0,
+    "visual_review": "one rendered A4 page inspected with the local-font fontconfig scope"
+  },
+  "unverified_or_excluded": ["No full paper text", "No experiment reproduction", "No performance comparison", "No publication authorization"],
+  "external_actions": {"install": false, "publish": false, "push": false, "deploy": false, "payment": false, "login": false}
+}

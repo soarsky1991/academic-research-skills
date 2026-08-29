@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "origin_adapter_receipt/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "input_sha256", "profile_sha256", "adapter_id", "platform", "origin_detected", "status", "reason", "external_actions"],
+  "properties": {
+    "schema_version": {"const": "origin_adapter_receipt/v1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "adapter_id": {"const": "origin-project-adapter/v1"},
+    "platform": {"type": "string"},
+    "origin_detected": {"type": "boolean"},
+    "status": {"const": "NOT_VERIFIED"},
+    "reason": {"type": "string", "minLength": 1},
+    "external_actions": {"const": false}
+  }
+}

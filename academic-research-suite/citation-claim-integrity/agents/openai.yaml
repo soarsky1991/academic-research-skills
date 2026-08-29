@@ -1,0 +1,6 @@
+interface:
+  display_name: "引文与主张完整性"
+  short_description: "审计论文主张引文图表与原始证据之间的精确对应，适用于研究协作审阅"
+  default_prompt: "Use $citation-claim-integrity to audit claim-to-citation support in a manuscript."
+policy:
+  allow_implicit_invocation: true

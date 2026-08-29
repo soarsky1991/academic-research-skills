@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "evidence_ledger/v2 record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "claim_id", "statement", "source_id", "locator", "locator_type", "evidence_depth", "evidence_class", "verification_status", "support_scope", "quote_or_paraphrase", "inference_basis", "verification_method", "verified_at"],
+  "properties": {
+    "schema_version": {"const": "evidence_ledger/v2"},
+    "claim_id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_-]+$"},
+    "statement": {"type": "string", "minLength": 1},
+    "source_id": {"type": "string", "minLength": 1},
+    "locator": {"type": "string", "minLength": 1},
+    "locator_type": {"enum": ["page", "section", "paragraph", "table", "figure", "claim", "row", "code_line", "abstract", "metadata"]},
+    "evidence_depth": {"enum": ["metadata", "abstract", "full_text", "dataset", "code", "published_claims"]},
+    "evidence_class": {"enum": ["measured", "documented", "inferred", "designed"]},
+    "verification_status": {"enum": ["verified", "partially_verified", "not_verified"]},
+    "support_scope": {"enum": ["direct", "partial", "contextual", "unsupported"]},
+    "quote_or_paraphrase": {"type": "string", "minLength": 1},
+    "inference_basis": {"type": "string"},
+    "verification_method": {"enum": ["source_readback", "independent_recalculation", "metadata_resolution", "human_semantic_review", "not_run"]},
+    "verified_at": {"type": ["string", "null"], "format": "date-time"}
+  }
+}

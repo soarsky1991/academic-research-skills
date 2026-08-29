@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "source_packet/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "line_id", "product_id", "package_id", "mode", "research_question", "scope", "output_types", "accessed_at", "sources"],
+  "properties": {
+    "schema_version": {"const": "source_packet/v1"},
+    "line_id": {"const": "ACADEMIC_SKILL"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "case_id": {"type": "string", "minLength": 1},
+    "package_id": {"enum": ["academic-research-suite", "public-patent-suite"]},
+    "mode": {"enum": ["academic", "patent"]},
+    "research_question": {"type": "string", "minLength": 1},
+    "scope": {"type": "string", "minLength": 1},
+    "output_types": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "accessed_at": {"type": "string", "format": "date"},
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}}
+  },
+  "$defs": {
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "title", "authors", "published_at", "identifier", "url", "locator", "accessed_at", "public_status", "authorization_basis", "evidence_depth", "contains_claims", "verification_status"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^[A-Z][A-Z0-9_-]+$"},
+        "title": {"type": "string", "minLength": 1},
+        "authors": {"type": "array", "items": {"type": "string"}},
+        "published_at": {"type": "string", "minLength": 4},
+        "identifier": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "pattern": "^https://"},
+        "locator": {"type": "string", "minLength": 1},
+        "accessed_at": {"type": "string", "format": "date"},
+        "public_status": {"enum": ["public_verified", "public_unverified", "unknown"]},
+        "authorization_basis": {"enum": ["publicly_accessible_record", "user_authorized_sanitized_material"]},
+        "evidence_depth": {"enum": ["metadata", "abstract", "full_text", "dataset", "code", "published_claims"]},
+        "contains_claims": {"type": "boolean"},
+        "verification_status": {"enum": ["verified", "not_verified", "blocked"]}
+      }
+    }
+  }
+}

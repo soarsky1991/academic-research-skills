@@ -1,0 +1,396 @@
+{
+  "schema_version": "marketplace_cover_manifest/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "version": "1.1.0",
+  "cover_count": 21,
+  "figma_file_key": "wCPRxQQHqXRmPAi7UqwT8M",
+  "items": [
+    {
+      "skill_id": "academic-manuscript-writing",
+      "path": "marketing/exports/skill-covers/academic-manuscript-writing.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "e2d99408d5b98f83869e342afbfaf48c52480ebcb6b3cf3d37230a8d35124117",
+      "visual_family": "writing_delivery",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "academic-paper-deep-read",
+      "path": "marketing/exports/skill-covers/academic-paper-deep-read.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "58b5c44dec95272de5301cfb1abcef470f543afd33b01c285884f3476fb89c69",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "academic-research-orchestrator",
+      "path": "marketing/exports/skill-covers/academic-research-orchestrator.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "ee37daed55d45a25f0b8fc1cc766caae9a32a8401360132a00a97fa93230c059",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "citation-claim-integrity",
+      "path": "marketing/exports/skill-covers/citation-claim-integrity.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "6a00e07790998576f4460d308b666abc17615464e09bcd9fc09b8f3a46109466",
+      "visual_family": "writing_delivery",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "data-analysis-reproducibility",
+      "path": "marketing/exports/skill-covers/data-analysis-reproducibility.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "6abbf970be27d9e7b6b049f28f619a998bd9ce15793398c5951301c1fa37d9c6",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-03",
+      "source_asset_id": "MKT-CASE03-OBSERVED-PREDICTED",
+      "source_artifact_path": "casebook/CASE-03-battery/publication_figures/observed_vs_predicted.png",
+      "source_artifact_sha256": "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "figure-publication-qa",
+      "path": "marketing/exports/skill-covers/figure-publication-qa.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "ed377b559f4aac854d2c76dd0e2633a104cf7de26fb6da622baa2b56eff4c107",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-02",
+      "source_asset_id": "MKT-CASE02-MULTIPANEL",
+      "source_artifact_path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "source_artifact_sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "literature-synthesis-gap-map",
+      "path": "marketing/exports/skill-covers/literature-synthesis-gap-map.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "4f7e4b2e8742f0ab0ac3826e998d32c8875d029fc3262490b8960b20420d4d63",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "origin-project-adapter",
+      "path": "marketing/exports/skill-covers/origin-project-adapter.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "50598bbff8091a491b77cd597c1274f8673aa3173252f1c84389b5c7c8630235",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-02",
+      "source_asset_id": "MKT-CASE02-MULTIPANEL",
+      "source_artifact_path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "source_artifact_sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "patent-disclosure-drafting",
+      "path": "marketing/exports/skill-covers/patent-disclosure-drafting.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "610572fc6e3227b67db45a516a66f4e165551aeb4bb7937e77e8b1a5dfbe9cb5",
+      "visual_family": "public_patent",
+      "case_id": "CASE-04",
+      "source_asset_id": "MKT-CASE04-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case04-report-page.png",
+      "source_artifact_sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "peer-review-revision",
+      "path": "marketing/exports/skill-covers/peer-review-revision.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "444398bdda3c500a63cdcdedeccba216d6ac35e97952fd453289a353f8f9ff82",
+      "visual_family": "writing_delivery",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "prior-art-risk-comparison",
+      "path": "marketing/exports/skill-covers/prior-art-risk-comparison.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "a8ca85bba99e12976f705325276fb936d0f8be3f2ea8effc17a7da34fadc1ace",
+      "visual_family": "public_patent",
+      "case_id": "CASE-04",
+      "source_asset_id": "MKT-CASE04-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case04-report-page.png",
+      "source_artifact_sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "public-patent-search-family",
+      "path": "marketing/exports/skill-covers/public-patent-search-family.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "29f8c55ffffc9f2a389d5f45f784c2dbea7b728bba6e46799a5161d135ba4ffa",
+      "visual_family": "public_patent",
+      "case_id": "CASE-04",
+      "source_asset_id": "MKT-CASE04-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case04-report-page.png",
+      "source_artifact_sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "published-claims-analysis",
+      "path": "marketing/exports/skill-covers/published-claims-analysis.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "0f1924c5d5759ef74b57d6ec8d634dadc8dcb87cebe9acc05d107af73f36c44b",
+      "visual_family": "public_patent",
+      "case_id": "CASE-04",
+      "source_asset_id": "MKT-CASE04-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case04-report-page.png",
+      "source_artifact_sha256": "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "research-delivery-package",
+      "path": "marketing/exports/skill-covers/research-delivery-package.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "94995d087c8fc6ec14d3441d30be28be6ad8b1eeb69a27b28a9a6ea083918d9d",
+      "visual_family": "writing_delivery",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "research-evidence-ledger",
+      "path": "marketing/exports/skill-covers/research-evidence-ledger.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "3c54bc50cbe10feb0542f2e7a8010a1f4902f8f395a24eea27b2c5a3aa52ad45",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "research-methods-design",
+      "path": "marketing/exports/skill-covers/research-methods-design.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "0e078186425ac7b3ffcfba99685e1e50e39f88377398e56745e78089ccad6407",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-03",
+      "source_asset_id": "MKT-CASE03-MODEL-ERROR",
+      "source_artifact_path": "casebook/CASE-03-battery/publication_figures/model_error_comparison.png",
+      "source_artifact_sha256": "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "research-protocol-preregistration",
+      "path": "marketing/exports/skill-covers/research-protocol-preregistration.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "99095add8b65d7d51ae281a9e15834e5a983097b2c920e216ab9d81fe1fae797",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "research-question-framing",
+      "path": "marketing/exports/skill-covers/research-question-framing.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "0b83598873924d56d1b39b7a7f1710becd004539f0297ba8b728dd336cd00bcd",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "scholarly-search-screen",
+      "path": "marketing/exports/skill-covers/scholarly-search-screen.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "8d0abf072e7aa8cc0491c7713820ae3af6d8b34b672c51d862344d5c6067edb6",
+      "visual_family": "research_evidence",
+      "case_id": "CASE-01",
+      "source_asset_id": "MKT-CASE01-REPORT-PAGE",
+      "source_artifact_path": "marketing/exports/proof-assets/case01-report-page.png",
+      "source_artifact_sha256": "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "scientific-plot-rendering",
+      "path": "marketing/exports/skill-covers/scientific-plot-rendering.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "7334093d107d4451e4caa551944bad88b6ae313e5fbc06094d50e39424e5dbf3",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-02",
+      "source_asset_id": "MKT-CASE02-MULTIPANEL",
+      "source_artifact_path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "source_artifact_sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    },
+    {
+      "skill_id": "scientific-visualization",
+      "path": "marketing/exports/skill-covers/scientific-visualization.png",
+      "width": 520,
+      "height": 520,
+      "sha256": "5cd812455a2f2375e7605e5c65989f99bbdea3cf44ce5fd0b1be0e49e19a3697",
+      "visual_family": "methods_figures",
+      "case_id": "CASE-02",
+      "source_asset_id": "MKT-CASE02-MULTIPANEL",
+      "source_artifact_path": "academic-research-suite/examples/palmer-penguins/publication_figures/multipanel_island.png",
+      "source_artifact_sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685",
+      "crop_locator": {
+        "figma_page_id": "4:2",
+        "region": "lower_artifact_strip",
+        "scale_mode": "FILL"
+      },
+      "verification_status": "VERIFIED_PUBLIC_ARTIFACT"
+    }
+  ],
+  "required_provenance_fields": [
+    "visual_family",
+    "case_id",
+    "source_asset_id",
+    "source_artifact_path",
+    "source_artifact_sha256",
+    "crop_locator",
+    "verification_status"
+  ]
+}

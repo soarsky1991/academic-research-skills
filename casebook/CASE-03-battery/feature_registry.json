@@ -1,0 +1,23 @@
+{
+  "scope": "cycles 2 through 100",
+  "not_available": [
+    "Delta Q(V) curve features"
+  ],
+  "features": [
+    "protocol",
+    "qd_c2",
+    "qd_c100",
+    "qd_change",
+    "qd_slope",
+    "qc_c2",
+    "qc_change",
+    "ir_c2",
+    "ir_change",
+    "tavg_mean",
+    "tavg_slope",
+    "tmax_max",
+    "chargetime_mean",
+    "chargetime_slope",
+    "log10_qd_diff_variance"
+  ]
+}

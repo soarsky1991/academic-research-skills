@@ -1,0 +1,125 @@
+{
+  "schema_version": "visualization_spec/v1",
+  "project_id": "ACADEMIC-SKILL-001/CASE-01-rag",
+  "figure_id": "rag-evidence-roadmap",
+  "input_sha256": "3e89af4edb6c4924f23016fffac9ecb65d599fbaff7b4ca68f70db72d5b15076",
+  "profile_sha256": "7cebda256212bea029de5a49c9c34b51e38a7630cbdbdd67ce455e96b1e4dbf9",
+  "evidence_ledger": "evidence_ledger.jsonl",
+  "evidence_ledger_sha256": "ab1dcf983a1e6c1daff5607a6861be0c84779008ad159558933709157979a730",
+  "semantic_gate": "figure_evidence_semantics_gate.jsonl",
+  "semantic_gate_sha256": "b673d9482290107616ca2524de63631ba3263e51136d6bbcb6a3d5115f952731",
+  "question": "How do retrieval representation, evidence access, aggregation, and provenance form a bounded research route?",
+  "data_claim_ids": [
+    "C01-DPR-RETRIEVER",
+    "C01-RAG-MEMORY",
+    "C01-FID-AGGREGATION",
+    "C01-KILT-PROVENANCE"
+  ],
+  "dataset_scope": {
+    "record_count": 12,
+    "population": "twelve public paper records",
+    "permitted_analysis": [
+      "non-numeric concept mapping"
+    ]
+  },
+  "scope_boundary": "Conceptual evidence map only; no benchmark, model-quality, causal, or deployment comparison.",
+  "missing_value_policy": "Metadata-only records are excluded from mechanism nodes.",
+  "figure_semantics": [
+    {
+      "figure_key": "retrieval_representation",
+      "sample_size": 12,
+      "sample_definition": "twelve deduplicated public primary paper records; this view uses selected abstract-supported nodes",
+      "x_unit": "conceptual sequence",
+      "y_unit": "not_applicable",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No numeric estimate or interval; topology expresses an editorial reading route only.",
+      "redundant_encoding": [
+        "color",
+        "hatch",
+        "arrow position",
+        "claim identifier text"
+      ],
+      "legend_required": false,
+      "required_text_tokens": [
+        "Retrieval representation",
+        "no performance ranking"
+      ]
+    },
+    {
+      "figure_key": "external_evidence_access",
+      "sample_size": 12,
+      "sample_definition": "twelve deduplicated public primary paper records; this view uses selected abstract-supported nodes",
+      "x_unit": "conceptual sequence",
+      "y_unit": "not_applicable",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No numeric estimate or interval; topology expresses an editorial reading route only.",
+      "redundant_encoding": [
+        "color",
+        "hatch",
+        "arrow position",
+        "claim identifier text"
+      ],
+      "legend_required": false,
+      "required_text_tokens": [
+        "External evidence access",
+        "no performance ranking"
+      ]
+    },
+    {
+      "figure_key": "evidence_aggregation",
+      "sample_size": 12,
+      "sample_definition": "twelve deduplicated public primary paper records; this view uses selected abstract-supported nodes",
+      "x_unit": "conceptual sequence",
+      "y_unit": "not_applicable",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No numeric estimate or interval; topology expresses an editorial reading route only.",
+      "redundant_encoding": [
+        "color",
+        "hatch",
+        "arrow position",
+        "claim identifier text"
+      ],
+      "legend_required": false,
+      "required_text_tokens": [
+        "Evidence aggregation",
+        "no performance ranking"
+      ]
+    },
+    {
+      "figure_key": "provenance_evaluation",
+      "sample_size": 12,
+      "sample_definition": "twelve deduplicated public primary paper records; this view uses selected abstract-supported nodes",
+      "x_unit": "conceptual sequence",
+      "y_unit": "not_applicable",
+      "uncertainty": "not_applicable",
+      "uncertainty_definition": "No numeric estimate or interval; topology expresses an editorial reading route only.",
+      "redundant_encoding": [
+        "color",
+        "hatch",
+        "arrow position",
+        "claim identifier text"
+      ],
+      "legend_required": false,
+      "required_text_tokens": [
+        "Provenance evaluation",
+        "no performance ranking"
+      ]
+    }
+  ],
+  "semantic_gate_status": "PASS",
+  "result_evidence_class": "documented",
+  "result_verification_status": "verified",
+  "encoding": {
+    "mark": "node_arrow",
+    "x": "reading_order",
+    "y": "concept_group"
+  },
+  "caption": "Original evidence-bound roadmap redrawn from claim-level public-paper records.",
+  "accessibility_text": "Four concept maps show a sequence of public-paper claims with colour, hatch, arrows, and visible claim identifiers.",
+  "excluded_claims": [
+    "No performance ranking",
+    "No cross-dataset comparison",
+    "No causal claim",
+    "No reproduction claim"
+  ]
+}

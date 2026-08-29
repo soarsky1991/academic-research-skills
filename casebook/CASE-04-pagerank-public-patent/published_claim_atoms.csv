@@ -1,0 +1,2 @@
+claim_atom_id,source_id,publication_number,claim_number,claim_status,claim_atom_short,locator,accessed_at,verification_status,evidence_class,legal_scope
+ATOM-001,SRC-US6285999B1,US6285999B1,1,published,"obtain linked documents; score them using scores of linking documents; process them according to score",Claims 1,2026-08-28,verified_public_readback,documented,NON_LEGAL_RESEARCH

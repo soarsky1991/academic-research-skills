@@ -1,0 +1,4 @@
+feature_id,feature_label,method_source_id,method_locator,patent_source_id,claim_atom_id,patent_locator,accessed_at,verification_status,comparison,non_legal_boundary
+FEAT-001,linked-document graph,SRC-PAGERANK,method-page,SRC-US6285999B1,ATOM-001,Claims 1,2026-08-28,verified_public_readback,conceptual vocabulary overlap only,"No claim construction; no element-by-element infringement or validity conclusion"
+FEAT-002,score propagation from linking documents,SRC-PAGERANK,method-page,SRC-US6285999B1,ATOM-001,Claims 1,2026-08-28,verified_public_readback,public-method and published-claim short-paraphrase comparison,"Does not establish priority scope equivalence or legal coverage"
+FEAT-003,processing or ordering by score,SRC-PAGERANK,method-page,SRC-US6285999B1,ATOM-001,Claims 1,2026-08-28,verified_public_readback,bounded research comparison,"Implementation and legal significance remain unresolved"

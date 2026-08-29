@@ -1,0 +1,13 @@
+{
+  "schema_version": "pagerank_fixture/v1",
+  "purpose": "synthetic ranking mechanics only",
+  "nodes": ["P-A", "P-B", "P-C", "P-D"],
+  "edges": [
+    ["P-A", "P-B"],
+    ["P-A", "P-C"],
+    ["P-B", "P-C"],
+    ["P-C", "P-D"],
+    ["P-D", "P-C"]
+  ],
+  "interpretation": "PageRank is a triage signal, not proof of priority, validity, or legal relevance."
+}

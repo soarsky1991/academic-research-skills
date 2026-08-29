@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "bytes": 227691,
+      "path": "scatter_regression_ci.svg",
+      "sha256": "efad6d748709be31e3de2b0f1ee37808b32133e0154598799ead72ee585a0222"
+    },
+    {
+      "bytes": 69048,
+      "path": "scatter_regression_ci.pdf",
+      "sha256": "1d860b2b210be9fcd9db8b33221c2860bf7d0b364066cd131c8e258bdac407d8"
+    },
+    {
+      "bytes": 559648,
+      "path": "scatter_regression_ci.tiff",
+      "sha256": "1909b4919e25dceab222a1e93d67cd65a948548ebd3b7b79e6a25ef2aeecaa41"
+    },
+    {
+      "bytes": 333277,
+      "path": "scatter_regression_ci.png",
+      "sha256": "8ee93de9a4274053a2290c3026706bdf67ae2bf97f191aa0b47adeddd06022da"
+    },
+    {
+      "bytes": 39255,
+      "path": "grouped_errorbar.svg",
+      "sha256": "ce85ed29cb03a5d3cfec62a893685952c8301018607006db8df798f03efa493e"
+    },
+    {
+      "bytes": 35713,
+      "path": "grouped_errorbar.pdf",
+      "sha256": "354412ec89d07248b352e293fe1bea6e48d6abf15cc01f7ec18e29fe9e813675"
+    },
+    {
+      "bytes": 200858,
+      "path": "grouped_errorbar.tiff",
+      "sha256": "ed2333b527633e5778c82bb3f92f3d5ddf9a9258475a15376e956ddb4728fe2c"
+    },
+    {
+      "bytes": 94572,
+      "path": "grouped_errorbar.png",
+      "sha256": "99e08ccf9271ace678bf09cae2b48022d869f84bd45072df8e5cba982b2ccbc6"
+    },
+    {
+      "bytes": 144023,
+      "path": "multipanel_island.svg",
+      "sha256": "0ea15489f20199c13d673063d38c82032dcf0aa52f190fbff8ee9b29d40fa8ef"
+    },
+    {
+      "bytes": 55544,
+      "path": "multipanel_island.pdf",
+      "sha256": "b081657908e7435ffe1a4b0b243a230faf8b2942c20bf462cb8a9cc261c6ba67"
+    },
+    {
+      "bytes": 510350,
+      "path": "multipanel_island.tiff",
+      "sha256": "7b537fcba4a12e9d44392398f337ad808f5476c1f69d1f559d79ce2320f2c048"
+    },
+    {
+      "bytes": 310779,
+      "path": "multipanel_island.png",
+      "sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+    },
+    {
+      "bytes": 52400,
+      "path": "correlation_heatmap.svg",
+      "sha256": "293028e4bb6a6796199647b2b311466a59eafc042aafa16da970b2ae17f54933"
+    },
+    {
+      "bytes": 35396,
+      "path": "correlation_heatmap.pdf",
+      "sha256": "50735529f9b3a91749dc01f144d2e310a0f310679eebac5e28be397a21b9325a"
+    },
+    {
+      "bytes": 390354,
+      "path": "correlation_heatmap.tiff",
+      "sha256": "8b71617c197b2c3f463416c076b7b8edbeac248b8536a8db1802b28831ef36cb"
+    },
+    {
+      "bytes": 187860,
+      "path": "correlation_heatmap.png",
+      "sha256": "b4fbb0bfa0171be33a605e5bbd9a66407507f2bdc0ccc887977d1ec24aca1e58"
+    }
+  ],
+  "data_lineage": "data_lineage_manifest.json",
+  "data_lineage_sha256": "fdd3fe0831fa53ab5f2d1ed133a1edcc8da29461d4fb905f2d9fb6e981fceafb",
+  "figure_id": "palmer-penguins-publication-set",
+  "formats": [
+    "svg",
+    "pdf",
+    "tiff",
+    "png"
+  ],
+  "input_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "profile_sha256": "6ed3dd0582a1a7e70a1ce8da8e1f5aba0eda9da9ad604a1bde389b283f4f2f19",
+  "project_id": "ACADEMIC-SKILL-001/palmer-penguins",
+  "renderer": {
+    "cvd_policy": "colorblind_safe_palette_plus_non_color_redundancy",
+    "matplotlib": "3.11.1",
+    "minimum_font_pt": 8.0,
+    "name": "matplotlib-pandas-seaborn",
+    "palette": [
+      "#0173B2",
+      "#DE8F05",
+      "#029E73"
+    ],
+    "pdf_font_policy": "pdf.fonttype=42",
+    "raster_dpi": 600,
+    "svg_font_policy": "svg.fonttype=path"
+  },
+  "schema_version": "figure_manifest/v1",
+  "status": "RENDERED_CANDIDATE",
+  "visualization_spec": "../visualization_spec.json",
+  "visualization_spec_sha256": "3e0f76d302d93d3fc6375c6bf355ab6cf617d5317898aaed6871782a081ce74e"
+}

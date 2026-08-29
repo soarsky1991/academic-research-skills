@@ -1,0 +1,18 @@
+{
+  "schema_version": "casebook_manifest/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "casebook_id": "ACADEMIC-SKILL-001-public-casebook",
+  "skill_count_change": 0,
+  "entrypoints": [
+    "../academic-research-suite/academic-research-orchestrator/SKILL.md",
+    "../public-patent-suite/public-patent-search-family/SKILL.md"
+  ],
+  "cases": [
+    {"case_id": "CASE-01", "path": "CASE-01-rag", "mode": "academic", "status": "BUILT_CANDIDATE"},
+    {"case_id": "CASE-02", "path": "CASE-02-palmer", "mode": "academic", "status": "REFERENCED_CANDIDATE"},
+    {"case_id": "CASE-03", "path": "CASE-03-battery", "mode": "academic", "status": "EXECUTED_CANDIDATE"},
+    {"case_id": "CASE-04", "path": "CASE-04-pagerank-public-patent", "mode": "published_public_record_research", "status": "WAITING_FOR_HUMAN"}
+  ],
+  "final_status": "READY_FOR_HUMAN_REVIEW",
+  "external_actions": {"install": false, "publish": false, "push": false, "deploy": false, "payment": false, "login": false}
+}

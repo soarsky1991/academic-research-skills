@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "public_source_packet.v1",
+  "type": "object",
+  "required": ["schema_version", "packet_id", "mode", "sources"],
+  "properties": {
+    "schema_version": {"const": "public_source_packet/v1"},
+    "packet_id": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["search_family", "published_claims", "prior_art"]},
+    "sources": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_id", "publication_number", "public_url", "accessed_at", "public_status", "authorization_basis", "locator", "verification_status"],
+        "properties": {
+          "source_id": {"type": "string", "minLength": 1},
+          "publication_number": {"type": "string", "pattern": "^[A-Z]{2}[0-9]{4,}[A-Z][0-9]$"},
+          "public_url": {"type": "string", "pattern": "^https?://"},
+          "accessed_at": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}[+-][0-9]{2}:[0-9]{2}$"},
+          "public_status": {"const": "published_public_record"},
+          "authorization_basis": {"const": "public_record_research"},
+          "locator": {"type": "string", "minLength": 1},
+          "verification_status": {"enum": ["verified_public_readback", "public_url_recorded"]}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

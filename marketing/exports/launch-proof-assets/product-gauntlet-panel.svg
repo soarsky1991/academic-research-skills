@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<style>
+  .kicker { font-family: "PingFang SC"; font-size: 20px; font-weight: 700; fill: #007F78; letter-spacing: 1px; }
+  .title { font-family: "PingFang SC"; font-size: 54px; font-weight: 700; fill: #142534; }
+  .colhead { font-family: "PingFang SC"; font-size: 25px; font-weight: 700; fill: #142534; }
+  .line { font-family: "PingFang SC"; font-size: 22px; font-weight: 400; fill: #1F2D37; }
+  .muted { fill: #67727A; font-size: 19px; }
+  .footer { font-family: "PingFang SC"; font-size: 18px; font-weight: 500; fill: #FFFFFF; }
+</style>
+<rect width="1600" height="900" fill="#F3F1EA"/>
+<text x="80" y="85" class="kicker">PRODUCT / PACKAGE GAUNTLET</text>
+<text x="80" y="165" class="title">产品通过靠回执，不靠 Builder 自评</text>
+<line x1="80" y1="205" x2="1520" y2="205" stroke="#C8C5BA"/>
+<rect x="80" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="108" y="295" class="colhead">COVERAGE</text><text x="108" y="350" class="line">provenance · 100%</text><text x="108" y="399" class="line">prohibited rejection · 100%</text><text x="108" y="448" class="line">fabrication findings · 0</text><text x="108" y="497" class="line">privacy findings · 0</text><rect x="569" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="597" y="295" class="colhead">SEVERITY</text><text x="597" y="350" class="line">P0 · 0</text><text x="597" y="399" class="line">P1 · 0</text><text x="597" y="448" class="line">status · READY_FOR_HUMAN_REVIEW</text><text x="597" y="497" class="line">human approved · false</text><rect x="1059" y="245" width="461" height="470" rx="10" fill="#F8F6EF" stroke="#C8C5BA"/><text x="1087" y="295" class="colhead">ROLES</text><text x="1087" y="350" class="line">Sol · spec + independent critic</text><text x="1087" y="399" class="line">Terra · bounded builder</text><text x="1087" y="448" class="line">Luna · batch QA</text><text x="1087" y="497" class="line">max rounds · 3</text>
+<rect x="80" y="770" width="1440" height="62" rx="5" fill="#142534"/>
+<text x="108" y="809" class="footer" fill="#FFFFFF">Receipt SHA-256 is recorded in marketing-asset-map/v1｜此页描述产品/包体验收，不冒充当前 launch loop</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "schema_version": "suite_manifest/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "suite_id": "public-patent-suite",
+  "suite_version": "1.1.0",
+  "contract_set_version": "2.1.0",
+  "clean_room": true,
+  "skills": [
+    {"skill_id":"public-patent-search-family","skill_version":"1.0.0","relative_path":"public-patent-search-family","entrypoint":"SKILL.md","responsibility":"public record and family normalization","required_inputs":["input_contract/v1","research_passport/v1"],"optional_inputs":["handoff_packet/v1"],"outputs":["source_packet/v1","patent_family_ledger/v1","handoff_packet/v1"],"human_gates":[],"contract_hashes":["128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"],"runtime_dependencies":[]},
+    {"skill_id":"published-claims-analysis","skill_version":"1.0.0","relative_path":"published-claims-analysis","entrypoint":"SKILL.md","responsibility":"published claim atomization","required_inputs":["research_passport/v1","handoff_packet/v1","source_packet/v1"],"optional_inputs":[],"outputs":["published_claim_atoms/v2","claim_traceability/v2","handoff_packet/v1"],"human_gates":[],"contract_hashes":["128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"],"runtime_dependencies":[]},
+    {"skill_id":"prior-art-risk-comparison","skill_version":"1.0.0","relative_path":"prior-art-risk-comparison","entrypoint":"SKILL.md","responsibility":"bounded public comparison","required_inputs":["research_passport/v1","handoff_packet/v1","published_claim_atoms/v2"],"optional_inputs":[],"outputs":["prior_art_feature_matrix/v1","bounded_risk_table/v1","handoff_packet/v1"],"human_gates":[],"contract_hashes":["128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"],"runtime_dependencies":[]},
+    {"skill_id":"patent-disclosure-drafting","skill_version":"1.0.0","relative_path":"patent-disclosure-drafting","entrypoint":"SKILL.md","responsibility":"human drafting gate","required_inputs":["research_passport/v1","handoff_packet/v1","topic_selection_gate/v1"],"optional_inputs":[],"outputs":["drafting_handoff/v1"],"human_gates":["G-PATENT-TOPIC","G-EXTERNAL-ACTION"],"contract_hashes":["128efa844ef17568103573832711f8082294d8cfe5ee8e19a1b7cdf3286b20fd"],"runtime_dependencies":[]}
+  ],
+  "contract_registry": ["line_contract/v1","input_contract/v1","research_passport/v1","handoff_packet/v1","source_packet/v1","evidence_ledger/v2","evidence_semantics_gate/v1","topic_selection_gate/v1","public_patent_figure_handoff/v1","skill_receipt/v1"],
+  "pipeline": ["question","discovery","evidence","synthesis","visualization","report","patent_discovery","claim_analysis","patent_comparison","patent_drafting_gate"],
+  "cross_suite_compatibility": [
+    "academic-research-suite via public_patent_figure_handoff/v1 plus hash-bound research passports",
+    "visualization and report stages require scientific-visualization, scientific-plot-rendering and figure-publication-qa; absent consumers return BLOCKED_DEPENDENCY"
+  ],
+  "core_runtime": {"language":"portable instructions","api_key_required":false,"network_required":false},
+  "optional_adapters": ["public patent source retriever","DOCX renderer","PDF parser"],
+  "fixtures": ["fixtures/public-sample"],
+  "resource_policy": {"total_uncompressed_bytes_lt":10000000,"single_file_bytes_lt":5000000,"symlinks":false,"hardlinks":false},
+  "external_action_policy": {"install":false,"login":false,"publish":false,"push":false,"deploy":false,"billing":false,"upload":false,"submit":false},
+  "license": "clean-room original package; see notices",
+  "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
+}

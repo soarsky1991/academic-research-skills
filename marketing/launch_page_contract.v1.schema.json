@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "launch_page_contract/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "product_id", "page_count", "visual_reference", "global_prohibited_content", "pages"],
+  "properties": {
+    "schema_version": {"const": "launch_page_contract/v1"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "page_count": {"const": 12},
+    "visual_reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["figma_file_key", "page_id", "role"],
+      "properties": {
+        "figma_file_key": {"const": "wCPRxQQHqXRmPAi7UqwT8M"},
+        "page_id": {"const": "10:2"},
+        "role": {"const": "visual_reference_only_not_factual_source"}
+      }
+    },
+    "global_prohibited_content": {"type": "array", "minItems": 8, "uniqueItems": true, "items": {"type": "string"}},
+    "pages": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page_id", "order", "purpose", "allowed_claims", "allowed_exact_copy", "allowed_numeric_values", "required_asset_ids", "source_hashes", "required_boundaries", "prohibited_content", "expected_visual_role", "verification_status"],
+        "properties": {
+          "page_id": {"pattern": "^P(0[1-9]|1[0-2])$"},
+          "order": {"type": "integer", "minimum": 1, "maximum": 12},
+          "purpose": {"type": "string", "minLength": 10},
+          "allowed_claims": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["claim_id", "statement", "verification_status"],
+              "properties": {
+                "claim_id": {"pattern": "^LPC-P(0[1-9]|1[0-2])-C[0-9]{2}$"},
+                "statement": {"type": "string", "minLength": 5},
+                "verification_status": {"enum": ["verified_product_fact", "verified_public_artifact", "bounded_commercial_candidate", "verified_platform_state"]}
+              }
+            }
+          },
+          "allowed_exact_copy": {"type": "array", "items": {"type": "string"}},
+          "allowed_numeric_values": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+          "required_asset_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"pattern": "^MKT-"}},
+          "source_hashes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"pattern": "^[a-f0-9]{64}$"}},
+          "required_boundaries": {"type": "array", "items": {"type": "string"}},
+          "prohibited_content": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "expected_visual_role": {"type": "string", "minLength": 8},
+          "verification_status": {"const": "CONTRACT_FROZEN"}
+        }
+      }
+    }
+  }
+}

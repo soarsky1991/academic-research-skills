@@ -1,0 +1,6 @@
+interface:
+  display_name: "Public Patent Search and Family"
+  short_description: "Normalize publicly verifiable patent records and families"
+  default_prompt: "Use $public-patent-search-family only with public patent records; produce source-bound family rows and preserve uncertainty."
+policy:
+  allow_implicit_invocation: true

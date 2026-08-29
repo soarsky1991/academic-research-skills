@@ -1,0 +1,4 @@
+source_id,year,focus,abstract_level_method,evidence_claim_id,evidence_depth,scope_limit
+RAG,2020,retrieval-augmented generation,combines parametric generation with retrieved non-parametric memory,RAG_METHOD,abstract,No benchmark or implementation conclusion
+DPR,2020,dense retrieval,represents questions and passages for dense retrieval,DPR_METHOD,abstract,No claim about a specific corpus or score
+FID,2021,multi-passage generation,retrieves multiple passages and combines evidence with a sequence-to-sequence model,FID_METHOD,abstract,No decoder-stage or comparative performance claim

@@ -1,0 +1,6 @@
+interface:
+  display_name: "同行评审修订"
+  short_description: "记录审稿意见处理与有证据依据的逐项修订回应，适用于研究协作审阅"
+  default_prompt: "Use $peer-review-revision to prepare an evidence-backed response-to-reviewers record."
+policy:
+  allow_implicit_invocation: true

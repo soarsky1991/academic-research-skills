@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研绘图渲染"
+  short_description: "将已批准的科研图表规格渲染为可核验的 SVG、PDF、TIFF 与 PNG"
+  default_prompt: "Use $scientific-plot-rendering to render this lineage-bound visualization specification."
+policy:
+  allow_implicit_invocation: true

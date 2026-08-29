@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术检索与筛选"
+  short_description: "记录可复核的公开文献检索与纳入筛选过程，适用于研究协作审阅"
+  default_prompt: "Use $scholarly-search-screen to design a transparent public literature search and screen."
+policy:
+  allow_implicit_invocation: true

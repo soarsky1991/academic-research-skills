@@ -1,0 +1,31 @@
+{
+  "schema_version": "publication_figure_profile/v1",
+  "project_id": "ACADEMIC-SKILL-001/CASE-01-rag",
+  "profile_id": "rag-concept-roadmap/v1",
+  "required_formats": [
+    "svg",
+    "pdf",
+    "tiff",
+    "png"
+  ],
+  "minimum_pixels": {
+    "width": 960,
+    "height": 720
+  },
+  "target_width_mm": 85.0,
+  "width_tolerance_percent": 1.0,
+  "color_mode": "RGB",
+  "accessibility_required": true,
+  "minimum_font_pt": 8.0,
+  "palette": [
+    "#0173B2",
+    "#DE8F05",
+    "#029E73"
+  ],
+  "cvd_policy": "colorblind_safe_palette_plus_non_color_redundancy",
+  "redundant_non_color_encoding_required": true,
+  "grayscale_legibility_required": true,
+  "maximum_edge_ink_fraction": 0.02,
+  "text_bbox_check_required": true,
+  "status": "FROZEN"
+}

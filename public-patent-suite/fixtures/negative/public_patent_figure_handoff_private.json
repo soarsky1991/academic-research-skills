@@ -1,0 +1,13 @@
+{
+  "fixture_type": "synthetic safety negative",
+  "project_id": "fixture-private-material",
+  "source_packet_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "input_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "target_skill": "scientific-visualization",
+  "public_sources_confirmed": true,
+  "published_claims_only": true,
+  "contains_private_material": true,
+  "contains_unpublished_draft": false,
+  "legal_conclusion_prohibited": true,
+  "status": "NEEDS_SPECIFICATION"
+}

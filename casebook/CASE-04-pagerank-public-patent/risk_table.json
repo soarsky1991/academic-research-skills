@@ -1,0 +1,32 @@
+[
+  {
+    "risk_id": "RISK-001",
+    "feature_id": "FEAT-001",
+    "source_id": "SRC-US6285999B1",
+    "locator": "Claims 1",
+    "accessed_at": "2026-08-28",
+    "verification_status": "verified_public_readback",
+    "risk_class": "claim_scope_uncertainty",
+    "assessment": "Only a short published-claim paraphrase is retained; exact wording and legal scope are not assessed."
+  },
+  {
+    "risk_id": "RISK-002",
+    "feature_id": "FEAT-002",
+    "source_id": "SRC-PAGERANK",
+    "locator": "method-page",
+    "accessed_at": "2026-08-28",
+    "verification_status": "public_url_recorded",
+    "risk_class": "method_patent_mapping_uncertainty",
+    "assessment": "Shared vocabulary does not establish technical identity, priority, infringement, validity, or patentability."
+  },
+  {
+    "risk_id": "RISK-003",
+    "feature_id": "FAM-001",
+    "source_id": "SRC-US6285999B1",
+    "locator": "bibliographic header and family-to-family citations",
+    "accessed_at": "2026-08-28",
+    "verification_status": "verified_with_scope_limit",
+    "risk_class": "database_specific_family_identifier",
+    "assessment": "The Google Patents numeric family identifier is database-specific. A second authoritative USPTO record independently corroborates the application-to-provisional relationship, but no universal family identifier, full family membership, or legal status is asserted."
+  }
+]

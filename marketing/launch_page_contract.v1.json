@@ -1,0 +1,513 @@
+{
+  "schema_version": "launch_page_contract/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "page_count": 12,
+  "visual_reference": {
+    "figma_file_key": "wCPRxQQHqXRmPAi7UqwT8M",
+    "page_id": "10:2",
+    "role": "visual_reference_only_not_factual_source"
+  },
+  "global_prohibited_content": [
+    "fabricated chart",
+    "unmapped metric",
+    "invented case detail",
+    "customer testimonial",
+    "publication guarantee",
+    "legal guarantee",
+    "placeholder URL",
+    "automatic publish claim",
+    "automatic charge claim",
+    "neon AI imagery",
+    "robot imagery",
+    "glassmorphism"
+  ],
+  "pages": [
+    {
+      "page_id": "P01",
+      "order": 1,
+      "purpose": "把研究过程变成可审计证据链",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P01-C01",
+          "statement": "The suite contains 21 Skills and four public cases.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P01-C02",
+          "statement": "The committed stress suites contain 32 safety and 12 commerce scenarios.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "21 Skills",
+        "4 public cases",
+        "32/32 safety stress tests",
+        "12/12 commerce stress tests"
+      ],
+      "allowed_numeric_values": [
+        "21",
+        "4",
+        "32/32",
+        "12/12"
+      ],
+      "required_asset_ids": [
+        "MKT-CASE02-MULTIPANEL"
+      ],
+      "source_hashes": [
+        "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+      ],
+      "required_boundaries": [
+        "No user-count, success-rate or efficiency claim."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "One real Palmer chart is the primary proof surface.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P02",
+      "order": 2,
+      "purpose": "说明来源记录如何与证据台账回读",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P02-C01",
+          "statement": "Each report claim is bound to source_id, locator, accessed_at and verification_status.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P02-C02",
+          "statement": "Abstract evidence is not upgraded to full-text evidence.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "source_id + locator + accessed_at + verification_status",
+        "evidence class does not auto-upgrade"
+      ],
+      "allowed_numeric_values": [],
+      "required_asset_ids": [
+        "MKT-LOCATOR-LEDGER-PANEL"
+      ],
+      "source_hashes": [
+        "dce4e8708726b302d0f8dc41453a7270d96ad0a4e780ace8732dafd2ea31f267"
+      ],
+      "required_boundaries": [
+        "Do not add decorative statistics."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the registered locator and ledger panel as the main evidence.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P03",
+      "order": 3,
+      "purpose": "展示固定六段能力链及其工件类型",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P03-C01",
+          "statement": "The fixed chain is question, sources, evidence, analysis, figures and report.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "问题 → 来源 → 证据 → 分析 → 图表 → 报告"
+      ],
+      "allowed_numeric_values": [
+        "6"
+      ],
+      "required_asset_ids": [
+        "MKT-CAPABILITY-CHAIN"
+      ],
+      "source_hashes": [
+        "88db691e79ac4eca8728a8a13de9b2389689feb266dbd23c26faf4e32339903e"
+      ],
+      "required_boundaries": [
+        "No fully-automatic, instant-paper or publication promise."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the Figma capability-chain contract diagram.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P04",
+      "order": 4,
+      "purpose": "按研究阶段展示二十一项能力",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P04-C01",
+          "statement": "The suite has 17 academic Skills and four public-patent Skills.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P04-C02",
+          "statement": "Marketplace covers use four visual families.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "17 academic + 4 public patent",
+        "research evidence / methods figures / writing delivery / public patent"
+      ],
+      "allowed_numeric_values": [
+        "21",
+        "17",
+        "4"
+      ],
+      "required_asset_ids": [
+        "MKT-FIGMA-21-SKILL-MAP"
+      ],
+      "source_hashes": [
+        "ac3a5be4da1eb4a6ed2a54b4889cb340b4aeea0ec9574209b0118d7ec7773316"
+      ],
+      "required_boundaries": [
+        "No install count, ranking or popularity claim."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the verified Figma 21-cover board, not 21 generic AI cards.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P05",
+      "order": 5,
+      "purpose": "用公开 RAG 案例展示证据边界",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P05-C01",
+          "statement": "CASE-01 is a public RAG evidence-led report example.",
+          "verification_status": "verified_public_artifact"
+        },
+        {
+          "claim_id": "LPC-P05-C02",
+          "statement": "Different papers, datasets and evaluation scopes are not directly ranked.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "CASE-01 · RAG",
+        "do not rank across incompatible evaluation scopes"
+      ],
+      "allowed_numeric_values": [],
+      "required_asset_ids": [
+        "MKT-CASE01-REPORT-PAGE"
+      ],
+      "source_hashes": [
+        "2d3c599ec7d9d88585bcfa94986832e68e732680edb7734a4d96f318f8b8eb92"
+      ],
+      "required_boundaries": [
+        "Do not add undeclared paper counts, benchmark rankings or full-paper text."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the verified Chinese report page as the primary artifact.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P06",
+      "order": 6,
+      "purpose": "用 Palmer 案例展示确定性统计与出版图",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P06-C01",
+          "statement": "The public Palmer example uses 342 complete rows for OLS plus 95% bootstrap confidence intervals.",
+          "verification_status": "verified_public_artifact"
+        },
+        {
+          "claim_id": "LPC-P06-C02",
+          "statement": "The figure delivery includes SVG, PDF, TIFF and PNG.",
+          "verification_status": "verified_public_artifact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "Palmer Penguins",
+        "OLS + 95% bootstrap CI",
+        "SVG / PDF / TIFF / PNG"
+      ],
+      "allowed_numeric_values": [
+        "342",
+        "95%",
+        "4"
+      ],
+      "required_asset_ids": [
+        "MKT-CASE02-MULTIPANEL"
+      ],
+      "source_hashes": [
+        "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+      ],
+      "required_boundaries": [
+        "No causal conclusion and no fabricated performance metric."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "The real multipanel chart is the main visual.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P07",
+      "order": 7,
+      "purpose": "用批次隔离展示电池模型误差而非漂亮精度",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P07-C01",
+          "statement": "CASE-03 uses batch-isolated evaluation for 124 committed public-example cells.",
+          "verification_status": "verified_public_artifact"
+        },
+        {
+          "claim_id": "LPC-P07-C02",
+          "statement": "The example makes no accuracy guarantee.",
+          "verification_status": "verified_public_artifact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "n=124",
+        "batch-isolated evaluation",
+        "no accuracy guarantee"
+      ],
+      "allowed_numeric_values": [
+        "124"
+      ],
+      "required_asset_ids": [
+        "MKT-CASE03-MODEL-ERROR",
+        "MKT-CASE03-OBSERVED-PREDICTED"
+      ],
+      "source_hashes": [
+        "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8",
+        "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea"
+      ],
+      "required_boundaries": [
+        "Do not add MAE, RMSE or R-squared unless copied from the exact bound analysis receipt.",
+        "Keep applicable NOT_VERIFIED limitations visible."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Show error comparison and observed-versus-predicted together.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P08",
+      "order": 8,
+      "purpose": "将公开专利研究限制在非法律研究边界",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P08-C01",
+          "statement": "CASE-04 studies public PageRank and US6285999B1 records only.",
+          "verification_status": "verified_public_artifact"
+        },
+        {
+          "claim_id": "LPC-P08-C02",
+          "statement": "Topic selection remains WAITING_FOR_HUMAN.",
+          "verification_status": "verified_platform_state"
+        }
+      ],
+      "allowed_exact_copy": [
+        "NON_LEGAL_RESEARCH",
+        "WAITING_FOR_HUMAN",
+        "US6285999B1",
+        "published Claim 1"
+      ],
+      "allowed_numeric_values": [
+        "1"
+      ],
+      "required_asset_ids": [
+        "MKT-CASE04-REPORT-PAGE",
+        "MKT-PATENT-EVIDENCE-PANEL"
+      ],
+      "source_hashes": [
+        "9e632f2dca58e9851d7914a6d797ad23a65d801d28174489f485a2250da6e0cc",
+        "b47598430cc1aa4f5c9fd0055ab988083f3dc24aad32848019988773f0bd1c22"
+      ],
+      "required_boundaries": [
+        "NON_LEGAL_RESEARCH",
+        "WAITING_FOR_HUMAN"
+      ],
+      "prohibited_content": [
+        "No FTO, infringement, validity, patentability or legal guarantee."
+      ],
+      "expected_visual_role": "Use the verified report and family/claim/feature/risk panel.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P09",
+      "order": 9,
+      "purpose": "展示图表四格式与十二项出版质检",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P09-C01",
+          "statement": "The Palmer figure receipt contains FQ01 through FQ12 and passes all twelve checks.",
+          "verification_status": "verified_public_artifact"
+        },
+        {
+          "claim_id": "LPC-P09-C02",
+          "statement": "Origin native project authoring remains NOT_VERIFIED.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "FQ01–FQ12",
+        "SVG / PDF / TIFF / PNG",
+        "Origin native · NOT_VERIFIED"
+      ],
+      "allowed_numeric_values": [
+        "12",
+        "4"
+      ],
+      "required_asset_ids": [
+        "MKT-FIGURE-QA-PANEL",
+        "MKT-CASE02-MULTIPANEL"
+      ],
+      "source_hashes": [
+        "4295a4b69c5b6fa758cd1975306c9f30227f6100bf2a3b6a881fdfddaa9de61e",
+        "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+      ],
+      "required_boundaries": [
+        "Origin native must not be shown as verified."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the deterministic FQ panel plus one real publication figure.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P10",
+      "order": 10,
+      "purpose": "区分产品包 Gauntlet 与当前 Launch Loop",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P10-C01",
+          "statement": "The product/package gauntlet receipt records provenance and prohibited rejection at 100 percent with P0 and P1 equal to zero.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P10-C02",
+          "statement": "That product receipt does not represent the current launch loop.",
+          "verification_status": "verified_product_fact"
+        }
+      ],
+      "allowed_exact_copy": [
+        "PRODUCT / PACKAGE GAUNTLET",
+        "provenance 100%",
+        "prohibited rejection 100%",
+        "P0 0 / P1 0"
+      ],
+      "allowed_numeric_values": [
+        "100%",
+        "0",
+        "3"
+      ],
+      "required_asset_ids": [
+        "MKT-PRODUCT-GAUNTLET-PANEL"
+      ],
+      "source_hashes": [
+        "22beca7104bb23b8fc4e9e63f2e079f32f45aa89ebb9c8ef6bbf3316eaebfba1"
+      ],
+      "required_boundaries": [
+        "Must say product/package gauntlet; do not present these values as current launch results."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the registered product receipt panel.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P11",
+      "order": 11,
+      "purpose": "划清免费核心、候选付费审计和预约服务",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P11-C01",
+          "statement": "Community contains the Apache-2.0 core suite.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P11-C02",
+          "statement": "Pro managed delivery audit is a not-enabled CNY 19.90 candidate per eligible project.",
+          "verification_status": "bounded_commercial_candidate"
+        },
+        {
+          "claim_id": "LPC-P11-C03",
+          "statement": "Expert is reservation-only and unpriced.",
+          "verification_status": "bounded_commercial_candidate"
+        }
+      ],
+      "allowed_exact_copy": [
+        "Community · Apache-2.0",
+        "Pro · CNY 19.90 candidate · not enabled",
+        "Expert · reservation only · unpriced"
+      ],
+      "allowed_numeric_values": [
+        "21",
+        "4",
+        "19.90"
+      ],
+      "required_asset_ids": [
+        "MKT-COMMERCE-BOUNDARY-PANEL"
+      ],
+      "source_hashes": [
+        "8f26e55fbcc99380e92551f68da571833729e66d7d453e1c09d768d01307216a"
+      ],
+      "required_boundaries": [
+        "No revenue, customer, subscription or automatic-charge claim."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the registered Community/Pro/Expert boundary panel.",
+      "verification_status": "CONTRACT_FROZEN"
+    },
+    {
+      "page_id": "P12",
+      "order": 12,
+      "purpose": "只展示真实交付路径与人工门禁",
+      "allowed_claims": [
+        {
+          "claim_id": "LPC-P12-C01",
+          "statement": "Figma and local channel candidates are ready for human review.",
+          "verification_status": "verified_product_fact"
+        },
+        {
+          "claim_id": "LPC-P12-C02",
+          "statement": "GitHub, SkillHub and RED Skill are staged and not published.",
+          "verification_status": "verified_platform_state"
+        },
+        {
+          "claim_id": "LPC-P12-C03",
+          "statement": "No automatic publish or charge is enabled.",
+          "verification_status": "verified_platform_state"
+        }
+      ],
+      "allowed_exact_copy": [
+        "READY_FOR_HUMAN_REVIEW",
+        "GitHub / SkillHub / RED Skill · staged, not published",
+        "no auto publish",
+        "no auto charge"
+      ],
+      "allowed_numeric_values": [],
+      "required_asset_ids": [
+        "MKT-TRIAL-CHECKLIST-PANEL"
+      ],
+      "source_hashes": [
+        "8e2378734120d8cf404bbcc3d3fd9acefe0ab86fa840ea0a1f2a95d608377eb7"
+      ],
+      "required_boundaries": [
+        "No domain or public URL until an authoritative page exists.",
+        "Human review is required."
+      ],
+      "prohibited_content": [
+        "No contract-external fact, number, URL, price, customer or platform status."
+      ],
+      "expected_visual_role": "Use the registered trial checklist as the CTA proof surface.",
+      "verification_status": "CONTRACT_FROZEN"
+    }
+  ]
+}

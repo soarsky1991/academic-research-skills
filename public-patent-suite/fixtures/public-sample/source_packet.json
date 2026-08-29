@@ -1,0 +1,17 @@
+{
+  "schema_version": "public_source_packet/v1",
+  "packet_id": "PACKET-PUBLIC-SAMPLE",
+  "mode": "published_claims",
+  "sources": [
+    {
+      "source_id": "SRC-US6285999B1",
+      "publication_number": "US6285999B1",
+      "public_url": "https://patents.google.com/patent/US6285999B1/en",
+      "accessed_at": "2026-08-28T09:00:00+08:00",
+      "public_status": "published_public_record",
+      "authorization_basis": "public_record_research",
+      "locator": "claims-claim-1",
+      "verification_status": "verified_public_readback"
+    }
+  ]
+}

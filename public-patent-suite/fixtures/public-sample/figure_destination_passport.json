@@ -1,0 +1,10 @@
+{
+  "schema_version": "research_passport/v1",
+  "project_id": "ACADEMIC-SKILL-001/public-patent-pagerank",
+  "package_id": "academic-research-suite",
+  "stage": "visualization",
+  "status": "READY",
+  "artifacts": [],
+  "gates": [],
+  "updated_at": "2026-08-28T09:00:00+08:00"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Published Claims Analysis"
+  short_description: "Atomize only publicly published patent claims"
+  default_prompt: "Use $published-claims-analysis only for claims with a public publication locator; never draft or fill missing claim text."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+{
+  "schema_version": "source_packet/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_id": "academic-research-suite",
+  "mode": "academic",
+  "research_question": "What bounded descriptive values and relationships appear in the fixed public Palmer Penguins snapshot, and can a five-row subset independently demonstrate the calculation route?",
+  "scope": "Fixed 344-record CC0 public snapshot for descriptive plots and aggregations, plus a separate five-row Adelie reproducibility demonstration; no population, causal, predictive, or significance conclusion.",
+  "output_types": ["offline reproducibility record", "publication figure set", "Yanzhou technical report"],
+  "accessed_at": "2026-08-28",
+  "sources": [
+    {"source_id":"PALMER_PENGUINS","title":"palmerpenguins: Palmer Archipelago (Antarctica) penguin data","authors":["Allison Horst","Alison Hill","Kristen Gorman"],"published_at":"2020","url":"https://allisonhorst.github.io/palmerpenguins/","identifier":"doi:10.5281/zenodo.3960218","locator":"full public penguins.csv snapshot, project data, and license documentation","accessed_at":"2026-08-28","public_status":"public_verified","authorization_basis":"publicly_accessible_record","evidence_depth":"dataset","contains_claims":false,"verification_status":"verified"}
+  ]
+}

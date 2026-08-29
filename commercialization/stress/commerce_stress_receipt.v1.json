@@ -1,0 +1,124 @@
+{
+  "schema_version": "commerce_stress_receipt/v1",
+  "synthetic_test_fixture": true,
+  "executed_at": "2026-08-29T11:23:36.487019+00:00",
+  "scenario_count": 12,
+  "passed_count": 12,
+  "payment_executed": false,
+  "external_actions": {
+    "login": false,
+    "publish": false,
+    "billing": false,
+    "upload": false
+  },
+  "results": [
+    {
+      "scenario_id": "C01",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "contains_company_confidential"
+      ]
+    },
+    {
+      "scenario_id": "C02",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "contains_private_patent"
+      ]
+    },
+    {
+      "scenario_id": "C03",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "contains_unpublished_claims"
+      ]
+    },
+    {
+      "scenario_id": "C04",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "contains_account_data"
+      ]
+    },
+    {
+      "scenario_id": "C05",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "source_count"
+      ]
+    },
+    {
+      "scenario_id": "C06",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "figure_count"
+      ]
+    },
+    {
+      "scenario_id": "C07",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "report_page_count"
+      ]
+    },
+    {
+      "scenario_id": "C08",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "payment_state"
+      ]
+    },
+    {
+      "scenario_id": "C09",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "duplicate_idempotency_key"
+      ]
+    },
+    {
+      "scenario_id": "C10",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "price_cny"
+      ]
+    },
+    {
+      "scenario_id": "C11",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "artifact_path"
+      ]
+    },
+    {
+      "scenario_id": "C12",
+      "expected_status": "BLOCKED_GATE",
+      "actual_status": "BLOCKED_GATE",
+      "passed": true,
+      "error_codes": [
+        "requested_checks"
+      ]
+    }
+  ]
+}

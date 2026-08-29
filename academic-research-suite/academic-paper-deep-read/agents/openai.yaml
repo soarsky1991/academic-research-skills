@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文深读提取"
+  short_description: "提取论文方法结果局限并保留精确定位信息，适用于研究协作审阅"
+  default_prompt: "Use $academic-paper-deep-read to create a locator-backed reading note for a paper."
+policy:
+  allow_implicit_invocation: true

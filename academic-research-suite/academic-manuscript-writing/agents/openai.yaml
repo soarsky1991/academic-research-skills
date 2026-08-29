@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术论文写作"
+  short_description: "基于证据方法分析记录撰写可审阅的学术论文草稿，适用于研究协作审阅"
+  default_prompt: "Use $academic-manuscript-writing to draft a traceable scholarly manuscript section."
+policy:
+  allow_implicit_invocation: true

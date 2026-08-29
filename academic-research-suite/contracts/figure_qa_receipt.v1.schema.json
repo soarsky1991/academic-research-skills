@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "figure_qa_receipt/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "figure_id", "input_sha256", "profile_sha256", "visualization_spec_sha256", "manifest_sha256", "artifact_hashes", "checks", "status", "command", "exit_code"],
+  "properties": {
+    "schema_version": {"const": "figure_qa_receipt/v1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "figure_id": {"type": "string", "minLength": 1},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "visualization_spec_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "manifest_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "artifact_hashes": {"type": "array", "minItems": 4, "items": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}},
+    "checks": {"type": "array", "minItems": 12, "items": {"type": "object", "additionalProperties": false, "required": ["check_id", "status", "evidence"], "properties": {"check_id": {"enum": ["FQ01_lineage_hash", "FQ02_spec_input_hash", "FQ03_profile_hash", "FQ04_manifest_artifact_coverage", "FQ05_svg_xml_accessibility", "FQ06_svg_no_external_active_content", "FQ07_pdf_header_hash", "FQ08_pdf_font_embedding", "FQ09_png_dimensions", "FQ10_tiff_dimensions_dpi", "FQ11_tiff_header_hash", "FQ12_png_header_hash"]}, "status": {"enum": ["PASS", "FAIL", "NOT_VERIFIED"]}, "evidence": {"type": "string"}}}},
+    "status": {"enum": ["PASS", "NEEDS_REVIEW", "BLOCKED", "NOT_VERIFIED"]},
+    "command": {"type": "string", "minLength": 1},
+    "exit_code": {"type": "integer"}
+  },
+  "allOf": [
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ01_lineage_hash"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ02_spec_input_hash"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ03_profile_hash"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ04_manifest_artifact_coverage"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ05_svg_xml_accessibility"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ06_svg_no_external_active_content"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ07_pdf_header_hash"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ08_pdf_font_embedding"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ09_png_dimensions"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ10_tiff_dimensions_dpi"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ11_tiff_header_hash"}}}}}},
+    {"properties":{"checks":{"contains":{"properties":{"check_id":{"const":"FQ12_png_header_hash"}}}}}},
+    {"if":{"properties":{"status":{"const":"PASS"}}},"then":{"properties":{"exit_code":{"const":0},"checks":{"items":{"properties":{"status":{"const":"PASS"}}}}}}}
+  ]
+}

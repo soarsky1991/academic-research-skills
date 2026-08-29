@@ -1,0 +1,114 @@
+{
+  "schema_version": "figure_manifest/v1",
+  "project_id": "ACADEMIC-SKILL-001/CASE-03-battery",
+  "figure_id": "battery-batch-isolated-set",
+  "input_sha256": "96655ff4576d31838d72bebe2888832ad59117e364ee7b51fe7a89aab92fd9a5",
+  "profile_sha256": "13cf9d5ec5c21a2a706e7fba6134cddffc5c0a6848f54730ce98f1989cc0d861",
+  "visualization_spec": "../visualization_spec.json",
+  "visualization_spec_sha256": "1159b96a11a897aa3c38eed676eb9664f7143ce06b1132da7bb76f7833567e1f",
+  "data_lineage": "data_lineage_manifest.json",
+  "data_lineage_sha256": "c04e52752534e9bd71fbdfc22674e6373f0cbb026e77f0a0199749886b9e148e",
+  "formats": [
+    "svg",
+    "pdf",
+    "tiff",
+    "png"
+  ],
+  "artifacts": [
+    {
+      "path": "feature_effects.pdf",
+      "sha256": "9cc1de959cad1e913ea42938b4b9fddbfb2f6fbaa6142ae9c583fe8d4ee4cb6b",
+      "bytes": 13224
+    },
+    {
+      "path": "feature_effects.png",
+      "sha256": "5c3e21095ee8acd7c0ebc8849d06851371f51e1d95596c42f7e2ff5adf2f5d58",
+      "bytes": 120804
+    },
+    {
+      "path": "feature_effects.svg",
+      "sha256": "2e9a55f5d19c68cd74831d207310bf20b19a76258c0fd62a3e18d2a8043adeb1",
+      "bytes": 36058
+    },
+    {
+      "path": "feature_effects.tiff",
+      "sha256": "4da079fb26e132f152d246b4857bfcdd884a36ae4169ca2d2c6134b50f2916d7",
+      "bytes": 12130514
+    },
+    {
+      "path": "model_error_comparison.pdf",
+      "sha256": "59425c9c70ac0c692cd12972e7a52465278a19b28cbef93eb531ec58f67f0193",
+      "bytes": 25917
+    },
+    {
+      "path": "model_error_comparison.png",
+      "sha256": "5de046c9a70ebedb04de1e3367313023007cd89ac49a63faceb19bb1e8da71a8",
+      "bytes": 141033
+    },
+    {
+      "path": "model_error_comparison.svg",
+      "sha256": "37c6e60bb6c391f915caa6e0fc8b0aa54fb7b65c3526580276e782bfb8d2b205",
+      "bytes": 99594
+    },
+    {
+      "path": "model_error_comparison.tiff",
+      "sha256": "eca015d5a2bc945f0fc42a68460c274d26a855aacf24f393827d228ba6ee2793",
+      "bytes": 12130514
+    },
+    {
+      "path": "observed_vs_predicted.pdf",
+      "sha256": "6adf317ab58672b6895bb14730a9c01e48eac96a00d4198cfc19eefcadea956c",
+      "bytes": 14846
+    },
+    {
+      "path": "observed_vs_predicted.png",
+      "sha256": "4622a8006951e5ebbce3b86cff22b30da8bfa8f84f17019ed3c22c154053cfea",
+      "bytes": 187569
+    },
+    {
+      "path": "observed_vs_predicted.svg",
+      "sha256": "e4752ee7a8bd30bce9a928440e7589338ca79b5bd1b2fe1744e11e9dfe0f427d",
+      "bytes": 52376
+    },
+    {
+      "path": "observed_vs_predicted.tiff",
+      "sha256": "e0ad1f237590baeb930a66a656a92825cf67300516e4ee1c160103c8f3baa18b",
+      "bytes": 12130514
+    },
+    {
+      "path": "residual_diagnostics.pdf",
+      "sha256": "e2052dcdaf7b8a7a0a280500a26de7bb69bc568f47abd372b566dfdd373e1273",
+      "bytes": 18359
+    },
+    {
+      "path": "residual_diagnostics.png",
+      "sha256": "404b52be4e885694c6e0567ad1230d0aea9403cab0fea8d4be7335afeb57137a",
+      "bytes": 154818
+    },
+    {
+      "path": "residual_diagnostics.svg",
+      "sha256": "2d0008df819a3f25253d8c13ed7be4e88c446fa11b87295fc10250c219f55932",
+      "bytes": 52622
+    },
+    {
+      "path": "residual_diagnostics.tiff",
+      "sha256": "7bc0801925d1c675a38f0689dcbeddc67a7f6322f22ce9806525ae8325f92a32",
+      "bytes": 12130514
+    }
+  ],
+  "renderer": {
+    "name": "matplotlib-scikit-learn",
+    "matplotlib": "3.11.1",
+    "pdf_font_policy": "pdf.fonttype=42",
+    "svg_font_policy": "svg.fonttype=path",
+    "raster_dpi": 600,
+    "minimum_font_pt": 8.0,
+    "palette": [
+      "#0173B2",
+      "#DE8F05",
+      "#029E73"
+    ],
+    "cvd_policy": "colorblind_safe_palette_plus_non_color_redundancy"
+  },
+  "status": "RENDERED_CANDIDATE"
+}

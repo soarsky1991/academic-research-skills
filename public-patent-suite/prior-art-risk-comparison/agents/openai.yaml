@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prior Art Risk Comparison"
+  short_description: "Compare documented public features with prior-art records"
+  default_prompt: "Use $prior-art-risk-comparison for bounded public-source comparisons; distinguish evidence from inference and legal uncertainty."
+policy:
+  allow_implicit_invocation: true

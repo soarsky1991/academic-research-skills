@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "handoff_packet/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "handoff_id", "project_id", "from_skill", "to_skill", "status", "input_artifacts", "output_artifacts", "contract_versions", "created_at"],
+  "properties": {
+    "schema_version": {"const": "handoff_packet/v1"},
+    "handoff_id": {"type": "string", "minLength": 1},
+    "project_id": {"type": "string", "minLength": 1},
+    "from_skill": {"type": "string", "minLength": 1},
+    "to_skill": {"type": "string", "minLength": 1},
+    "status": {"enum": ["PASS", "BLOCKED", "NEEDS_REVIEW", "NOT_VERIFIED"]},
+    "input_artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "output_artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "contract_versions": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"artifact": {"type": "object", "additionalProperties": false, "required": ["path", "sha256"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}}
+}

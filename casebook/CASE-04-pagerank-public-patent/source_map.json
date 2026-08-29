@@ -1,0 +1,23 @@
+{
+  "schema_version": "casebook_source_map/v1",
+  "case_id": "CASE-04",
+  "research_boundary": "NON_LEGAL_RESEARCH",
+  "topic_gate_status": "WAITING_FOR_HUMAN",
+  "artifact_hashes": [
+    {"path": "patent_family_ledger.csv", "sha256": "5f94b527146e31bcf5c17065c786c80a80d3684b98e42cd8f07ccb9447f945b3"},
+    {"path": "published_claim_atoms.csv", "sha256": "194c75a12b944fc451881dc583cc1e83f3dfea59c956f4f9e0a916f7c762ae66"},
+    {"path": "prior_art_feature_matrix.csv", "sha256": "606a9c5818da1d91aabc4bc0f95770800705a3651031f55ae656ad670ba96689"},
+    {"path": "risk_table.json", "sha256": "1280043c615042f888c37beadbee7d667070af9834c23cb0cff166581bbe4f6f"},
+    {"path": "source_packet.json", "sha256": "3b99e8df5ba68460d479fc44f0657479f53ea767178425cda1294a09f58dedca"},
+    {"path": "evidence_ledger.jsonl", "sha256": "5f9900c2e8ea43b11598a2893a7e3a53b0ee81f10e70dedcf397bb159156dc72"}
+  ],
+  "mappings": [
+    {"artifact_id": "FAM-001", "source_id": "SRC-US6285999B1", "locator": "bibliographic header and family-to-family citations", "accessed_at": "2026-08-28", "verification_status": "verified_with_scope_limit"},
+    {"artifact_id": "FAM-002", "source_id": "SRC-USPTO-6285999-OFFICIAL", "locator": "front page fields (21), (22), and (60): Related U.S. Application Data", "accessed_at": "2026-08-29", "verification_status": "verified_public_readback"},
+    {"artifact_id": "ATOM-001", "source_id": "SRC-US6285999B1", "locator": "Claims 1", "accessed_at": "2026-08-28", "verification_status": "verified_public_readback"},
+    {"artifact_id": "FEAT-001", "source_id": "SRC-US6285999B1", "locator": "Claims 1", "accessed_at": "2026-08-28", "verification_status": "verified_public_readback"},
+    {"artifact_id": "FEAT-002", "source_id": "SRC-PAGERANK", "locator": "method-page", "accessed_at": "2026-08-28", "verification_status": "public_url_recorded"},
+    {"artifact_id": "FEAT-003", "source_id": "SRC-US6285999B1", "locator": "Claims 1", "accessed_at": "2026-08-28", "verification_status": "verified_public_readback"},
+    {"artifact_id": "CONCLUSION-NONLEGAL", "source_id": "SRC-US6285999B1", "locator": "casebook scope", "accessed_at": "2026-08-28", "verification_status": "verified"}
+  ]
+}

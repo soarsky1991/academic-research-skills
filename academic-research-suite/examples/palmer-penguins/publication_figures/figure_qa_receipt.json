@@ -1,0 +1,140 @@
+{
+  "artifact_hashes": [
+    {
+      "path": "scatter_regression_ci.svg",
+      "sha256": "efad6d748709be31e3de2b0f1ee37808b32133e0154598799ead72ee585a0222"
+    },
+    {
+      "path": "scatter_regression_ci.pdf",
+      "sha256": "1d860b2b210be9fcd9db8b33221c2860bf7d0b364066cd131c8e258bdac407d8"
+    },
+    {
+      "path": "scatter_regression_ci.tiff",
+      "sha256": "1909b4919e25dceab222a1e93d67cd65a948548ebd3b7b79e6a25ef2aeecaa41"
+    },
+    {
+      "path": "scatter_regression_ci.png",
+      "sha256": "8ee93de9a4274053a2290c3026706bdf67ae2bf97f191aa0b47adeddd06022da"
+    },
+    {
+      "path": "grouped_errorbar.svg",
+      "sha256": "ce85ed29cb03a5d3cfec62a893685952c8301018607006db8df798f03efa493e"
+    },
+    {
+      "path": "grouped_errorbar.pdf",
+      "sha256": "354412ec89d07248b352e293fe1bea6e48d6abf15cc01f7ec18e29fe9e813675"
+    },
+    {
+      "path": "grouped_errorbar.tiff",
+      "sha256": "ed2333b527633e5778c82bb3f92f3d5ddf9a9258475a15376e956ddb4728fe2c"
+    },
+    {
+      "path": "grouped_errorbar.png",
+      "sha256": "99e08ccf9271ace678bf09cae2b48022d869f84bd45072df8e5cba982b2ccbc6"
+    },
+    {
+      "path": "multipanel_island.svg",
+      "sha256": "0ea15489f20199c13d673063d38c82032dcf0aa52f190fbff8ee9b29d40fa8ef"
+    },
+    {
+      "path": "multipanel_island.pdf",
+      "sha256": "b081657908e7435ffe1a4b0b243a230faf8b2942c20bf462cb8a9cc261c6ba67"
+    },
+    {
+      "path": "multipanel_island.tiff",
+      "sha256": "7b537fcba4a12e9d44392398f337ad808f5476c1f69d1f559d79ce2320f2c048"
+    },
+    {
+      "path": "multipanel_island.png",
+      "sha256": "309fbdccf827887953a580f5144a3a636db7515bc8c61189c840c8b430e9c685"
+    },
+    {
+      "path": "correlation_heatmap.svg",
+      "sha256": "293028e4bb6a6796199647b2b311466a59eafc042aafa16da970b2ae17f54933"
+    },
+    {
+      "path": "correlation_heatmap.pdf",
+      "sha256": "50735529f9b3a91749dc01f144d2e310a0f310679eebac5e28be397a21b9325a"
+    },
+    {
+      "path": "correlation_heatmap.tiff",
+      "sha256": "8b71617c197b2c3f463416c076b7b8edbeac248b8536a8db1802b28831ef36cb"
+    },
+    {
+      "path": "correlation_heatmap.png",
+      "sha256": "b4fbb0bfa0171be33a605e5bbd9a66407507f2bdc0ccc887977d1ec24aca1e58"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "FQ01_lineage_hash",
+      "evidence": "data_lineage_manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ02_spec_input_hash",
+      "evidence": "manifest/spec/lineage input hash; 1 claim(s), 344 records",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ03_profile_hash",
+      "evidence": "manifest/spec/profile hash plus font/palette/CVD renderer policy",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ04_manifest_artifact_coverage",
+      "evidence": "16 artifacts; 4 unit/n/uncertainty/redundancy records",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ05_svg_xml_accessibility",
+      "evidence": "XML parse plus title/desc",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ06_svg_no_external_active_content",
+      "evidence": "no script or external href",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ07_pdf_header_hash",
+      "evidence": "85.00mm, 85.00mm, 85.00mm, 85.00mm; scatter_regression_ci:missing=none words=23 min_bbox_height=8.94pt severe_overlaps=0 | grouped_errorbar:missing=none words=19 min_bbox_height=8.94pt severe_overlaps=0 | multipanel_island:missing=none words=33 min_bbox_height=8.94pt severe_overlaps=0 | correlation_heatmap:missing=none words=66 min_bbox_height=7.27pt severe_overlaps=0",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ08_pdf_font_embedding",
+      "evidence": "scatter_regression_ci.pdf:exit=0 fonts=2 emb_sub_uni=[('yes', 'yes', 'yes'), ('yes', 'yes', 'yes')] | grouped_errorbar.pdf:exit=0 fonts=2 emb_sub_uni=[('yes', 'yes', 'yes'), ('yes', 'yes', 'yes')] | multipanel_island.pdf:exit=0 fonts=2 emb_sub_uni=[('yes', 'yes', 'yes'), ('yes', 'yes', 'yes')] | correlation_heatmap.pdf:exit=0 fonts=2 emb_sub_uni=[('yes', 'yes', 'yes'), ('yes', 'yes', 'yes')]",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ09_png_dimensions",
+      "evidence": "[(2007, 1535), (2007, 1535), (2007, 1535), (2007, 1535)]; edge_ink=0.00000 grayscale_levels=224 nonwhite=0.12167 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.05588 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.12529 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.26067",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ10_tiff_dimensions_dpi",
+      "evidence": "[((2007, 1535), (600.0, 600.0)), ((2007, 1535), (600.0, 600.0)), ((2007, 1535), (600.0, 600.0)), ((2007, 1535), (600.0, 600.0))]; edge_ink=0.00000 grayscale_levels=224 nonwhite=0.12167 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.05588 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.12529 | edge_ink=0.00000 grayscale_levels=218 nonwhite=0.26067",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ11_tiff_header_hash",
+      "evidence": "4 TIFF files",
+      "status": "PASS"
+    },
+    {
+      "check_id": "FQ12_png_header_hash",
+      "evidence": "4 PNG files",
+      "status": "PASS"
+    }
+  ],
+  "command": "validate_figure.py --manifest figure_manifest.json --profile publication_figure_profile.json",
+  "exit_code": 0,
+  "figure_id": "palmer-penguins-publication-set",
+  "input_sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+  "manifest_sha256": "715a26d978339d1d9c1e030bc0d080f05cf65d56c4463eb34c02ec9664317515",
+  "profile_sha256": "6ed3dd0582a1a7e70a1ce8da8e1f5aba0eda9da9ad604a1bde389b283f4f2f19",
+  "project_id": "ACADEMIC-SKILL-001/palmer-penguins",
+  "schema_version": "figure_qa_receipt/v1",
+  "status": "PASS",
+  "visualization_spec_sha256": "3e0f76d302d93d3fc6375c6bf355ab6cf617d5317898aaed6871782a081ce74e"
+}

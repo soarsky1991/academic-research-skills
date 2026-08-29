@@ -1,0 +1,16 @@
+{
+  "schema_version": "topic_selection_gate/v1",
+  "case_id": "CASE-04",
+  "status": "WAITING_FOR_HUMAN",
+  "selected_topic_id": null,
+  "approved_by": null,
+  "approved_at": null,
+  "public_sources_confirmed": true,
+  "prohibited_materials_absent": true,
+  "rule": "No specification, disclosure, claim draft, legal analysis, or legal conclusion may be generated while this gate is not APPROVED_BY_HUMAN.",
+  "synthetic_test_fixture": false,
+  "actor_type": "human",
+  "actor_id": "pending-human-review",
+  "source_packet_sha256": "3b99e8df5ba68460d479fc44f0657479f53ea767178425cda1294a09f58dedca",
+  "input_sha256": "3b99e8df5ba68460d479fc44f0657479f53ea767178425cda1294a09f58dedca"
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "topic_selection_gate.v1",
+  "type": "object",
+  "required": ["schema_version", "status", "actor_type", "actor_id", "source_packet_sha256", "input_sha256", "synthetic_test_fixture"],
+  "properties": {
+    "schema_version": {"const": "topic_selection_gate/v1"},
+    "status": {"enum": ["WAITING_FOR_HUMAN", "APPROVED_BY_HUMAN", "REJECTED"]},
+    "actor_type": {"enum": ["human", "model", "synthetic_test"]},
+    "actor_id": {"type": "string", "minLength": 1},
+    "source_packet_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "synthetic_test_fixture": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

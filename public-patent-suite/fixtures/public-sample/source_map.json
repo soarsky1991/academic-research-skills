@@ -1,0 +1,30 @@
+[
+  {
+    "artifact_id": "CLM-US6285999B1-SAMPLE",
+    "source_id": "SRC-US6285999B1",
+    "locator": "claims-claim-1",
+    "accessed_at": "2026-08-28T09:00:00+08:00",
+    "verification_status": "verified_public_readback"
+  },
+  {
+    "artifact_id": "FEAT-002",
+    "source_id": "SRC-PAGERANK-STANFORD",
+    "locator": "pagerank-method-overview",
+    "accessed_at": "2026-08-28T09:00:00+08:00",
+    "verification_status": "public_url_recorded"
+  },
+  {
+    "artifact_id": "CONCLUSION-001",
+    "source_id": "SRC-US6285999B1",
+    "locator": "claims-claim-1",
+    "accessed_at": "2026-08-28T09:00:00+08:00",
+    "verification_status": "verified_public_readback"
+  },
+  {
+    "artifact_id": "CONCLUSION-002",
+    "source_id": "SRC-PAGERANK-STANFORD",
+    "locator": "pagerank-method-overview",
+    "accessed_at": "2026-08-28T09:00:00+08:00",
+    "verification_status": "public_url_recorded"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "research_passport/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "package_id", "stage", "status", "artifacts", "gates", "updated_at"],
+  "properties": {
+    "schema_version": {"const": "research_passport/v1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "package_id": {"enum": ["academic-research-suite", "public-patent-suite"]},
+    "stage": {"enum": ["question", "protocol", "discovery", "reading", "evidence", "synthesis", "methods", "analysis", "visualization", "writing", "integrity", "review", "delivery", "patent_discovery", "claim_analysis", "patent_comparison", "patent_drafting"]},
+    "status": {"enum": ["READY", "RUNNING", "PASS", "BLOCKED", "NEEDS_REVIEW", "NOT_VERIFIED"]},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "gates": {"type": "array", "items": {"$ref": "#/$defs/gate"}},
+    "updated_at": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {
+    "artifact": {"type": "object", "additionalProperties": false, "required": ["path", "sha256", "producer_skill"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "producer_skill": {"type": "string", "minLength": 1}}},
+    "gate": {"type": "object", "additionalProperties": false, "required": ["gate_id", "status"], "properties": {"gate_id": {"type": "string", "minLength": 1}, "status": {"enum": ["WAITING", "APPROVED_BY_HUMAN", "REJECTED", "NOT_APPLICABLE"]}}}
+  }
+}

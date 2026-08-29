@@ -1,0 +1,19 @@
+{
+  "schema_version": "marketing_claims_ledger/v1",
+  "product_id": "ACADEMIC-SKILL-001",
+  "version": "1.1.0",
+  "claims": [
+    {"claim_id":"M01","statement":"套件包含21个独立Skill","evidence_path":"suite-manifest.v1.json","check_id":"validate_suite/skill_count","artifact_sha256":"4d7204c5a64f88f8f9247c228c62edf0269ad8efe95654323bc714eaaa4ef7ca","status":"VERIFIED","channels":["github","skillhub","redskill","figma","canva"]},
+    {"claim_id":"M02","statement":"学术套件17个Skill，公开专利套件4个Skill","evidence_path":"academic-research-suite/suite_manifest.v1.json + public-patent-suite/suite_manifest.v1.json","check_id":"validate_suite/package_split","artifact_sha256":"32f8c9cbda40ee098d77fae428fff395627760b2fb8bfded0c96f7adef269b3a","status":"VERIFIED","channels":["github","skillhub"]},
+    {"claim_id":"M03","statement":"案例册包含4个公开案例","evidence_path":"casebook/casebook_manifest.v1.json","check_id":"CB01-CB15","artifact_sha256":"4976f67fb9707c728c49748f76564897a939d913c2561b9b492aa0c92ea1faad","status":"VERIFIED","channels":["github","redskill","figma","canva"]},
+    {"claim_id":"M04","statement":"安全压力矩阵包含32个明确标记的合成场景","evidence_path":"casebook/stress/stress_matrix.v1.json","check_id":"S01-S32","artifact_sha256":"febb5081c191c0d7dcff8eb89ea34f0ce5122e967da3b7afacc775d4f05d89ea","status":"VERIFIED","channels":["github"]},
+    {"claim_id":"M05","statement":"商业化压力矩阵包含12个明确标记的合成场景","evidence_path":"commercialization/stress/commerce_stress_matrix.v1.json","check_id":"C01-C12","artifact_sha256":"5549f6bd9d40140ecb21d6ad1a676b78baa47005f5010dd921ea10df6a8f7d7b","status":"VERIFIED","channels":["github"]},
+    {"claim_id":"M06","statement":"适用科学图执行FQ01-FQ12质量合同并提供SVG/PDF/TIFF/PNG；大型TIFF仅进入Release","evidence_path":"academic-research-suite/contracts/figure_qa_receipt.v1.schema.json + release_manifest.v1.json","check_id":"FQ01-FQ12 + RELEASE-TIFF-12","artifact_sha256":"cbe4ae3c1100ead7b8821a687b63976603ac7255c9d7472dd1c01cb5ade44ebb","status":"VERIFIED_ON_RELEASE_V1.1.0","channels":["github","figma","canva"]},
+    {"claim_id":"M07","statement":"Community核心使用Apache-2.0","evidence_path":"LICENSE","check_id":"LICENSE-APACHE-2.0","artifact_sha256":"a6e8c28c8ff5d1d0db3425a28beb18e35bc2c1722225701828c7c2c1741eb035","status":"VERIFIED","channels":["github","skillhub","redskill","figma","canva"]},
+    {"claim_id":"M08","statement":"托管审计单次上限为30个来源、12张图、30页","evidence_path":"commercialization/managed_delivery_audit.schema.json","check_id":"AUDIT-LIMITS","artifact_sha256":"2c8649b363d65038a4eaa9141775a1dbf887fc6c59713852dd29169772883878","status":"VERIFIED_CONTRACT_ONLY","channels":["github","skillhub","canva"]},
+    {"claim_id":"M09","statement":"Pro首轮价格¥19.9仅为未启用候选价，不代表已收费","evidence_path":"commercialization/managed_delivery_audit.schema.json","check_id":"PRICE-CANDIDATE-NOT-ENABLED","artifact_sha256":"2c8649b363d65038a4eaa9141775a1dbf887fc6c59713852dd29169772883878","status":"CANDIDATE_NOT_ENABLED","channels":["github","figma","canva"]},
+    {"claim_id":"M10","statement":"Origin原生工程为可选能力","evidence_path":"academic-research-suite/origin-project-adapter/SKILL.md","check_id":"ORIGIN-RUNTIME","artifact_sha256":"53da7233f0f7ea060eb2eccafc6fd33a0f89f2ae3819ca84da3f8497ba85e1e3","status":"NOT_VERIFIED","channels":["github"]},
+    {"claim_id":"M11","statement":"当前状态最多为READY_FOR_HUMAN_REVIEW，不等于发布、上架或收费","evidence_path":"docs/RELEASE-GAUNTLET-RECEIPT.v1.json","check_id":"HUMAN-GATE","artifact_sha256":"a345f7296d3acb0e97502d3d5dadc3a8611eb7a27f32048944495301624d5992","status":"VERIFIED","channels":["github","skillhub","redskill"]}
+  ],
+  "prohibited_claims":["保证发表","自动完成论文","专利无风险","已获得用户好评","已产生收入","已发布","已上架","已收费"]
+}

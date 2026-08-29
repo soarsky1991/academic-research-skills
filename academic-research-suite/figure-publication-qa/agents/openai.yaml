@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研图出版质检"
+  short_description: "核验科研图文件、谱系、格式和可访问性，不替代人工出版审批"
+  default_prompt: "Use $figure-publication-qa to verify this rendered figure against its publication profile."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data_lineage_manifest/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "lineage_id", "input_sha256", "profile_sha256", "input_artifacts", "transformations", "output_artifacts", "status"],
+  "properties": {
+    "schema_version": {"const": "data_lineage_manifest/v1"},
+    "project_id": {"type": "string", "minLength": 1},
+    "lineage_id": {"type": "string", "minLength": 1},
+    "input_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "profile_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "input_artifacts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/artifact"}},
+    "transformations": {"type": "array", "items": {"type": "string"}},
+    "output_artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "status": {"enum": ["EXECUTED_CANDIDATE", "BLOCKED", "NOT_VERIFIED"]}
+  },
+  "$defs": {"artifact": {"type": "object", "additionalProperties": false, "required": ["path", "sha256"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "bytes": {"type": "integer", "minimum": 1}}}},
+  "allOf": [{"if": {"properties": {"status": {"const": "EXECUTED_CANDIDATE"}}}, "then": {"properties": {"input_artifacts": {"minItems": 1}, "output_artifacts": {"minItems": 16}}}}]
+}
