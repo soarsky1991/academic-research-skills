@@ -1,0 +1,64 @@
+{
+  "schema_version": "channel_visual_manifest/v2",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "version": "2.0.0",
+  "design_system": "research-instrument-ledger",
+  "maker_mark": {
+    "lockup": "智辰 AI 实验室 出品",
+    "registry": "brand_asset_manifest.v2.json",
+    "role": "Maker attribution only; it is not an endorsement, performance claim, publication claim, or legal conclusion."
+  },
+  "assets": [
+    {
+      "asset_id": "github-social-preview",
+      "channel": "github",
+      "path": "channel-assets/github-social-preview-1280x640.png",
+      "sha256": "fa063f15e209f386528e834ad71e8eb160c6c63f9492599567831ddece727223",
+      "width": 1280,
+      "height": 640,
+      "supports": "Identifies the two V2 Community entry points, their distinct product marks, and registered public-case evidence anchors.",
+      "does_not_support": "Does not prove publication, platform approval, runtime success or payment readiness.",
+      "source_asset_ids": ["academic-logo", "patent-logo", "rag-evidence-roadmap/provenance_evaluation.png", "CASE-04/patent_family_ledger.csv#rows=header,1-2"],
+      "processing": "Figma composition; contain-first source-evidence tiles retain a readable object name and external source field (CASE-01 / SRC-DPR and FAM-001 / SRC-US6285999B1). Brand layers do not rewrite scientific or patent values.",
+      "verification_status": "VERIFIED_FIGMA_READBACK_AND_LOCAL_DIMENSION"
+    },
+    {
+      "asset_id": "red-academic-capability-card",
+      "channel": "redskill",
+      "path": "channel-assets/red-academic-1080x1440.png",
+      "sha256": "4d04d0ec465867838245674f3ed613ac9c58f2d0c1e3ae53acc4416c51e54b9a",
+      "width": 1080,
+      "height": 1440,
+      "supports": "Shows the academic entry, public-case research figures and the evidence-trace workflow boundary.",
+      "does_not_support": "Does not guarantee publication, model accuracy, causality or a fresh runtime.",
+      "source_asset_ids": ["academic-logo", "rag-evidence-roadmap/provenance_evaluation.png", "palmer-penguins-publication-set/correlation_heatmap.png", "battery-batch-isolated-set/model_error_comparison.png"],
+      "processing": "Figma composition; contain-first source-evidence tiles retain the complete CASE-02 x-axis labels and CASE-03 chart title, y-axis, model labels and bar-top values. Maker Mark, TrustRail and BoundaryStrip are non-evidentiary interface layers; no scientific values were rewritten.",
+      "verification_status": "VERIFIED_FIGMA_READBACK_AND_LOCAL_DIMENSION"
+    },
+    {
+      "asset_id": "red-patent-capability-card",
+      "channel": "redskill",
+      "path": "channel-assets/red-patent-1080x1440.png",
+      "sha256": "c059e0b57d26a74405a4e6d2d604949e2ecc108027bc50055934477d41266972",
+      "width": 1080,
+      "height": 1440,
+      "supports": "Shows public-family, published-claim and feature-matrix workpieces with a visible human gate.",
+      "does_not_support": "Does not provide legal advice, FTO, infringement, validity, patentability or human approval.",
+      "source_asset_ids": ["patent-logo", "CASE-04/patent_family_ledger.csv#rows=header,1-2", "CASE-04/published_claim_atoms.csv#rows=header,1", "CASE-04/prior_art_feature_matrix.csv#rows=header,1-3"],
+      "processing": "Figma composition; contain-first source-evidence tiles retain the public record, published-claim atom and feature-matrix workpieces. External labels identify FAM-001 / ATOM-001 / FEAT-001-003, US6285999B1 or Claim 1, source_id, locator and verification status. Maker Mark, TrustRail and BoundaryStrip are non-evidentiary interface layers; no patent values or claim text were rewritten.",
+      "verification_status": "VERIFIED_FIGMA_READBACK_AND_LOCAL_DIMENSION"
+    }
+  ],
+  "source_evidence_registry": "../capabilities-gallery/asset_registry.v2.json",
+  "human_tests": {
+    "five_second_recognition": "NOT_VERIFIED_HUMAN_PANEL",
+    "target": "at least 80 percent correct job recognition and zero legal-advice misclassification"
+  },
+  "external_actions": {
+    "publish": false,
+    "upload": false,
+    "deploy": false,
+    "payment": false
+  }
+}

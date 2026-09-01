@@ -1,0 +1,49 @@
+{
+  "schema_version": "case_route_registry/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "purpose": "Maps public reproducibility cases to V2 routes without asserting a new V2 runtime result.",
+  "cases": [
+    {
+      "case_id": "CASE-01-rag",
+      "aggregate_skill_id": "research-evidence-workbench",
+      "routes": ["research-lifecycle", "writing-review-delivery"],
+      "local_evidence_root": "casebook/CASE-01-rag",
+      "public_source_boundary": "RAG, DPR, FiD and other public-paper metadata and registered artifacts; no paper full text bundled",
+      "inherited_receipt_path": "casebook/CASE-01-rag/case_receipt.json",
+      "runtime_status": "BUILT_CANDIDATE",
+      "runtime_status_basis": "Inherited without upgrade from the registered V1 case receipt; V2 route aggregation is read-only."
+    },
+    {
+      "case_id": "CASE-02-palmer",
+      "aggregate_skill_id": "research-evidence-workbench",
+      "routes": ["method-analysis", "evidence-figure", "writing-review-delivery"],
+      "local_evidence_root": "casebook/CASE-02-palmer",
+      "public_source_boundary": "CC0 Palmer Penguins data and registered analysis artifacts",
+      "inherited_receipt_path": "casebook/CASE-02-palmer/case_receipt.json",
+      "runtime_status": "REFERENCED_CANDIDATE",
+      "runtime_status_basis": "Inherited without upgrade from the registered V1 case receipt; Origin remains NOT_VERIFIED_NO_RUNTIME."
+    },
+    {
+      "case_id": "CASE-03-battery",
+      "aggregate_skill_id": "research-evidence-workbench",
+      "routes": ["research-lifecycle", "method-analysis", "evidence-figure", "writing-review-delivery"],
+      "local_evidence_root": "casebook/CASE-03-battery",
+      "public_source_boundary": "Public Severson/MATR documentation and licensed-access data references; no source dataset redistribution",
+      "inherited_receipt_path": "casebook/CASE-03-battery/skill_receipt.v1.json",
+      "runtime_status": "NOT_VERIFIED",
+      "runtime_status_basis": "The recorded V1 artifact receipt is retained as evidence, but this V2 route does not re-run the isolated battery analysis or its unavailable input/dependency chain."
+    },
+    {
+      "case_id": "CASE-04-pagerank-public-patent",
+      "aggregate_skill_id": "public-patent-evidence-workbench",
+      "routes": ["public-record-discovery", "published-claim-analysis", "bounded-public-comparison", "human-gated-drafting-handoff"],
+      "local_evidence_root": "casebook/CASE-04-pagerank-public-patent",
+      "public_source_boundary": "PageRank technical reference and published US6285999B1 record only; no patent full text bundled",
+      "topic_gate_status": "WAITING_FOR_HUMAN",
+      "inherited_receipt_path": "casebook/CASE-04-pagerank-public-patent/case_receipt.json",
+      "runtime_status": "WAITING_FOR_HUMAN",
+      "runtime_status_basis": "Inherited gate state: public-record research is available, while drafting remains closed until a hash-bound human approval."
+    }
+  ]
+}

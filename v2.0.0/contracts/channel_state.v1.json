@@ -1,0 +1,15 @@
+{
+  "schema_version": "channel_state/v1",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "as_of": "2026-09-01",
+  "truth_boundary": "This local state records observed or user-confirmed non-sensitive channel status; it is not a substitute for a live platform readback.",
+  "v1_1_0": {"status": "FROZEN_PRESERVED", "github_release": "v1.1.0", "skillhub_legacy_modules": {"count": 21, "status": "APPROVED_BY_USER_ASSERTION"}},
+  "v2_0_0": {
+    "github": {"status": "NOT_RELEASED"},
+    "skillhub": {"status": "NOT_SUBMITTED"},
+    "redskill": {"status": "BLOCKED_RED_SKILL_ELIGIBILITY"},
+    "skillpay": {"status": "BLOCKED_GATE_WAITING_GROWTH"}
+  },
+  "patent_topic_gate": "WAITING_FOR_HUMAN"
+}

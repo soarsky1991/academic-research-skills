@@ -1,0 +1,16 @@
+{
+  "schema_version": "public_patent_evidence_workbench_contract/v2",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "mode": "patent",
+  "legal_boundary": "NON_LEGAL_RESEARCH",
+  "accepted_inputs": ["public_patent_record", "verified_published_claim", "public_technical_source", "user_authorized_sanitized_material", "source_packet/v1"],
+  "rejected_inputs": ["company_secret", "private_patent_matter", "unpublished_patent_text", "unpublished_claim", "account_data", "credential", "publish_queue"],
+  "claim_exception": {"contains_claims": true, "requires": ["mode=patent", "public_status_verified"]},
+  "routes": ["public-record-discovery", "published-claim-analysis", "bounded-public-comparison", "human-gated-drafting-handoff"],
+  "required_traceability_fields": ["source_id", "locator", "accessed_at", "verification_status"],
+  "required_outputs": ["patent_family_ledger.csv", "published_claim_atoms.csv", "prior_art_feature_matrix.csv", "risk_table.json", "source_map.json", "public_patent_evidence_handoff/v2"],
+  "topic_gate_initial_status": "WAITING_FOR_HUMAN",
+  "forbidden_claims": ["FTO conclusion", "infringement conclusion", "patentability guarantee", "legal advice", "unverified runtime pass"],
+  "external_actions": {"publish": false, "deploy": false, "payment": false, "login": false}
+}

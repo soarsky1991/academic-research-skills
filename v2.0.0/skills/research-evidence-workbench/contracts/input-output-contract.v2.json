@@ -1,0 +1,15 @@
+{
+  "schema_version": "research_evidence_workbench_contract/v2",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "mode": "research",
+  "accepted_inputs": ["public_academic_source", "public_dataset", "user_authorized_sanitized_material", "source_packet/v1"],
+  "rejected_inputs": ["company_secret", "private_case", "unpublished_patent_text", "unpublished_claim", "account_data", "credential", "publish_queue"],
+  "routes": ["research-lifecycle", "method-analysis", "evidence-figure", "writing-review-delivery"],
+  "required_traceability_fields": ["source_id", "locator", "accessed_at", "verification_status"],
+  "evidence_classes": ["measured", "documented", "inferred", "designed"],
+  "standard_outputs": ["question_brief.md", "sources.jsonl", "evidence_ledger.jsonl", "literature_matrix.csv", "visualization_brief.md", "report.md"],
+  "disabled_pro_mode": "managed_delivery_audit/v1",
+  "forbidden_claims": ["guaranteed publication", "unverified runtime pass", "fabricated source or result"],
+  "external_actions": {"publish": false, "deploy": false, "payment": false, "login": false}
+}

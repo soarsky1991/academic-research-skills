@@ -1,0 +1,69 @@
+{
+  "schema_version": "brand_asset_manifest/v2",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "version": "2.0.0",
+  "generation_route": "image-2",
+  "maker_mark": "智辰 AI 实验室 出品",
+  "assets": [
+    {
+      "asset_id": "academic-logo",
+      "skill_id": "research-evidence-workbench",
+      "path": "research-evidence-workbench/assets/logo-academic.png",
+      "sha256": "bd5104a7a163251e97a39c3e7ba81a82d393834bf1426f420bb5d2421ae9b605",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "visual_review": "PASS_DISTINCT_AT_48PX",
+      "recognition_test": "NOT_VERIFIED_HUMAN_PANEL"
+    },
+    {
+      "asset_id": "academic-cover",
+      "skill_id": "research-evidence-workbench",
+      "path": "research-evidence-workbench/assets/cover-academic-1080.png",
+      "sha256": "f9ad2b09e09b14f299e0df11e4179a3bf96f953b9628725ec6c36c2f3d943608",
+      "width": 1080,
+      "height": 1080,
+      "mode": "RGB",
+      "visual_review": "PASS_MAKER_TASK_TRUST_BOUNDARY_LOCKUP",
+      "recognition_test": "NOT_VERIFIED_HUMAN_PANEL"
+    },
+    {
+      "asset_id": "patent-logo",
+      "skill_id": "public-patent-evidence-workbench",
+      "path": "public-patent-evidence-workbench/assets/logo-patent.png",
+      "sha256": "13c8556f5549d5754739887125705ce665331f74ba6cfb4235bdcd654b1265c2",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "visual_review": "PASS_DISTINCT_AT_48PX",
+      "recognition_test": "NOT_VERIFIED_HUMAN_PANEL"
+    },
+    {
+      "asset_id": "patent-cover",
+      "skill_id": "public-patent-evidence-workbench",
+      "path": "public-patent-evidence-workbench/assets/cover-patent-1080.png",
+      "sha256": "42b36db895cba4ec1d6583303d12dde7a2792bbf61fbaca13835ed38f22cb4a1",
+      "width": 1080,
+      "height": 1080,
+      "mode": "RGB",
+      "visual_review": "PASS_MAKER_TASK_PUBLIC_RECORD_BOUNDARY_LOCKUP",
+      "recognition_test": "NOT_VERIFIED_HUMAN_PANEL"
+    }
+  ],
+  "forbidden_visuals": [
+    "robot",
+    "AI brain",
+    "sparkle or star",
+    "gavel",
+    "scales",
+    "shield",
+    "cheap gradient"
+  ],
+  "external_actions": {
+    "publish": false,
+    "upload": false,
+    "deploy": false,
+    "payment": false
+  }
+}

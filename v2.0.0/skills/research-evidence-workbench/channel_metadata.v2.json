@@ -1,0 +1,18 @@
+{
+  "schema_version": "channel_metadata/v2",
+  "slug": "research-evidence-workbench",
+  "version": "2.0.0",
+  "license": "Apache-2.0",
+  "distribution_tier": "Community_free",
+  "display_name_zh": "17合1论文科研全流程神器：从选题到投稿",
+  "redskill_display_name_zh": "论文全流程证据工作台",
+  "display_name_en": "Research Evidence Workbench",
+  "description_zh": "把模糊的论文想法推进成可追溯、可复核、可交付的科研项目：选题、检索、证据台账、方法与数据、科研图、论文、引文核查和审稿回复都在一条证据链里。",
+  "trial_instruction_zh": "给出一个公开研究问题和 3 条公开来源，先生成问题边界与证据台账；来源不足时必须明确阻断。",
+  "input_boundary_zh": "仅公开来源、公开数据或用户授权且已脱敏的材料；拒绝企业机密、私人案件、未公开专利文本或权利要求、账号数据、凭据和发布队列。",
+  "capability_boundary_zh": "不代写作者判断、不替代导师或伦理审批、不保证发表；图表是否合格由独立 QA 回执决定。",
+  "cover_asset": "assets/cover-academic-1080.png",
+  "logo_asset": "assets/logo-academic.png",
+  "category_selection_status": "REQUIRES_PLATFORM_VISIBLE_CHOICE",
+  "external_actions": {"publish": false, "payment": false, "login": false}
+}

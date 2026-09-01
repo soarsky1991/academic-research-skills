@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "public_patent_evidence_handoff/v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "line_id", "product_id", "handoff_id", "source_packet_sha256", "evidence_ledger_sha256", "family_ledger_sha256", "claim_atoms_sha256", "comparison_sha256", "topic_gate_status", "legal_boundary"],
+  "properties": {
+    "schema_version": {"const": "public_patent_evidence_handoff/v2"},
+    "line_id": {"const": "ACADEMIC_SKILL"},
+    "product_id": {"const": "ACADEMIC-SKILL-001"},
+    "handoff_id": {"type": "string", "minLength": 1},
+    "source_packet_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "evidence_ledger_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "family_ledger_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "claim_atoms_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "comparison_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "topic_gate_status": {"enum": ["WAITING_FOR_HUMAN", "APPROVED_WITH_BOUND_INPUT_HASH", "BLOCKED"]},
+    "approved_input_sha256": {"pattern": "^[a-f0-9]{64}$"},
+    "legal_boundary": {"const": "NON_LEGAL_RESEARCH"}
+  },
+  "allOf": [{"if": {"properties": {"topic_gate_status": {"const": "APPROVED_WITH_BOUND_INPUT_HASH"}}}, "then": {"required": ["approved_input_sha256"]}}]
+}

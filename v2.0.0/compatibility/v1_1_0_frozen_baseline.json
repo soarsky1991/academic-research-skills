@@ -1,0 +1,12 @@
+{
+  "schema_version": "frozen_distribution_baseline/v1",
+  "recorded_at": "2026-09-01",
+  "legacy_version": "1.1.0",
+  "invariant": "V2 must not overwrite, rename, delete, or mutate the V1.1.0 distribution source, its 42 channel ZIPs, or its release assets.",
+  "checks": [
+    {"path": "channel-packages-r18/package_hashes.json", "sha256": "394dbf51a71dad56b8c1b0b31cfdbaf252f5f415f2c3c9d64818db541705f59f"},
+    {"path": "channel-packages-r18/channel_catalog.v1.json", "sha256": "9ea1744b9d587279eeb6f26833a02f5a8b05d1699d7110fa5bc21c0331eb44ce"},
+    {"path": "release-assets-r18/SHA256SUMS", "sha256": "b1ddc453a2c6b3cab03487ed260f290f858cfa61b05de039288a6b4499f33c00"}
+  ],
+  "expected_channel_zip_count": 42
+}

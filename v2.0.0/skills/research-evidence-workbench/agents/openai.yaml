@@ -1,0 +1,9 @@
+interface:
+  display_name: "Research Evidence Workbench"
+  short_description: "Traceable research from question to review-ready delivery"
+  icon_small: "./assets/logo-academic.png"
+  icon_large: "./assets/logo-academic.png"
+  brand_color: "#0D8F92"
+  default_prompt: "Use $research-evidence-workbench to turn my public or authorized research materials into a traceable research workflow."
+policy:
+  allow_implicit_invocation: true

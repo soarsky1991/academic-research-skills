@@ -1,0 +1,18 @@
+{
+  "schema_version": "channel_metadata/v2",
+  "slug": "public-patent-evidence-workbench",
+  "version": "2.0.0",
+  "license": "Apache-2.0",
+  "distribution_tier": "Community_free",
+  "display_name_zh": "4合1公开专利研究神器：从检索到风险对比",
+  "redskill_display_name_zh": "公开专利证据工作台",
+  "display_name_en": "Public Patent Evidence Workbench",
+  "description_zh": "把公开专利检索、同族关系、已公开权利要求特征拆解和现有技术对比装进可回读证据包，让你先看清公开记录与不确定性。",
+  "trial_instruction_zh": "提供一个已公开专利号和公开技术来源，先建立家族台账与特征矩阵；公开状态不明或材料越界时必须阻断。",
+  "input_boundary_zh": "仅公开专利记录、已公开且可核验的权利要求、公开技术来源或用户授权且已脱敏的材料；拒绝企业机密、私人案件和未公开专利/权利要求。",
+  "capability_boundary_zh": "仅限 NON_LEGAL_RESEARCH；不提供 FTO、侵权、有效性或可授权性结论。选题门从 WAITING_FOR_HUMAN 开始。",
+  "cover_asset": "assets/cover-patent-1080.png",
+  "logo_asset": "assets/logo-patent.png",
+  "category_selection_status": "REQUIRES_PLATFORM_VISIBLE_CHOICE",
+  "external_actions": {"publish": false, "payment": false, "login": false}
+}

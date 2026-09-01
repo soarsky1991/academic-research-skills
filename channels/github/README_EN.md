@@ -1,11 +1,25 @@
 # Academic Research Skills
 
-**Twenty-one independently discoverable Agent Skills connecting research
-questions, public sources, evidence ledgers, reproducible analysis, scientific
-figures, and review-ready delivery.**
+**Twenty-one research capabilities, consolidated into two clear entrypoints:
+one for the research-paper lifecycle and one for bounded public-patent
+research.**
 
-Status: `READY_FOR_HUMAN_REVIEW`. Not yet published, installed, deployed, or
-enabled for billing.
+## Recommended V2 entrypoints
+
+- **Research Evidence Workbench** — `research-evidence-workbench`: research
+  framing, source discovery, evidence ledgers, methods and data, scientific
+  figures, manuscript work, citation checks, peer-review responses, and
+  delivery.
+- **Public Patent Evidence Workbench** — `public-patent-evidence-workbench`:
+  public patent families, published-claim decomposition, prior-art comparison,
+  and a human-gated topic handoff. It is `NON_LEGAL_RESEARCH` only.
+
+See the [V2 English guide](../../v2.0.0/README_EN.md), [Chinese guide](../../v2.0.0/README.md), and [21-to-2 capability map](../../v2.0.0/contracts/v1.1.0-to-v2.0.0-capability-map.json).
+
+The twenty-one V1.1.0 Skills remain available as compatibility modules; V2
+does not delete, rename, or overwrite them. Treat GitHub Releases and each
+platform's live status as the publication truth. A local PASS is not evidence
+of marketplace publication or approval.
 
 ## Verify in three minutes
 

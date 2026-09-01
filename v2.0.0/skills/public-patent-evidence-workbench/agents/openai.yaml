@@ -1,0 +1,9 @@
+interface:
+  display_name: "Public Patent Evidence Workbench"
+  short_description: "Trace public patent records and compare features safely"
+  icon_small: "./assets/logo-patent.png"
+  icon_large: "./assets/logo-patent.png"
+  brand_color: "#14213D"
+  default_prompt: "Use $public-patent-evidence-workbench to research published patent records with traceable non-legal evidence boundaries."
+policy:
+  allow_implicit_invocation: true

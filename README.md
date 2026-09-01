@@ -1,10 +1,19 @@
 # 学术研究证据链 Skill 套件
 
-**21 个可独立发现的 Agent Skills，把研究问题、公开来源、证据台账、数据分析、科学图和正式交付连接成一条可审计工作流。**
+**把 21 项科研能力收敛为 2 个清晰入口：一个完成论文科研全流程，一个完成有边界的公开专利研究。**
 
-[English README](channels/github/README_EN.md) · [21 Skill 能力目录](docs/SKILL-CATALOG.md) · [四案例](casebook/CASEBOOK.md) · [安全政策](SECURITY.md)
+[V2 中文说明](v2.0.0/README.md) · [V2 English](v2.0.0/README_EN.md) · [21→2 能力映射](v2.0.0/contracts/v1.1.0-to-v2.0.0-capability-map.json) · [安全政策](SECURITY.md)
 
-> 当前状态：`READY_FOR_HUMAN_REVIEW`。尚未发布、安装、部署或启用收费。
+## V2 推荐入口
+
+- **17合1论文科研全流程神器：从选题到投稿**
+  `research-evidence-workbench`：连接选题、检索、证据台账、方法与数据、科研图、论文、引文核查、审稿回复和成果交付。
+- **4合1公开专利研究神器：从检索到风险对比**
+  `public-patent-evidence-workbench`：连接公开专利同族、已公开权利要求拆解、现有技术对比和人工选题门；仅限 `NON_LEGAL_RESEARCH`。
+
+V1.1.0 的 21 个独立 Skill 继续作为兼容模块保留，不删除、不改名、不覆盖。渠道是否已发布、审核或公开可下载，以对应平台和 [GitHub Releases](https://github.com/soarsky1991/academic-research-skills/releases) 的实际回读为准；本地 PASS 不等于平台上线。
+
+[V1 能力目录](docs/SKILL-CATALOG.md) · [四案例](casebook/CASEBOOK.md)
 
 ## 3 分钟验证
 

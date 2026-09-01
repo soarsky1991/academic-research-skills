@@ -1,0 +1,28 @@
+{
+  "schema_version": "distribution_manifest/v2",
+  "line_id": "ACADEMIC_SKILL",
+  "product_id": "ACADEMIC-SKILL-001",
+  "package_version": "2.0.0",
+  "contract_set_version": "2.1.0",
+  "module_count": 21,
+  "distribution_skill_count": 2,
+  "legacy_version": "1.1.0",
+  "legacy_status": "FROZEN_PRESERVED",
+  "distribution_entries": [
+    {
+      "skill_id": "research-evidence-workbench",
+      "display_name_zh": "17合1论文科研全流程神器：从选题到投稿",
+      "display_name_en": "Research Evidence Workbench",
+      "module_count": 17,
+      "routes": ["research-lifecycle", "method-analysis", "evidence-figure", "writing-review-delivery"]
+    },
+    {
+      "skill_id": "public-patent-evidence-workbench",
+      "display_name_zh": "4合1公开专利研究神器：从检索到风险对比",
+      "display_name_en": "Public Patent Evidence Workbench",
+      "module_count": 4,
+      "routes": ["public-record-discovery", "published-claim-analysis", "bounded-public-comparison", "human-gated-drafting-handoff"]
+    }
+  ],
+  "external_actions": {"publish": false, "deploy": false, "payment": false, "login": false}
+}
